@@ -14,6 +14,9 @@ def paired(value):
     assert isinstance(value, dict) and set(value) == {'en', 'zh'}, 'Expected paired en/zh text'
     assert all(isinstance(x, str) and x.strip() for x in value.values()), 'Empty translation'
 
+def title_for_score_check(title):
+    return re.sub(r'\bre-scorer\b', 'scientific term', title.casefold())
+
 def validate(post):
     assert set(post) == {'slug','date','category','title','summary','body','links','papers'}, 'Unknown or missing post field'
     assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', post['slug'])
@@ -44,8 +47,12 @@ def validate(post):
     assert isinstance(post['papers'],list), 'Expected ordered paper list'
     if post['category'] in ('Spotlight','Classics'): assert len(post['papers']) == 1
     raw = json.dumps(post,ensure_ascii=False).lower()
-    for forbidden in ('notion','mailto:','★','☆','recipient','score'):
+    for forbidden in ('notion','mailto:','★','☆','recipient'):
         assert forbidden not in raw, f'Disallowed public content: {forbidden}'
+    # Preserve the scientific term in an original paper title, never in editorial fields.
+    score_post = {**post, 'papers': [{**paper, 'title': title_for_score_check(paper['title'])}
+                                    for paper in post['papers']]}
+    assert 'score' not in json.dumps(score_post,ensure_ascii=False).lower(), 'Disallowed public content: score'
     assert not re.search(r'\bratings?\b',raw), 'Disallowed public content: rating'
     assert not re.search(r'[\w.+-]+@[\w.-]+\.[a-z]{2,}',raw), 'Email address in public content'
 

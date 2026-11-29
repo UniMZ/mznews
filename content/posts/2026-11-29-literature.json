@@ -1,0 +1,153 @@
+{
+  "category": "Latest",
+  "date": "2026-11-29",
+  "slug": "literature-2026-11-29",
+  "title": {
+    "en": "Literature Brief (November 29, 2026)",
+    "zh": "2026年11月29日文献简报"
+  },
+  "summary": {
+    "en": "Today’s studies revisit three ways to improve MS analysis: reranking de novo peptide candidates with fragment evidence, predicting electrospray adducts from molecular structure, and comparing subcellular protein maps across assays.",
+    "zh": "今天的研究从三处改善质谱分析：利用碎片证据重排从头测序候选，从分子结构预测电喷雾加合物，以及把不同实验的亚细胞蛋白定位图谱放到同一尺度比较。"
+  },
+  "body": {
+    "en": [
+      "The next question is whether these gains persist on independent instruments, in complex matrices, and under new experimental conditions. Coverage draws on accessible journal listings, conference listings, preprints, and literature indexes; some publisher pages could not be read in full. Each entry identifies its reading scope."
+    ],
+    "zh": [
+      "值得继续看的是，这些提升能否在独立仪器、复杂基质和新实验条件下保持。此次核对了可访问的期刊在线列表、会议目录、预印本和文献索引；部分期刊页面无法完整读取，各条注明实际阅读范围。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Temperature Scaling as a Free Lunch for De Novo Peptide Sequencing: Further Gains from Training-Free Candidate Rescoring",
+      "authors": [
+        "Peng Xiong",
+        "Yining Wang",
+        "Ruidi Zhang",
+        "Kai Wang",
+        "Hongtao Xu",
+        "Weiqi Wu",
+        "Weizun Zhao",
+        "Xugang Wang",
+        "Zheng Tang"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-11-28",
+      "doi": "10.64898/2026.11.23.768748",
+      "url": "https://doi.org/10.64898/2026.11.23.768748",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Publisher-deposited abstract",
+        "zh": "出版方提交的摘要"
+      },
+      "commentary": {
+        "en": "FragR reranks beam-search candidates without retraining, combining model output with intensity-weighted fragment coverage and evidence for b/y-ion ladders from measured peaks. On a nine-species dataset of roughly 1.53 million monoisotopic spectra, higher decoding temperature plus FragR increased top-1 peptide recall by 1.24–1.49 percentage points over a temperature-1.0 baseline across Casanovo, InstaNovo, and ContraNovo; recall also improved on a dataset that includes isotope-shifted precursors. Reranking can only recover peptides present in the candidate pool, and the abstract does not establish gains across instruments or at a fixed error rate.",
+        "zh": "FragR 联合模型输出和原始峰中的强度加权碎片覆盖、b/y 离子阶梯证据，对束搜索候选重排，无需重训。在约 153 万张单同位素谱的九物种数据集上，升高解码温度并加入 FragR，使 Casanovo、InstaNovo、ContraNovo 的首选肽段召回率比温度 1.0 基线提高 1.24–1.49 个百分点；含同位素偏移前体的另一套数据也有改善。收益取决于候选池能否包含正确肽段，摘要未说明跨仪器或固定错误率下能否维持这一增益。"
+      }
+    },
+    {
+      "title": "AdductMLib: A Machine Learning-Ready Library of 177,984 Compounds for Predicting Mass Spectrometry Adducts",
+      "authors": [
+        "Xiaoyun Wang",
+        "Jianxian Sun",
+        "Yifan Jiang",
+        "Albina Bolotokova",
+        "Pranav Nair",
+        "Elizabeth Xu",
+        "Aled M. Edwards",
+        "Lifei Wang",
+        "Zhao-Xu Chen",
+        "Michał Koziarski",
+        "Hui Peng"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "first_online": "2026-11-28",
+      "doi": "10.1021/acs.analchem.6c01642",
+      "url": "https://doi.org/10.1021/acs.analchem.6c01642",
+      "publication_status": {
+        "en": "Journal article following a ChemRxiv preprint",
+        "zh": "期刊正式版（有 ChemRxiv 预印本）"
+      },
+      "read_scope": {
+        "en": "Publisher-deposited abstract",
+        "zh": "出版方提交的摘要"
+      },
+      "commentary": {
+        "en": "AdductMLib provides training data for predicting electrospray adducts from chemical structure, with standardized measurements for 177,984 drug-like compounds. The authors report that learned representations transfer across analytical conditions, and their interpretation links weak Lewis bases such as carbonyls to alkali-metal adducts and alkyl amines to protonation. This is useful for small-molecule candidate screening, but the abstract does not quantify transfer gains or establish identification performance in complex matrices.",
+        "zh": "AdductMLib 收录 177,984 种类药化合物在标准化条件下实测的电喷雾加合物，为从分子结构预测加合物提供训练数据。作者报告加合物相关表征可迁移到其他分析条件，且模型解释显示羰基等弱 Lewis 碱更偏向碱金属加合，而烷基胺更偏向质子化。标准化药样库有助于小分子候选筛选，但摘要未量化迁移增益，不能据此推断复杂基质中的鉴定表现。"
+      }
+    },
+    {
+      "title": "grassp: A graph-based framework unifies subcellular proteomics across assays and studies",
+      "authors": [
+        "Max Frank",
+        "Shivanshi Vaid",
+        "Madhura Bhave",
+        "Kyle Awayan",
+        "Marika Clark",
+        "Frank McCarthy",
+        "Johnson Truong",
+        "Brian C. DeFelice",
+        "Leandro Lima",
+        "Camille Januel",
+        "Rodrigo Baltazar-Nunez",
+        "Zachary Yu",
+        "Madhuri Vangipuram",
+        "Leila Njoya",
+        "Laura Savy",
+        "Daniel N. Itzhak",
+        "Joshua E. Elias",
+        "Manuel D. Leonetti",
+        "Duo Peng"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-11-28",
+      "doi": "10.64898/2026.11.23.768756",
+      "url": "https://doi.org/10.64898/2026.11.23.768756",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Abstract and author documentation",
+        "zh": "摘要及作者文档"
+      },
+      "commentary": {
+        "en": "grassp represents MS-derived subcellular localization maps as protein-neighborhood graphs so that annotations from different assays can be compared and integrated. The authors harmonized 103 datasets from human, mouse, and yeast and combined 51 unperturbed human datasets into a reference map of 9,530 proteins, resolving some neighborhoods at the level of protein complexes. The map is a localization reference: colocalization does not establish direct interactions, and a consensus built from unperturbed data does not substitute for measurements under a specific perturbation.",
+        "zh": "grassp 将质谱测得的亚细胞定位图谱表示为蛋白邻域图，使不同实验的定位注释可以比较和整合。作者统一处理了人、小鼠和酵母的 103 套数据，并汇总 51 套未受扰动的人类数据，给出覆盖 9,530 个蛋白的参考图；部分邻域可分辨到蛋白复合体层级。该图适合作为定位参考，但共定位不等于直接互作，未受扰动数据的整合也不能替代特定条件下的定位测量。"
+      }
+    },
+    {
+      "title": "Pretrained Decision Models in Bioinformatics: Comparable to Active-Learning Screening, Baseline-Dependent in Cell-Type Annotation, Behind a Trained Mass-Spectrometry Re-scorer",
+      "authors": [
+        "Mehmet Ali Oeztuerk",
+        "Simon J. Elsaesser"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-11-27",
+      "doi": "10.64898/2026.11.27.769672",
+      "url": "https://doi.org/10.64898/2026.11.27.769672",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Publisher-deposited abstract",
+        "zh": "出版方提交的摘要"
+      },
+      "commentary": {
+        "en": "This cross-task evaluation compares two pretrained decision models used without training on the target data with task-specific baselines. In the MS task, the pretrained models accepted 30–55% fewer peptide-spectrum matches than a dedicated rescoring tool trained on the run at a 1% estimated error rate. The comparison comes from one MS run, making it a case for using a domain-specific baseline, not an estimate of the gap across experiments or instruments.",
+        "zh": "这项跨任务评测比较了两种不在目标数据上训练的决策模型与各领域专用基线。在质谱子任务中，按 1% 估计错误率筛选时，两种模型比用该批数据训练的专用重打分工具少接受 30%–55% 的肽段–谱图匹配。结果来自一次质谱运行，足以提示对通用模型设置专用基线，但不能据此量化跨实验或跨仪器差距。"
+      }
+    }
+  ]
+}

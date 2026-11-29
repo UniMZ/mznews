@@ -1,6 +1,7 @@
 import json, unittest, xml.etree.ElementTree as ET
 import copy, runpy, re
 from pathlib import Path
+from html import escape
 from html.parser import HTMLParser
 from urllib.parse import urlparse, unquote
 ROOT=Path(__file__).resolve().parents[1]
@@ -83,10 +84,50 @@ class SiteTests(unittest.TestCase):
             path=file.parent.relative_to(ROOT).as_posix()
             expected=base+'/' if path=='.' else base+'/'+path+'/'
             self.assertIn('<link rel="canonical" href="'+expected+'">',file.read_text())
+    def test_original_paper_title_score_exception(self):
+        post=json.loads((ROOT/'content/posts/2026-10-07-mznews-is-live.json').read_text())
+        title=('Pretrained Decision Models in Bioinformatics: Comparable to Active-Learning Screening, '
+               'Baseline-Dependent in Cell-Type Annotation, Behind a Trained Mass-Spectrometry Re-scorer')
+        paper={'title':title, 'authors':['First Author'], 'journal':'Journal', 'year':'2026',
+               'url':'https://example.org/paper', 'commentary':{'en':'Editorial discussion.', 'zh':'编辑评论。'}}
+        post['papers']=[paper]
+        BUILD['validate'](post)
+        for label in ('Score: 5', 'Rating: 5'):
+            with self.subTest(label=label), self.assertRaises(AssertionError):
+                BUILD['validate']({**post, 'papers':[{**paper, 'title':title+' '+label}]})
+        with self.assertRaisesRegex(AssertionError, 'score'):
+            BUILD['validate']({**post, 'body':{'en':['An editorial re-scorer.'], 'zh':['编辑评论。']}})
+        with self.assertRaisesRegex(AssertionError, 'score'):
+            BUILD['validate']({**post, 'papers':[{**paper, 'title':title+'s'}]})
+
     def test_public_content(self):
         for file in [*ROOT.rglob('*.html'),*ROOT.glob('content/posts/*.json'),ROOT/'feed.xml']:
             text=file.read_text().lower()
             self.assertNotRegex(text,r'\bratings?\b')
-            for word in ('notion','score','recipient','mailto:','★','☆'):
+            for word in ('notion','recipient','mailto:','★','☆'):
                 self.assertNotIn(word,text,str(file))
+            if file.suffix=='.json':
+                BUILD['validate'](json.loads(file.read_text()))
+                continue
+            # Allow the title term only at the headings and searchable title
+            # copies that the builder generated from validated source papers.
+            page=file.relative_to(ROOT).as_posix()
+            for post in BUILD['POSTS']:
+                allowed=[paper for paper in post['papers'] if 'score' in paper['title'].lower()]
+                if not allowed:
+                    continue
+                if page in (BUILD['postpath'](post,lang)+'index.html' for lang in ('en','zh')):
+                    for paper in allowed:
+                        heading='<section class="paper"><h2>'+escape(paper['title'].lower())+'</h2>'
+                        masked=heading.replace(escape(paper['title'].lower()),
+                                               escape(BUILD['title_for_score_check'](paper['title'])),1)
+                        self.assertIn(heading,text)
+                        text=text.replace(heading,masked,1)
+                elif page=='search/index.html':
+                    masked={**post, 'papers':[{**paper, 'title':BUILD['title_for_score_check'](paper['title'])}
+                                               for paper in post['papers']]}
+                    original_card=BUILD['card'](post,'search/',True).lower()
+                    self.assertIn(original_card,text)
+                    text=text.replace(original_card,BUILD['card'](masked,'search/',True).lower(),1)
+            self.assertNotIn('score',text,str(file))
 if __name__=='__main__':unittest.main()
