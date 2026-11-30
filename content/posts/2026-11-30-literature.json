@@ -1,0 +1,109 @@
+{
+  "category": "Latest",
+  "date": "2026-11-30",
+  "slug": "literature-2026-11-30",
+  "title": {
+    "en": "Literature Brief (November 30, 2026)",
+    "zh": "2026年11月30日文献简报"
+  },
+  "summary": {
+    "en": "Today’s studies examine how to choose a representation for evaluating predicted spectra, how to identify matrix-dependent changes in ion signal, and how to query metabolite changes reported across studies.",
+    "zh": "今天的研究关注三个常见判断：预测谱图该用什么表示评估、基质何时改变离子信号，以及如何查询不同实验报告的代谢物变化。"
+  },
+  "body": {
+    "en": [
+      "Today’s studies examine how to choose a representation for evaluating predicted spectra, how to identify matrix-dependent changes in ion signal, and how to query metabolite changes reported across studies.",
+      "Spectrum benchmarks should match the ion representation required downstream. Matrix effects and metabolite changes across studies still need validation in the relevant samples. Coverage draws on accessible journal listings, conference listings, preprints, and literature indexes; some publisher pages were unavailable. Each entry identifies the reading scope."
+    ],
+    "zh": [
+      "今天的研究关注三个常见判断：预测谱图该用什么表示评估、基质何时改变离子信号，以及如何查询不同实验报告的代谢物变化。",
+      "谱图评测要匹配下游所需的离子表示，离子抑制和跨研究代谢物变化则需在实际样本中分别验证。检查了可访问的期刊在线列表、会议目录、预印本和文献索引；部分出版方页面访问受限，各条注明实际阅读范围。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "PepSpecBench: A Unified Evaluation Benchmark for Peptide Tandem Mass Spectrometry Prediction",
+      "authors": [
+        "Zhiwen Yang",
+        "Pan Liu",
+        "Yifan Li",
+        "Yunhua Zhong",
+        "Jun Xia"
+      ],
+      "journal": "arXiv",
+      "year": "2026",
+      "first_online": "2026-05-03",
+      "doi": "10.48550/arXiv.2605.01945",
+      "url": "https://arxiv.org/abs/2605.01945v2",
+      "publication_status": {
+        "en": "Preprint v2, revised November 21, 2026",
+        "zh": "预印本 v2（2026年11月21日修订）"
+      },
+      "read_scope": {
+        "en": "Abstract, selected methods and results, and version comparison",
+        "zh": "摘要、部分方法与结果及版本对比"
+      },
+      "commentary": {
+        "en": "PepSpecBench compares six peptide MS/MS spectrum predictors using splits that exclude exact shared backbones and a common b/y fragment-intensity representation. Version 2 adds an analysis on the same PROSPECT holdout comparing b/y, expanded-ion, and dense binned spectra: Prosit has lower median spectral-angle error than PredFull for b/y ions, but their order reverses for the other two representations. Model choice depends on which spectral output is needed, and exact backbone separation does not remove similarity between near-homologous sequences.",
+        "zh": "PepSpecBench 用不共享精确肽段骨架的数据划分，以及统一的 b/y 碎片强度表示，比较六种肽段 MS/MS 谱图预测器。v2 新增在同一 PROSPECT 留出集上比较 b/y、扩展离子和全谱分箱的分析；仅按 b/y 评估时 Prosit 的中位谱角误差低于 PredFull，换用扩展离子或全谱分箱后两者次序反转。选择预测器时应先明确下游所需谱图表示；按骨架隔离也不能消除近同源序列的泄漏。"
+      }
+    },
+    {
+      "title": "Endogenous Metabolite-Mediated Alterations of Drug Ion Intensity in Electrospray Ionization across LC-ESI-MS and DESI-MSI",
+      "authors": [
+        "Anna Morshina",
+        "Alexandra Eliassaf",
+        "Amit Lotan",
+        "Bernard Lerer",
+        "Michael Elgart",
+        "Ori Shalev",
+        "Katherine Margulis"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "first_online": "2026-11-24",
+      "doi": "10.1021/acs.analchem.6c04639",
+      "url": "https://doi.org/10.1021/acs.analchem.6c04639",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "期刊论文"
+      },
+      "read_scope": {
+        "en": "Publisher-deposited abstract",
+        "zh": "出版方提交的摘要"
+      },
+      "commentary": {
+        "en": "The study combines untargeted profiling of coeluting metabolites with signal anticorrelation to nominate matrix suppressors in LC–ESI–MS. The authors validated betaine and stachydrine for one test analyte and verified betaine-related attenuation on glass and tissue by DESI–MSI. Suppression depends on the analyte and coionizing compound, not just chromatographic overlap; tests on four analytes and mouse samples support interference diagnosis rather than a general correction algorithm.",
+        "zh": "研究把共洗脱代谢物的非靶向分析与信号负相关结合，用于筛查 LC–ESI–MS 的基质抑制物；作者验证了甜菜碱和水苏碱对同一测试分析物的抑制，并在 DESI–MSI 的玻片和组织表面确认了甜菜碱的抑制效应。抑制强度取决于具体分析物和共电离分子的组合，不能仅用共洗脱程度解释；四种分析物和小鼠样本的结果支持排查干扰，不构成通用校正算法。"
+      }
+    },
+    {
+      "title": "SMART database for stress metabolite analysis and research",
+      "authors": [
+        "Xiange Zhong",
+        "Qingzhen Wei",
+        "Jiucun Wang",
+        "Jingjing Xia",
+        "Lianyi Han"
+      ],
+      "journal": "Communications Biology",
+      "year": "2026",
+      "first_online": "2026-11-29",
+      "doi": "10.1038/s42003-026-11318-1",
+      "url": "https://www.nature.com/articles/s42003-026-11318-1",
+      "publication_status": {
+        "en": "Accepted manuscript, online ahead of final version",
+        "zh": "期刊在线接受稿"
+      },
+      "read_scope": {
+        "en": "Publisher abstract and article metadata",
+        "zh": "出版方摘要及文章元数据"
+      },
+      "commentary": {
+        "en": "SMART curates 6,175 stress-related metabolite entries from 545 studies into a searchable resource that supports comparisons by species, stress model, sample, analytical method, and direction of change. Most entries come from rats and mice, making the database useful for prioritizing hypotheses rather than replacing raw spectra, cross-platform quantitation, or independent compound identification.",
+        "zh": "SMART 将 545 项研究中的 6,175 条应激相关代谢物记录人工整理为可检索的证据库，可按物种、应激模型、样本、分析方法和变化方向比较文献。数据以大鼠和小鼠为主，适合筛选后续验证假设；文献条目不是原始谱图，也不能替代跨平台定量或独立化合物鉴定。"
+      }
+    }
+  ]
+}
