@@ -1,0 +1,162 @@
+{
+  "category": "Latest",
+  "date": "2026-12-01",
+  "slug": "literature-2026-12-01",
+  "title": {
+    "en": "Literature Brief (December 1, 2026)",
+    "zh": "2026年12月1日文献简报"
+  },
+  "summary": {
+    "zh": "四项研究聚焦成像质谱的差异检验、多平台组织图像建模、蛋白组预处理和快速代谢筛查，分别回答怎样定义独立重复、融合不同成像信号、减少技术偏差，以及能从更快的采集中保留哪些信息。",
+    "en": "Four studies examine differential testing in mass spectrometry imaging, tissue modeling across imaging platforms, proteomics preprocessing, and rapid metabolic screening. They ask how to define independent replicates, combine imaging signals, reduce technical artifacts, and retain useful measurements with faster acquisition."
+  },
+  "body": {
+    "en": [
+      "Transfer is the key test: differential analysis depends on independent replicates, imaging models and preprocessing need validation on new data, and rapid metabolic screening still needs structural confirmation. Coverage included Nature journal feeds, relevant journal indexes, preprint servers, and available conference material. Some publisher pages were inaccessible, and indexing may lag."
+    ],
+    "zh": [
+      "可迁移性是共同的检验标准：差异分析要明确独立重复，成像模型和预处理要在新数据上验证，快速代谢筛查仍需结构确认。此次检查涵盖 Nature 三刊 RSS、相关期刊的索引、预印本及公开会议资料；部分出版社页面未能直读，近期上线记录可能尚未进入索引。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Statistical Principles Define an Open-Source Differential Analysis Workflow for Mass Spectrometry Imaging Experiments with Complex Designs",
+      "authors": [
+        "Ethan B. T. Rogers",
+        "Sai Srikanth Lakkimsetty",
+        "Kylie Ariel Bemis",
+        "Charles A. Schurman",
+        "Peggi M. Angel",
+        "Birgit Schilling",
+        "Olga Vitek"
+      ],
+      "journal": "Analytical Chemistry",
+      "doi": "10.1021/acs.analchem.6c02397",
+      "url": "https://doi.org/10.1021/acs.analchem.6c02397",
+      "year": "2026",
+      "first_online": "2026-11-30",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式发表"
+      },
+      "read_scope": {
+        "en": "Journal abstract and selected preprint sections",
+        "zh": "期刊摘要及预印本相关章节"
+      },
+      "commentary": {
+        "en": "This open-source R workflow shows how feature aggregation, region-of-interest selection and the choice of independent replicates affect differential abundance testing in mass spectrometry imaging. The journal version reports simulated datasets, human osteoarthritic tibial plateau samples and an additional mouse ischemic stroke example; these illustrate how to design and power an analysis, not a universally optimal model or region definition.",
+        "zh": "这套开源 R 工作流展示了谱信号聚合、感兴趣区域的选取和独立重复单位的定义，如何改变成像质谱的差异丰度检验。正式版结合模拟、人骨关节炎胫骨平台及新增的小鼠缺血性卒中案例，给出了检验设计和样本量规划的依据，但没有证明某一种模型或区域选法普适。"
+      }
+    },
+    {
+      "title": "A multimodal foundation model for tissue proteomics and morphology in cancer",
+      "authors": [
+        "Benedikt von Querfurth",
+        "Lukas Klein",
+        "Cédric Vincent-Cuaz",
+        "Eeshaan Jain",
+        "Yexiang Cheng",
+        "Johann Wenckstern",
+        "Phil F. Cheng",
+        "Petros Liakopoulos",
+        "Olivier Michielin",
+        "Martina Haberecker",
+        "Andreas Wicki",
+        "Pascal Frossard",
+        "Charlotte Bunne"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2611.31451",
+      "url": "https://arxiv.org/abs/2611.31451v2",
+      "year": "2026",
+      "first_online": "2026-11-25",
+      "publication_status": {
+        "en": "Preprint v2 (announced November 30, 2026)",
+        "zh": "预印本 v2（2026年11月30日发布）"
+      },
+      "read_scope": {
+        "en": "Selected methods, results and figures",
+        "zh": "部分方法、结果及图表"
+      },
+      "commentary": {
+        "en": "VirTues-M2 learns a shared representation for H&E and multiplex protein images across four platforms, including the mass spectrometry methods IMC and MIBI as well as two fluorescence platforms. The authors report improved cell instance segmentation against baselines in an IMC breast cancer cohort; in a held-out set of 316 lung cancer patients, combining IMC and H&E signatures gave a concordance index of 0.646 versus 0.642 for H&E alone. The latter is a retrospective result and does not establish prospective clinical utility or replication across platforms.",
+        "zh": "VirTues-M2 为 H&E 与多重蛋白成像学习共享表示，四个平台中 IMC 和 MIBI 属于质谱，另外两个属于荧光成像。作者在 IMC 乳腺癌队列中报告了优于基线的单细胞实例分割结果；在留出的 316 例肺癌患者中，联合 IMC 和 H&E 的预后指标 C 指数为 0.646，单用 H&E 为 0.642。后者是回顾性结果，不能证明前瞻性临床价值或跨平台可重复性。"
+      }
+    },
+    {
+      "title": "PrePAIReD: Preprocessing of Proteomic data sets to obtain robust and AI-Ready Data",
+      "authors": [
+        "Oliver Lemke",
+        "Boris Martin Zühlke",
+        "Nooshin Omranian",
+        "Dominik Bierbaum",
+        "Clemens Dierks",
+        "Álvaro Gómez-Pérez",
+        "Luise Christine Nagel",
+        "Shaon Basu",
+        "Roza Sürme Mizrak",
+        "Vadim Farztdinov",
+        "Orr Shomroni",
+        "Kai Beckschulte",
+        "Michael Mülleder",
+        "Markus Ralser"
+      ],
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.11.27.769732",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769732v1",
+      "year": "2026",
+      "first_online": "2026-11-30",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Abstract",
+        "zh": "摘要"
+      },
+      "commentary": {
+        "en": "PrePAIReD makes the steps between database search and downstream analysis traceable, with 44 methods in six modules that include imputation, batch correction and summarization. The authors report reducing technical artifacts while retaining biological signals in patient plasma and drug-treated cell lines; these examples do not establish which preprocessing choices generalize to other cohorts or whether they improve downstream prediction.",
+        "zh": "PrePAIReD 把搜库之后、下游分析之前的预处理做成可追溯的工作流，在六个模块中整合 44 种方法，涵盖缺失值填补、批次校正和汇总。作者报告该流程在患者血浆和药物处理细胞系中减弱技术偏差的同时保留了生物信号，但这些示例尚不足以确定哪些预处理选项可迁移到其他队列，或能否改善下游预测。"
+      }
+    },
+    {
+      "title": "MetaboFIMS: An Automated Workflow for Fast and Sensitive Metabolic Screening of Large Patient Cohorts",
+      "authors": [
+        "Fabian Schmitt",
+        "Mathias Hagen",
+        "Robin Martens",
+        "Georg Bündgen",
+        "Jan Pietruschka",
+        "Ulas Ceylan",
+        "Vanessa Vukancic",
+        "Susanne Nguyen",
+        "Jacqueline Bender",
+        "Stefan Tenzer",
+        "Ralf Gold",
+        "Vincent ten Cate",
+        "Simon Faissner",
+        "Philipp S. Wild",
+        "Tobias Bopp",
+        "Thierry Schmidlin"
+      ],
+      "journal": "Analytical Chemistry",
+      "doi": "10.1021/acs.analchem.6c03101",
+      "url": "https://doi.org/10.1021/acs.analchem.6c03101",
+      "year": "2026",
+      "first_online": "2026-11-30",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式发表"
+      },
+      "read_scope": {
+        "en": "Journal and preprint abstracts",
+        "zh": "期刊和预印本摘要"
+      },
+      "commentary": {
+        "en": "MetaboFIMS processes flow-injection mzML files from isotope grouping and alignment to formula prediction and database annotation, with a reported acquisition time of about one minute per sample per polarity. In two clinical cohorts, it recovered trends also observed by LC–MS/MS, including empagliflozin-associated decreases in uric acid and 1,5-anhydroglucitol; without chromatographic separation, formula-based annotations cannot resolve isomers or confirm structure. The main workflow and cohort analyses also appeared in the earlier preprint.",
+        "zh": "MetaboFIMS 从流动注射 mzML 文件自动完成同位素聚类、样本对齐、分子式预测和数据库注释，采集约为每个样本每种离子极性 1 分钟。两组临床队列的结果与 LC–MS/MS 所见趋势一致，包括恩格列净相关的尿酸与 1,5-脱水葡萄糖醇下降；但没有色谱分离，分子式注释不能区分异构体或确认结构。主要流程和队列分析此前已见于预印本。"
+      }
+    }
+  ]
+}
