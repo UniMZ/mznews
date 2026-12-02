@@ -1,0 +1,123 @@
+{
+  "category": "Latest",
+  "date": "2026-12-02",
+  "slug": "literature-2026-12-02",
+  "title": {
+    "en": "Literature Brief (December 2, 2026)",
+    "zh": "2026年12月2日文献简报"
+  },
+  "summary": {
+    "zh": "四项研究分别改进小分子候选重排、肽段从头测序、糖链结构预测和等质量配体的离子淌度解析。这些工作用不同的计算证据缩小识别歧义，也揭示了新结构和新仪器上的局限。",
+    "en": "Four studies improve molecular candidate reranking, de novo peptide sequencing, glycan structure prediction and ion mobility analysis of isobaric ligands. They use different computational evidence to narrow ambiguity and expose limits on unfamiliar structures and instruments."
+  },
+  "body": {
+    "en": [
+      "The next test is whether these gains transfer to new candidates, structures and instruments. Coverage included Nature journal feeds, relevant journal indexes, preprints and public conference material. Access limits prevented a complete check of some publishers’ latest listings."
+    ],
+    "zh": [
+      "值得追踪的是这些增益能否迁移到未见候选、结构和仪器。此次检查涵盖 Nature 三刊 RSS、相关期刊索引、预印本和公开会议资料；部分出版社入口受限，未能完整核查其最新条目。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "MS-AGG: Learning to Aggregate Tandem Mass Spectrometry Annotation Scores and Features for Improved Molecular Retrieval",
+      "authors": [
+        "Yinkai Wang",
+        "Yan Zhou Chen",
+        "Soha Hassoun"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2611.40614",
+      "url": "https://arxiv.org/abs/2611.40614v1",
+      "year": "2026",
+      "first_online": "2026-12-01",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Selected methods and results",
+        "zh": "部分方法和结果"
+      },
+      "commentary": {
+        "en": "MS-AGG learns how to reorder candidates within each spectrum using the outputs of unchanged annotation models, predicted fingerprints and information from nearby reference spectra. On MassSpecGym formula-restricted pools, LambdaMART placed the correct structure first 46.98% of the time, versus 35.94% for the strongest individual model and 40.38% for pointwise logistic regression. It cannot recover a compound absent from the candidate pool, and no one reranker led in every setting.",
+        "zh": "MS-AGG 保持各注释模型不变，结合它们的输出、预测分子指纹和邻近参考谱信息，学习如何在每张谱图的候选集中重排分子。MassSpecGym 的分子式限制候选集上，LambdaMART 将正确结构排第一的比例为 46.98%，高于最强单模型的 35.94% 和逐候选逻辑回归的 40.38%。方法无法找回不在候选集中的结构，也没有一种重排模型在所有候选设置下领先。"
+      }
+    },
+    {
+      "title": "NovoCRF: Globally Normalized De Novo Peptide Sequencing on a Prefix-Mass Lattice",
+      "authors": [
+        "Rui Qiao",
+        "Lei Xin",
+        "Baozhen Shan"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2611.05260",
+      "url": "https://arxiv.org/abs/2611.05260v3",
+      "year": "2026",
+      "first_online": "2026-11-04",
+      "publication_status": {
+        "en": "Preprint v3 (announced December 1, 2026)",
+        "zh": "预印本 v3（2026年12月1日发布）"
+      },
+      "read_scope": {
+        "en": "Abstracts and selected methods and results across versions",
+        "zh": "各版本摘要及部分方法和结果"
+      },
+      "commentary": {
+        "en": "Compared with v1, NovoCRF v3 adds run-specific mass recalibration and fine-tuning, retention-time evidence, and joint evidence from related spectra within and across runs. It led four transformer baselines in peptide recall on 11 of 12 held-out DDA datasets in the main comparison; the remaining human digest took the lead only when two replicate runs were added. That result benefits from extra data and is not a single-run gain or a validation at matched false discovery rates.",
+        "zh": "相较 v1，NovoCRF v3 加入按运行重校准质量和微调模型、保留时间证据，以及同次或重复运行中同一肽段的多张谱图联合判读。作者报告在 12 个留出的 DDA 数据集中有 11 个肽段召回率超过四种 Transformer 基线；剩余的人胰酶解样本要加入两次重复运行才领先。后者利用了额外数据，不能视为单次运行的增益，召回率也不等于同一错误发现率下的表现。"
+      }
+    },
+    {
+      "title": "GlycoGen: Glycan Structure Prediction with Crystallizing Flows",
+      "authors": [
+        "Romain Lacombe"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arXiv.2611.40991",
+      "url": "https://arxiv.org/abs/2611.40991v1",
+      "year": "2026",
+      "first_online": "2026-12-01",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Selected methods and results",
+        "zh": "部分方法和结果"
+      },
+      "commentary": {
+        "en": "GlycoGen predicts glycan structure tokens in parallel from tandem spectra with discrete flow matching. On the run-separated CandyCrunch v2 benchmark the authors report 90.19% top-1 structural accuracy in one pass and 92.67% in 17 effective passes. Accuracy fell close to zero on 505 test spectra with topologies absent from training, and excluding Orbitrap spectra from training reduced one-pass Orbitrap accuracy to 14.1%.",
+        "zh": "GlycoGen 使用离散流匹配，从串联质谱并行预测糖链结构标记。按采集运行划分的 CandyCrunch v2 基准上，作者报告单次推理的首位结构准确率为 90.19%，17 次有效推理时为 92.67%。但在训练中从未出现的拓扑所对应的 505 张测试谱图上，准确率接近零；完全留出 Orbitrap 谱图后，单次推理的 Orbitrap 准确率仅 14.1%。"
+      }
+    },
+    {
+      "title": "Ion Mobility-Enabled Affinity Selection Mass Spectrometry for the Identification of Isobaric Peptide Ligands",
+      "authors": [
+        "Declan T. Cook",
+        "Kish R. Adoni",
+        "Sofia M. Munoz Villacis",
+        "Konstantinos Thalassinos"
+      ],
+      "journal": "Analytical Chemistry",
+      "doi": "10.1021/acs.analchem.6c05893",
+      "url": "https://doi.org/10.1021/acs.analchem.6c05893",
+      "year": "2026",
+      "first_online": "2026-12-01",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式发表"
+      },
+      "read_scope": {
+        "en": "Journal abstract",
+        "zh": "期刊摘要"
+      },
+      "commentary": {
+        "en": "The authors combine native affinity selection, multipass cyclic ion mobility and electron capture dissociation to distinguish isobaric peptide ligands. Gaussian component tracking estimates the relative contribution of four isobaric melittin analogues in a calmodulin model system; the gas-phase release order is not a measure of solution affinity, and the abstract does not establish performance for large libraries.",
+        "zh": "作者结合天然条件下的亲和筛选、多圈循环离子淌度和电子捕获解离，区分质量相同的肽配体。在钙调蛋白模型体系中，用高斯组分跟踪解卷积到达时间分布，估算四种等质量蜂毒肽类似物的相对贡献；气相释放先后不等同于溶液亲和力，摘要也未验证大规模配体库的表现。"
+      }
+    }
+  ]
+}
