@@ -15,6 +15,9 @@ def paired(value):
     assert all(isinstance(x, str) and x.strip() for x in value.values()), 'Empty translation'
 
 def title_for_score_check(title):
+    if title.casefold() == ('MS-AGG: Learning to Aggregate Tandem Mass Spectrometry Annotation Scores '
+                            'and Features for Improved Molecular Retrieval').casefold():
+        return title.casefold().replace('annotation scores', 'annotation signals')
     return re.sub(r'\bre-scorer\b', 'scientific term', title.casefold())
 
 def validate(post):

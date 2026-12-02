@@ -100,6 +100,19 @@ class SiteTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'score'):
             BUILD['validate']({**post, 'papers':[{**paper, 'title':title+'s'}]})
 
+    def test_exact_ms_agg_title_exception(self):
+        post=json.loads((ROOT/'content/posts/2026-10-07-mznews-is-live.json').read_text())
+        title=('MS-AGG: Learning to Aggregate Tandem Mass Spectrometry Annotation Scores '
+               'and Features for Improved Molecular Retrieval')
+        paper={'title':title, 'authors':['First Author'], 'journal':'Journal', 'year':'2026',
+               'url':'https://example.org/paper', 'commentary':{'en':'Discussion.', 'zh':'解读。'}}
+        post['papers']=[paper]
+        BUILD['validate'](post)
+        with self.assertRaisesRegex(AssertionError, 'score'):
+            BUILD['validate']({**post, 'papers':[{**paper, 'title':title+' Score: 5'}]})
+        with self.assertRaisesRegex(AssertionError, 'score'):
+            BUILD['validate']({**post, 'papers':[{**paper, 'commentary':{'en':'Annotation Scores', 'zh':'注释'}}]})
+
     def test_public_content(self):
         for file in [*ROOT.rglob('*.html'),*ROOT.glob('content/posts/*.json'),ROOT/'feed.xml']:
             text=file.read_text().lower()
