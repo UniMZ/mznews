@@ -1,0 +1,73 @@
+{
+  "category": "Latest",
+  "date": "2026-12-03",
+  "slug": "literature-2026-12-03",
+  "title": {
+    "en": "Literature Brief (December 3, 2026)",
+    "zh": "2026年12月3日文献简报"
+  },
+  "summary": {
+    "en": "A four-pipeline DIA benchmark asks whether tools that identify more proteins also produce more reliable quantitative conclusions.",
+    "zh": "一项四工具 DIA 评测检验：鉴定更多蛋白，是否也能得到更可靠的定量结论。"
+  },
+  "body": {
+    "en": [
+      "A useful next comparison would measure completeness and replicate variability on the same panel at a stated identification threshold. Coverage included Nature journal feeds, relevant journal indexes, preprint servers and public conference material. Some publisher listings could not be fully checked."
+    ],
+    "zh": [
+      "后续评测可在相同鉴定阈值和共同目标集上，同时比较数据完整性与重复间波动。本次检查涵盖 Nature 三刊 RSS、相关期刊索引、预印本及公开会议资料；部分出版社的最新条目未能完整核查。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Beyond Identification Counts: Benchmarking Missingness, Quantitative Reliability, and Biological Inference Across Four DIA Proteomics Pipelines",
+      "authors": [
+        "Uladzislau Vadadokhau",
+        "Peyman Choopanian",
+        "Faezeh Ramezani",
+        "Aleksandra Shabanova",
+        "Sushmita Mago",
+        "Andrea Cerullo",
+        "Guoqing Cheng",
+        "Aleksandra Poluianova",
+        "Ida Hilska",
+        "Huai Hui Wong",
+        "Shabnaz Koochakkhani",
+        "Nika Mikhailava",
+        "Jannika Mansikkaviita",
+        "Iiris Terava",
+        "Muskan Kumari",
+        "Yingjia Chen",
+        "Rhiannon Newman",
+        "Niina Aho",
+        "Olli Carpen",
+        "Rabah Soliymani",
+        "Sami T. Tuomivaara",
+        "Tom D. Muller",
+        "Sam Wein",
+        "Mathias Wilhelm",
+        "Roman Zubarev",
+        "Markku Varjosalo",
+        "Mohieddin Jafari"
+      ],
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.12.01.770178",
+      "url": "https://doi.org/10.64898/2026.12.01.770178",
+      "year": "2026",
+      "first_online": "2026-12-02",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "This comparison of AlphaDIA, DIA-NN, MaxDIA and Spectronaut separates identification coverage, missingness and quantitative reliability. In a curated set of 68 runs from an ovarian carcinoma cell-model perturbation experiment, only 16 of the 7,460 protein groups testable by all four pipelines showed a significant joint genotype-by-treatment interaction in every pipeline. Identification counts and data completeness did not reliably track precision; a single dataset does not establish a general ranking or the true set of differential proteins.",
+        "zh": "这项比较将 AlphaDIA、DIA-NN、MaxDIA 和 Spectronaut 的鉴定覆盖、缺失结构和定量可靠性分开评估。在卵巢癌细胞模型的扰动实验中，作者用筛选后的 68 次运行评估定量与推断：四套流程均可检验的 7,460 个蛋白质分组中，只有 16 个在基因型与处理的总体交互检验中全部显著。鉴定多或数据更完整不一定更精确；单个数据集不能给出通用工具排序，也不能确定哪些差异是真实的。"
+      }
+    }
+  ]
+}
