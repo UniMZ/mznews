@@ -1,0 +1,62 @@
+{
+  "category": "Latest",
+  "date": "2026-12-05",
+  "slug": "literature-2026-12-05",
+  "title": {
+    "en": "Literature Brief (December 5, 2026)",
+    "zh": "2026年12月5日文献简报"
+  },
+  "summary": {
+    "en": "VMH 2.0 connects tandem mass spectra and metabolite identifiers to human and microbial metabolic models.",
+    "zh": "VMH 2.0 将串联质谱和代谢物标识符与人体、微生物的代谢模型连接起来。"
+  },
+  "body": {
+    "en": [
+      "The key next test is whether the spectral matching is reliable against known compounds before using the mapped results for pathway interpretation. Coverage included Nature Portfolio feeds, selected journal indexes, bioRxiv, arXiv, and public conference listings; some publisher listings and indexes could not be fully checked."
+    ],
+    "zh": [
+      "下一步值得用已知化合物检验谱库匹配的可靠性，再评估映射结果对通路解读的价值。本次检查涵盖 Nature 系列三刊 RSS、部分期刊索引、bioRxiv、arXiv 和公开会议目录；部分出版社列表及索引未能完整核查。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease",
+      "authors": [
+        "Sandeep Chenna",
+        "Umera Wajeed Pasha",
+        "Saleh Alwer",
+        "Stacey Blazuk",
+        "Joanne Cooney",
+        "Maximillian Fleming",
+        "Timothy Hulshof",
+        "Filippo Martinelli",
+        "Natalia Makosa",
+        "Jack McGoldrick",
+        "Jadzia Murphy",
+        "Bram Nap",
+        "Anusha Shivamadhu",
+        "Cyrille Thinnes",
+        "Ronan M T Fleming",
+        "Ines Thiele"
+      ],
+      "journal": "Nucleic Acids Research",
+      "url": "https://doi.org/10.1093/nar/gkag1243",
+      "doi": "10.1093/nar/gkag1243",
+      "year": "2026",
+      "first_online": "2026-12-04",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "期刊论文"
+      },
+      "read_scope": {
+        "en": "Publisher text: abstract, resource and analysis sections",
+        "zh": "出版社正文：摘要、资源与分析章节"
+      },
+      "commentary": {
+        "en": "VMH 2.0 adds structure and spectral search to a knowledge base with 7,056 metabolites and 25,665 reactions. With MS/MS data, the workflow can connect uploaded metabolomics records to VMH entries and the GNPS library, then place the mapped candidates in pathway and reaction-network context. The article describes a resource and its workflow, not an independent benchmark of spectral matching accuracy or isomer discrimination.",
+        "zh": "VMH 2.0 在包含 7,056 种代谢物和 25,665 条反应的知识库中新增结构与谱图检索。提供 MS/MS 数据时，可将上传的代谢组记录映射至 VMH 条目和 GNPS 谱库，再结合通路和反应网络解读候选物。论文说明了资源与分析流程，但未独立评测谱库匹配准确率或异构体区分能力。"
+      }
+    }
+  ]
+}
