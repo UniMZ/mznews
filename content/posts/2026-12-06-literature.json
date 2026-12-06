@@ -1,0 +1,94 @@
+{
+  "category": "Latest",
+  "date": "2026-12-06",
+  "slug": "literature-2026-12-06",
+  "title": {
+    "en": "Literature Brief (December 6, 2026)",
+    "zh": "2026年12月6日文献简报"
+  },
+  "summary": {
+    "en": "Two studies examine what mass spectrometry workflows actually cover: which parts of a metabolic network they capture, and which protein and peptide findings transfer across laboratories.",
+    "zh": "两篇研究从不同角度检验质谱流程的覆盖能力：代谢物落在网络的哪些区域，以及哪些蛋白和肽的鉴定结果能跨实验室复现。"
+  },
+  "body": {
+    "en": [
+      "When comparing workflows, report what could not be mapped and which identifications depend on the instrument, not just total counts. Coverage included selected journal feeds, PubMed and Crossref records, bioRxiv, arXiv feeds and public conference listings; several journal listings and the Europe PMC search could not be fully checked."
+    ],
+    "zh": [
+      "比较工作流时，除了总数，也值得报告哪些注释未能映射、哪些鉴定依赖仪器平台。本次检查涵盖部分期刊 RSS、PubMed 与 Crossref 记录、bioRxiv、arXiv 订阅源和公开会议目录；部分期刊列表及 Europe PMC 未能完整核查。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "An energy-based perspective for evaluating metabolic network coverage",
+      "authors": [
+        "Sandra Costa González",
+        "Clément Frainay",
+        "Fabien Jourdan"
+      ],
+      "journal": "Metabolomics",
+      "url": "https://doi.org/10.1007/s11306-026-02559-6",
+      "doi": "10.1007/s11306-026-02559-6",
+      "year": "2026",
+      "first_online": "2026-12-05",
+      "publication_status": {
+        "en": "Journal article, following a 2025 conference abstract",
+        "zh": "期刊论文，曾发表于 2025 年会议摘要"
+      },
+      "read_scope": {
+        "en": "Publisher text: methods, results and discussion; conference abstract",
+        "zh": "出版社正文：方法、结果与讨论；会议摘要"
+      },
+      "commentary": {
+        "en": "The study turns an idea presented in a 2025 conference abstract into a graph-based metric that weighs local connectivity against distribution across a metabolic network. In human blood LC–MS data mapped to Human1, the laboratory with 57 mapped metabolites had lower local coverage than one with 21, illustrating why annotation counts alone can mislead. The estimates apply only to mapped compounds and the chosen graph and parameters; they do not measure coverage of the whole metabolome.",
+        "zh": "论文将 2025 年会议摘要中的构想发展为图上的能量指标，衡量已注释代谢物的局部连接与网络分布。在映射到 Human1 的人血 LC–MS 数据中，一个实验室映射了 57 种代谢物，局部覆盖却低于仅映射 21 种的实验室，说明注释种数不能代替覆盖评估。结果受可映射化合物、参考图与参数限制，不能解释为整个代谢组的覆盖率。"
+      }
+    },
+    {
+      "title": "Toward Decentralized Proteome-Guided Precision Oncology: A Multicenter Proteomic Congruency Study",
+      "authors": [
+        "Florence Roux-Dalvai",
+        "Leanne E. Wybenga-Groot",
+        "Verena Goebeler",
+        "Agustina Conrrero",
+        "Zhaoguan Wu",
+        "Kirsty M. Ferguson",
+        "Craig D. Simpson",
+        "Christopher Savoie",
+        "Marc-André Déry",
+        "Chloé Jallabert",
+        "Pascaline Bories",
+        "Enes K. Ergin",
+        "Felix-Antoine Trifiro",
+        "Farah Jayousi",
+        "Junia Myung",
+        "Raoul Santiago",
+        "Jonathan W. Bush",
+        "Raveena Ramphal",
+        "Marie A. Brunet",
+        "Isabelle Sirois",
+        "Michael F. Moran",
+        "Arnaud Droit",
+        "Philipp F. Lange"
+      ],
+      "journal": "Journal of Proteome Research",
+      "url": "https://doi.org/10.1021/acs.jproteome.6c00636",
+      "doi": "10.1021/acs.jproteome.6c00636",
+      "year": "2026",
+      "first_online": "2026-12-05",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "期刊论文"
+      },
+      "read_scope": {
+        "en": "Author abstract; publisher metadata",
+        "zh": "作者摘要；出版社元数据"
+      },
+      "commentary": {
+        "en": "Four Canadian facilities used their own MS platforms and workflows to profile leukemia and solid-tumor cell lines. The author abstract reports concordant global protein profiles and agreement on selected proteins in one pediatric FFPE biopsy, while detecting peptides encoded by noncanonical open reading frames remained dependent on highly sensitive platforms. This is evidence for workflow transferability, not a head-to-head software comparison or broad clinical validation.",
+        "zh": "加拿大四家质谱中心各自使用本地平台和流程分析白血病及实体瘤细胞系；作者摘要报告整体蛋白谱一致，一份儿童 FFPE 活检中的部分蛋白也得到一致测量，但非经典开放阅读框编码的肽仍依赖高灵敏度平台。这提供了跨中心流程可迁移的证据，但不是软件对照，也不能外推为广泛的临床验证。"
+      }
+    }
+  ]
+}
