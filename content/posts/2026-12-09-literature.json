@@ -1,0 +1,51 @@
+{
+  "category": "Latest",
+  "date": "2026-12-09",
+  "slug": "literature-2026-12-09",
+  "title": {
+    "en": "Literature Brief (December 9, 2026)",
+    "zh": "2026年12月9日文献简报"
+  },
+  "summary": {
+    "zh": "同一个修饰位点，用谱图数量还是用离子强度估计占有率，结果可能相差数倍。今天的研究比较了这两种做法。",
+    "en": "Spectral counts and ion intensities can give several-fold different occupancy estimates for the same modification site. Today's study compares the two approaches."
+  },
+  "body": {
+    "en": [
+      "Spectral counts and ion intensities can give several-fold different occupancy estimates for the same modification site. Today's study compares the two approaches.",
+      "Standards with known occupancy would help test both estimators. Coverage was limited where journal advance-publication lists were not directly accessible."
+    ],
+    "zh": [
+      "同一个修饰位点，用谱图数量还是用离子强度估计占有率，结果可能相差数倍。今天的研究比较了这两种做法。",
+      "后续值得用已知占有率的标准样本检验两种估计。部分期刊的在线优先列表未能直接访问，相关覆盖有限。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "PTM Occupancy Estimation in Label-Free Quantitative Proteomics Using Global PTM Discovery",
+      "authors": [
+        "Peter L. Cruz Parrilla",
+        "Michael R. Shortreed",
+        "Lloyd M. Smith"
+      ],
+      "journal": "Journal of Proteome Research",
+      "year": "2026",
+      "first_online": "2026-12-08",
+      "doi": "10.1021/acs.jproteome.6c00813",
+      "url": "https://doi.org/10.1021/acs.jproteome.6c00813",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "期刊正式版"
+      },
+      "read_scope": {
+        "en": "Author abstract only",
+        "zh": "仅阅读作者摘要"
+      },
+      "commentary": {
+        "zh": "MetaMorpheus 在 Global PTM Discovery 与无标记定量流程中加入基于离子强度的位点占有率估计，并用 HeLa 数据比较两种估计：4,187 条位点观测覆盖 3,008 个位点和 27 类残基特异性修饰。部分谱图较多的位点，计数估计比强度估计高出数倍；强度法也避免了低谱图计数产生的离散分数。这个对比提示选择估计量会改变占有率读数，但两种估计的差异不能证明哪一种更接近真实占有率。",
+        "en": "MetaMorpheus adds an ion-intensity estimate of site occupancy to its Global PTM Discovery and label-free quantification workflow. In HeLa data, the comparison spans 4,187 observations at 3,008 sites across 27 residue-specific modifications: spectral counts yielded several-fold higher estimates at some sites with more spectra, while the intensity method avoided discrete fractions arising from small counts. The comparison shows that choosing an estimator can change reported occupancy, but it does not establish which estimate is closer to the true occupancy."
+      }
+    }
+  ]
+}
