@@ -1,0 +1,248 @@
+{
+  "category": "Latest",
+  "date": "2026-12-10",
+  "slug": "literature-2026-12-10",
+  "title": {
+    "en": "Literature Brief (December 10, 2026)",
+    "zh": "2026年12月10日文献简报"
+  },
+  "summary": {
+    "zh": "本期关注如何从串联质谱生成小分子结构、评估谱库的覆盖，以及用离子淌度和定量证据改进修饰肽与邻近蛋白的分析。",
+    "en": "This brief covers small-molecule structure generation from tandem mass spectra, spectral library coverage, and the use of ion mobility and quantitative evidence to analyze modified peptides and protein neighborhoods."
+  },
+  "body": {
+    "en": [
+      "This brief covers small-molecule structure generation from tandem mass spectra, spectral library coverage, and the use of ion mobility and quantitative evidence to analyze modified peptides and protein neighborhoods.",
+      "Structure generation, library coverage and proximity-interaction scoring answer different questions and should not be compared by a single hit rate. Coverage was limited where journal listings or preprint full texts were not directly accessible."
+    ],
+    "zh": [
+      "本期关注如何从串联质谱生成小分子结构、评估谱库的覆盖，以及用离子淌度和定量证据改进修饰肽与邻近蛋白的分析。",
+      "生成式结构解析、谱库覆盖和邻近互作评分回答的是不同问题，不能用同一个命中率比较。部分期刊列表和预印本正文未能直接访问，相关覆盖有限。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "SOUR: Scaling Synthetic Data for Small Molecule Structure Elucidation via Train- and Test-Time Guidance",
+      "authors": [
+        "Hongxuan Liu",
+        "Mrunali Manjrekar",
+        "Runzhong Wang",
+        "Connor W. Coley"
+      ],
+      "journal": "arXiv",
+      "first_online": "2026-12-09",
+      "doi": "10.48550/arXiv.2612.12176",
+      "url": "https://arxiv.org/abs/2612.12176v1",
+      "commentary": {
+        "zh": "SOUR 用实验谱引导合成训练样本的选择，再用模拟碎片反馈修订生成的结构。已知分子式时，NPLIB1 和 MassSpecGym 的首位平面结构命中率分别为 27.35% 和 17.98%，高于使用同一编码器的 MS-GPT（23.93% 和 14.29%）。评测用未标注测试谱做批量适配，不等同于冻结模型的外部验证，也不检验立体化学或未知分子式的情况。",
+        "en": "SOUR uses experimental spectra to select synthetic training examples, then uses simulated fragments to guide a revision of generated structures. With molecular formulas supplied, top-1 connectivity recovery was 27.35% on NPLIB1 and 17.98% on MassSpecGym, versus 23.93% and 14.29% for MS-GPT with the same encoder. The evaluation adapts to batches of unlabeled test spectra; it does not test a frozen model, stereochemical recovery, or unknown formulas."
+      },
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Methods, results and selected appendices",
+        "zh": "方法、结果及相关附录"
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Peptide-pocket concordance identifies protein targets from widespread proteomic responses to small molecules",
+      "authors": [
+        "Lang Zeng",
+        "Jiwei Wang",
+        "Lijia Tian",
+        "Jiawen Chen",
+        "Kun Wang",
+        "Yuhong Hu",
+        "Xiangming Yu",
+        "Meng Lu",
+        "Jiaxu Hong",
+        "Wenxu Hong",
+        "Feng Zhou"
+      ],
+      "journal": "bioRxiv",
+      "first_online": "2026-12-09",
+      "doi": "10.64898/2026.12.07.772103",
+      "commentary": {
+        "zh": "Pocket-TID 把有响应的肽段映射到蛋白结构，用距离加权的口袋覆盖区分局部聚集信号与分散响应。槲皮素案例中，17 个细胞系检测到 1,802 个响应蛋白，101 个通过结构阈值；作者以表面等离子体共振确认了其中一个候选靶点的直接结合。该验证不能推广到其余候选，结果仍取决于肽段覆盖和预测口袋质量。",
+        "en": "Pocket-TID maps responsive peptides to protein structures and uses distance-weighted coverage of predicted pockets to distinguish clustered signals from dispersed responses. In the quercetin case, 101 of 1,802 responsive proteins across 17 cell lines passed the structural threshold, and the authors confirmed direct binding for one candidate by surface plasmon resonance. That result does not validate the other candidates, and the method depends on peptide coverage and the quality of pocket predictions."
+      },
+      "url": "https://doi.org/10.64898/2026.12.07.772103",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract only",
+        "zh": "仅阅读作者摘要"
+      },
+      "year": "2026"
+    },
+    {
+      "title": "FLEXploDIA: Peptidoform Exploration of Spectral Libraries Enables Protein-Focused dia-PASEF Method Design and Validation",
+      "authors": [
+        "Deeptarup Biswas",
+        "Raagasahithi Yarrabadi",
+        "Kapish Potula",
+        "Liquan Liu",
+        "Saicharan Ghantasala",
+        "Maaike Beuvink",
+        "Oliver Schott",
+        "Sinead Greally",
+        "Hanno Steen",
+        "Judith Steen"
+      ],
+      "journal": "bioRxiv",
+      "first_online": "2026-12-07",
+      "doi": "10.64898/2026.12.03.770569",
+      "commentary": {
+        "zh": "FLEXploDIA 把目标蛋白的候选肽型映射到质荷比、离子淌度和保留时间空间，可据此设计采集窗口，并把采集后鉴定结果与谱库对照。作者用含 260,069 个前体的谱库测试该流程，展示了如何用位点特异性碎片区分共同隔离的位置异构体。这个数字是输入谱库规模，不是鉴定产出；摘要未给出独立定位误差校准。",
+        "en": "FLEXploDIA maps candidate peptidoforms of selected proteins by mass-to-charge ratio, ion mobility and retention time, then uses that evidence to design acquisition windows and compare observed identifications with the library. The authors tested the workflow on a library of 260,069 precursors and illustrate how site-determining fragments can distinguish co-isolated positional isomers. That count describes the input library, not identification yield; the abstract does not establish independent localization-error calibration."
+      },
+      "url": "https://doi.org/10.64898/2026.12.03.770569",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract only",
+        "zh": "仅阅读作者摘要"
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Beyond database size: chemical coverage and diversity of tandem mass spectrometry databases for metabolomics",
+      "authors": [
+        "Roger Giné",
+        "Clément Frainay",
+        "Jordi Capellades",
+        "Federico I. Brigante",
+        "Victoria Deleray",
+        "Jasmine Zemlin",
+        "Bashir Mayahi",
+        "Maria Vinaixa",
+        "Corinna Brungs",
+        "Steffen Neumann",
+        "Tytus Mak",
+        "Emma L. Schymanski",
+        "Pieter C. Dorrestein",
+        "Tomáš Pluskal",
+        "Fabien Jourdan",
+        "Oscar Yanes"
+      ],
+      "journal": "bioRxiv",
+      "first_online": "2026-12-08",
+      "doi": "10.64898/2026.12.05.771150",
+      "commentary": {
+        "zh": "研究比较了 13 套串联质谱资源，合计约 994 万张谱图、56.9 万个去重小分子，并用结构库、代谢网络、骨架和分子指纹评估覆盖。资源规模与化学空间覆盖并不总是同步，最常见的 1,000 个碎片离子约占全部观测的 45%–65%。这些结果有助于选择谱库和规划补测，但覆盖差异不能直接换算为未知样本的注释准确率。",
+        "en": "The study compares 13 tandem mass spectral resources spanning about 9.94 million spectra and 569,000 distinct small molecules, evaluating coverage against structure databases, metabolic networks, scaffolds and fingerprints. Larger resources did not always cover more chemical space, and the 1,000 most frequent fragment ions accounted for about 45–65% of observations. Coverage can guide library choice and future acquisitions, but it does not directly measure annotation accuracy on unknown samples."
+      },
+      "url": "https://doi.org/10.64898/2026.12.05.771150",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract only",
+        "zh": "仅阅读作者摘要"
+      },
+      "year": "2026"
+    },
+    {
+      "title": "ProxiMate: A sensitive and user-friendly tool for statistical scoring of proximity labeling mass spectrometry data",
+      "authors": [
+        "Isaac B Plutzer",
+        "Dhaval P Bhatt",
+        "Regan Williamson",
+        "Emily M Wilkerson",
+        "Dennis Goldfarb",
+        "Michael Major"
+      ],
+      "journal": "bioRxiv",
+      "first_online": "2026-12-08",
+      "doi": "10.64898/2026.12.04.771469",
+      "commentary": {
+        "zh": "ProxiMate 为 SAINT 加入按候选互作蛋白建模的缺失值估计，为 CompPASS 的 WD 统计量加入置换式错误发现率估计。Human Cell Map 及 KRAS、PCM1 案例显示，两种方法提供互补证据，有助于找回低丰度和已知互作候选。已知互作富集不是独立的错误率校准，也不能证明邻近蛋白直接结合。",
+        "en": "ProxiMate adds prey-specific missing-value modeling to SAINT and permutation-based false discovery rate estimation to the CompPASS WD statistic. The Human Cell Map benchmark and KRAS and PCM1 case studies suggest complementary evidence for recovering low-abundance and known interaction candidates. Enrichment for known interactions does not independently calibrate the estimated error rates or establish direct binding."
+      },
+      "url": "https://doi.org/10.64898/2026.12.04.771469",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract only",
+        "zh": "仅阅读作者摘要"
+      },
+      "year": "2026"
+    },
+    {
+      "title": "An automated proximity proteomics platform for unbiased method benchmarking and cross-verification",
+      "authors": [
+        "Zijuan Zhang",
+        "Yicheng Lu",
+        "Wenjie Lu",
+        "Zeyu Liu",
+        "Xuanzhen Pan",
+        "Yiting Liu",
+        "Huaijin Zhang",
+        "Yantong Li",
+        "Yanling Zhang",
+        "Conggang Zhang",
+        "Ying Chen",
+        "Wei Qin"
+      ],
+      "journal": "Nature Methods",
+      "first_online": "2026-12-09",
+      "doi": "10.1038/s41592-026-03383-5",
+      "commentary": {
+        "zh": "这套自动化流程把多种邻近标记方法放在同一框架下比较，以富集强度、空间对照和参考蛋白集合衡量检测表现。BioID 在受测的静态内质网膜场景表现较好，APEX2 更适合受测动态结构，作者报告不同方法交叉支持能提高候选可信度。参考集合和阴性对照是近似标准，不代表完整互作真值；这里比较的也是流程而非新的谱图鉴定算法。",
+        "en": "The automated workflow compares proximity labeling approaches using enrichment, spatial controls and reference protein sets. BioID performed well in the tested static endoplasmic-reticulum membrane setting, while APEX2 performed better for the tested dynamic structures; the authors report that cross-method agreement increased confidence in candidates. The reference sets and negative controls are proxies, not comprehensive interaction ground truth, and this is a workflow benchmark rather than a new spectrum-identification algorithm."
+      },
+      "url": "https://doi.org/10.1038/s41592-026-03383-5",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "期刊正式版"
+      },
+      "read_scope": {
+        "en": "Abstract and available figure captions",
+        "zh": "摘要及可访问图注"
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Quantitation of Human Milk Oligosaccharides in the Absence of Standards—an Empirical-Based Method Using Structure-Based Response Factors",
+      "authors": [
+        "Aaron D. Stacy",
+        "Kalyn V. Amezcua",
+        "Anita Vinjamuri",
+        "Daniela Hampel",
+        "M. Munirul Islam",
+        "Gilberto Kac",
+        "Sophie Moore",
+        "Lindsay Allen",
+        "Carlito B. Lebrilla"
+      ],
+      "journal": "Analytical Chemistry",
+      "first_online": "2026-12-09",
+      "doi": "10.1021/acs.analchem.6c01753",
+      "commentary": {
+        "zh": "作者用 17 种标准品的实测 LC–MS 响应因子，估计另外 86 种结构相关的人乳低聚糖的浓度。该方法能在供体样本中区分与 Secretor 表型相关的组成差异，但无标准品的读数仍是半定量；摘要未报告这些浓度的独立校验。",
+        "en": "The authors transfer measured LC–MS response factors from 17 standards to estimate concentrations of 86 structurally related human milk oligosaccharides. The workflow distinguished composition differences associated with Secretor phenotype in donor samples, but values without standards remain semiquantitative; the abstract does not report independent validation of those concentrations."
+      },
+      "url": "https://doi.org/10.1021/acs.analchem.6c01753",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "期刊正式版"
+      },
+      "read_scope": {
+        "en": "Author abstract only",
+        "zh": "仅阅读作者摘要"
+      },
+      "year": "2026"
+    }
+  ]
+}
