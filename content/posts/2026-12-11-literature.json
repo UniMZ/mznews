@@ -1,0 +1,135 @@
+{
+  "category": "Latest",
+  "date": "2026-12-11",
+  "slug": "literature-2026-12-11",
+  "title": {
+    "en": "Literature Brief (December 11, 2026)",
+    "zh": "2026年12月11日文献简报"
+  },
+  "summary": {
+    "zh": "本期聚焦四种可复用的质谱分析思路：自动编排工作流、用时间分辨实验检验碎裂预测、为 DESI-MS 谱图比较设置不确定区，以及利用诊断碎片估计脂质位置异构体比例。",
+    "en": "This brief covers four reusable approaches in mass spectrometry: agent-driven workflow orchestration, time-resolved tests of fragmentation prediction, uncertainty-aware DESI-MS spectral comparisons, and diagnostic fragments for estimating lipid positional-isomer ratios."
+  },
+  "body": {
+    "en": [
+      "A practical takeaway is to validate tool execution, spectral discrimination, and structural or quantitative accuracy separately. Coverage included Nature journal feeds, online journal listings, preprints, and literature indexes. Access to some publisher pages was limited; the selected papers are discussed on the basis of their author abstracts."
+    ],
+    "zh": [
+      "研发上值得把工具可运行、谱图可区分和结构或比例估计准确分开验证。本期查阅了 Nature 系列 RSS、期刊在线条目、预印本及文献索引；部分出版方页面访问受限，入选论文均按作者摘要解读。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "OpenMS Skills enables agentic AI for mass spectrometry data analysis",
+      "authors": [
+        "Jiayi Li",
+        "Jiaqing Li",
+        "Joshua Charkow",
+        "Hannes Rost"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-09",
+      "doi": "10.64898/2026.12.07.772098",
+      "url": "https://doi.org/10.64898/2026.12.07.772098",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "The authors packaged OpenMS tools and workflows into 158 reusable skills. In tests across 151 TOPP tools, the skills cut total wall-clock time by 45.6% and token use by 53.8%, with all tools running successfully. A single lipidomics data-preparation workflow returned consistent results in 100 runs, and ChatMRM recovered 97.4% of manually annotated peptides at an empirical FDR of 5% or less; neither result establishes reliability across new datasets or arbitrary workflows.",
+        "zh": "作者把 OpenMS 工具和操作流程封装为 158 项可复用技能；在 151 个 TOPP 工具的测试中，使用技能使总耗时下降 45.6%、词元用量下降 53.8%，工具运行成功率为 100%。一条脂质组学数据准备流程重复 100 次结果一致，ChatMRM 在经验 FDR 不高于 5% 时找回 97.4% 的人工标注肽段；这些结果支持继续评估自动化编排，但不能证明在新数据或任意任务上同样可靠。"
+      }
+    },
+    {
+      "title": "Energy- and Time-Resolved Fragmentation Reveals the Strengths and Limitations of EI-MS Prediction Models",
+      "authors": [
+        "Sung Kwon",
+        "Eleftheria Travlou",
+        "Jonathan Schöps",
+        "Johannes Gorges",
+        "Stefan Grimme",
+        "Marcos Dantus"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "year": "2026",
+      "first_online": "2026-12-09",
+      "doi": "10.1021/acs.jpclett.6c03338",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03338",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式版"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "The authors used femtosecond strong-field ionization under conditions that reproduced the 70 eV EI spectrum of L-methionine methyl ester, then compared an energy–time fragmentation map with three QCxMS/QCxMS2 workflows. All three recovered most fragment masses but tended to underestimate or miss delayed channels, particularly those appearing at higher laser intensities. This motivates evaluation beyond fragment-mass matches, but one compound cannot establish a general model ranking.",
+        "zh": "作者用飞秒强场电离在能复现 L-蛋氨酸甲酯 70 eV EI 谱的条件下构建碎裂的能量–时间图，对照三种 QCxMS/QCxMS2 流程。三者能重现多数碎片质量，但容易低估或漏掉延迟出现、尤其需要更高激光强度才出现的通道；这提示评测不能只看碎片是否命中，但单一化合物不足以给模型作通用排序。"
+      }
+    },
+    {
+      "title": "Self-Referenced Thresholding Strategy for Determining the Consistency of Ink Entries by DESI-MS",
+      "authors": [
+        "Ying Chen",
+        "Yiting Yuan",
+        "Xingzhou Han",
+        "Mingyuan Wang",
+        "Zilong Chen",
+        "Da Qin",
+        "Wei Shao",
+        "Guangming Huang",
+        "Zhuanghao Hou"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "first_online": "2026-12-10",
+      "doi": "10.1021/acs.analchem.6c05434",
+      "url": "https://doi.org/10.1021/acs.analchem.6c05434",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式版"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "The method bootstraps DESI-MS spectra from a reference stroke to estimate cosine-similarity variability and set two decision thresholds with an inconclusive region. In tests on 134 commercial black gel pens, all same-pen entries were called consistent, and false acceptance for different pens of the same brand fell from 6.4% with fixed cutoffs to 0.7%. The sample-specific thresholding approach merits separate validation on other MS imaging data.",
+        "zh": "该方法对参照笔迹的 DESI-MS 谱图做自助重采样，用余弦相似度的波动估计两个判定阈值，允许结果为“不确定”。在 134 支市售黑色中性笔的试验中，同笔笔迹均被判为一致，同品牌不同笔的误接受率由固定阈值的 6.4% 降至 0.7%；这种按样本估计阈值的思路值得在其他成像质谱数据集上单独验证。"
+      }
+    },
+    {
+      "title": "Relative sn-Isomer Quantification of Phosphatidylglycerol Using Manganese Complexation and Electrospray Ionization Tandem Mass Spectrometry",
+      "authors": [
+        "Sara Amer",
+        "Xilai Li",
+        "Haven Wilson",
+        "Julia Laskin"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "first_online": "2026-12-10",
+      "doi": "10.1021/acs.analchem.6c03696",
+      "url": "https://doi.org/10.1021/acs.analchem.6c03696",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式版"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "Collision-induced dissociation of manganese-adducted phosphatidylglycerols produces diagnostic fragments after sequential acyl-chain loss and a 56 Da neutral loss. Their ratio gave a linear calibration with R² = 0.994 for the PG 16:0/18:1 standards. The authors quantified this pair in mouse brain extracts but assessed other endogenous PGs only semiquantitatively, so the response relation should not be assumed to transfer across lipid species.",
+        "zh": "锰加合磷脂酰甘油经碰撞诱导解离后，一对先失去脂肪酰链、再发生 56 Da 中性丢失的碎片可用于估计 sn 位置异构体比例；PG 16:0/18:1 标准品的线性校准 R² 为 0.994。作者用该校准定量小鼠脑提取物中的这对异构体，其余内源 PG 仅作半定量，因此不能把同一响应关系直接外推到其他脂种。"
+      }
+    }
+  ]
+}
