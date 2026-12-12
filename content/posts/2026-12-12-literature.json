@@ -1,0 +1,135 @@
+{
+  "category": "Latest",
+  "date": "2026-12-12",
+  "slug": "literature-2026-12-12",
+  "title": {
+    "en": "Literature Brief (December 12, 2026)",
+    "zh": "2026年12月12日文献简报"
+  },
+  "summary": {
+    "zh": "本期关注三种质谱结果判读问题：如何区分质量相近的修饰、如何为磷酸化位点排序候选激酶，以及不同软件能否给出一致的寡核苷酸鉴定。",
+    "en": "This brief covers three problems in interpreting mass spectrometry results: distinguishing modifications with similar masses, ranking candidate kinases for phosphosites, and testing whether different search engines agree on oligonucleotide identifications."
+  },
+  "body": {
+    "en": [
+      "Across these studies, model predictions and agreement between tools are not substitutes for independent chemical or biological evidence. Coverage included Nature journal feeds, online journal listings, preprints and literature indexes; access to some publisher pages and indexes was limited."
+    ],
+    "zh": [
+      "三个案例都提示，模型预测或软件一致性不能替代独立的化学或生物证据。本期查阅了 Nature 系列 RSS、期刊在线条目、预印本及文献索引；部分出版方与索引访问受限。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Prosit-PTM learns the unseen through data augmentation for PTM discovery",
+      "authors": [
+        "Wassim Gabriel",
+        "Daniel P. Zolg",
+        "Victor Giurcoiu",
+        "Omar Shouman",
+        "Polina Prokofeva",
+        "Florian Seefried",
+        "Florian P. Bayer",
+        "Ludwig Lautenbacher",
+        "Armin Soleymaniniya",
+        "Franziska Hackbarth",
+        "Karsten Schnatbaum",
+        "Johannes Zerweck",
+        "Tobias Knaute",
+        "Bernard Delanghe",
+        "Andreas Huhmer",
+        "Holger Wenschuh",
+        "Ulf Reimer",
+        "Christina Ludwig",
+        "Guillaume Médard",
+        "Bernhard Kuster",
+        "Mathias Wilhelm"
+      ],
+      "journal": "Nature Methods",
+      "year": "2026",
+      "first_online": "2026-12-11",
+      "doi": "10.1038/s41592-026-03392-4",
+      "url": "https://doi.org/10.1038/s41592-026-03392-4",
+      "publication_status": {
+        "en": "Journal version; adds open-search evaluation",
+        "zh": "正式版；新增开放搜索评测"
+      },
+      "read_scope": {
+        "en": "Selected results and methods; compared with preprint v2",
+        "zh": "部分结果和方法，已与预印本 v2 对照"
+      },
+      "commentary": {
+        "zh": "正式版在原有的修饰肽谱图与保留时间预测之外，新增了组蛋白开放搜索的候选消歧：即使乙酰化和胍基化候选匹配到同一组碎片峰，也可利用预测的相对强度区分，作者用合成参考肽核对了这两类修饰的谱图。报告的 0.9% 来自与同一数据集闭合搜索结果的比较，不是独立校准的修饰误报率；值得单独评估这套方法对其他样品和近等质量修饰的适用性。",
+        "en": "Beyond the peptide-spectrum and retention-time prediction in the preprint, the journal version adds a histone open-search evaluation. Predicted fragment intensities helped distinguish acetylation from guanidination even when the same peaks matched, and the authors checked the spectra for both modifications with synthetic reference peptides. The reported 0.9% uses closed-search assignments on the same data as a proxy, not an independently calibrated modification error rate."
+      }
+    },
+    {
+      "title": "Structure-based prediction of kinase signalling across evolution",
+      "authors": [
+        "Souradeep Basu",
+        "Michal Zielinski",
+        "Yannis Assael",
+        "Joseph Curran",
+        "Anne Mottram",
+        "Natasha Latysheva",
+        "Josh Abramson",
+        "Charlie Taylor",
+        "Andrew Cowie",
+        "Akvilė Žemgulytė",
+        "Lindsay Willmore",
+        "Nigel Leung",
+        "Zoi Tsangalidou",
+        "Sebastian Nowozin",
+        "John Jumper",
+        "Demis Hassabis",
+        "Paul Nurse",
+        "Pushmeet Kohli"
+      ],
+      "journal": "Google DeepMind / Francis Crick Institute",
+      "year": "2026",
+      "first_online": "2026-12-10",
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "publication_status": {
+        "en": "Author-hosted preprint",
+        "zh": "作者公开预印本"
+      },
+      "read_scope": {
+        "en": "Selected results, figures and methods notes",
+        "zh": "部分结果、图表和方法说明"
+      },
+      "commentary": {
+        "zh": "AlphaFold Kinome 用三维结构给磷酸化位点排序候选上游激酶；在 617 个人类留出位点上，已知激酶的中位排名为第 12，位置特异性打分矩阵为第 33。裂殖酵母的定量磷酸化组学在扰动后检出 16 个 Ark1 依赖位点，模型将 Ark1 在其中 13 个位点排入前五；这不证明所有位点都是直接底物，也不能外推到整个激酶组，完整方法、代码和权重尚未公开。",
+        "en": "AlphaFold Kinome uses three-dimensional structure to rank candidate upstream kinases for phosphosites. Across 617 held-out human sites the median rank of a known kinase was 12, versus 33 for a position-specific scoring matrix. Quantitative phosphoproteomics identified 16 Ark1-dependent sites after perturbation in fission yeast; Ark1 was ranked in the top five for 13 of them. This does not establish direct phosphorylation at every site or kinome-wide validation, and complete methods, code and weights are not yet available."
+      }
+    },
+    {
+      "title": "Performance Evaluation of Search Engines for Oligonucleotide Identification from LC–MS/MS Data",
+      "authors": [
+        "Jing Feng",
+        "Xipeng Ma",
+        "Eugene G. Mueller",
+        "Seongho Kim",
+        "Craig J. McClain",
+        "Liqing He",
+        "Xiang Zhang"
+      ],
+      "journal": "Journal of the American Society for Mass Spectrometry",
+      "year": "2026",
+      "first_online": "2026-12-02",
+      "doi": "10.1021/jasms.6c00402",
+      "url": "https://doi.org/10.1021/jasms.6c00402",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式版"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "zh": "作者用合成寡核苷酸和生物样本酶切数据比较四个开源 LC–MS/MS 搜索引擎。在各引擎标称 5% FDR 下，大肠杆菌 rRNA 的 RNase T1 酶切仅有 2 条寡核苷酸被四者共同鉴定，RNase A 酶切则没有；不同碰撞能量和可变修饰搜索也改变结果。低重合说明结论对流程敏感，但不能据此判断哪套工具更准确，或把多引擎共识视为真值。",
+        "en": "The authors compared four open-source LC–MS/MS search engines using synthetic oligonucleotides and biological digests. At a nominal 5% FDR, all four agreed on only two oligonucleotides in the RNase T1 digest of E. coli rRNA and on none in the RNase A digest; collision energy and variable-modification searches also affected results. Low overlap shows workflow dependence, but it neither ranks accuracy nor makes consensus a ground truth."
+      }
+    }
+  ]
+}
