@@ -1,0 +1,111 @@
+{
+  "category": "Latest",
+  "date": "2026-12-13",
+  "slug": "literature-2026-12-13",
+  "title": {
+    "en": "Literature Brief (December 13, 2026)",
+    "zh": "2026年12月13日文献简报"
+  },
+  "summary": {
+    "en": "Today’s studies use known reference structures, adduct-specific fragments and instrument response functions to recover information that a single measure of similarity or raw signal can miss.",
+    "zh": "本期关注三类容易被单一相似度或原始信号掩盖的证据：参考结构中的保留子结构、不同加合物的诊断碎片，以及仪器响应重叠下的颗粒聚集信号。"
+  },
+  "body": {
+    "en": [
+      "Today’s studies use known reference structures, adduct-specific fragments and instrument response functions to recover information that a single measure of similarity or raw signal can miss.",
+      "An important next step is to test whether these additional signals reduce misannotations in independent datasets. Coverage includes journal listings, preprints and bibliographic indexes; some publisher pages were inaccessible, and the summaries are based on author abstracts."
+    ],
+    "zh": [
+      "本期关注三类容易被单一相似度或原始信号掩盖的证据：参考结构中的保留子结构、不同加合物的诊断碎片，以及仪器响应重叠下的颗粒聚集信号。",
+      "后续值得比较的是这些额外证据能否在独立数据中减少误注释。期刊在线目录、预印本及文献索引已筛查；部分出版方页面无法直接读取，入选结论以作者摘要为限。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Rethinking spectral similarity in metabolomics through spectrum-to-reference similarity",
+      "authors": [
+        "Yan Zhou Chen",
+        "Frederick Zhang",
+        "Soha Hassoun"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-11",
+      "doi": "10.64898/2026.12.09.772733",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772733v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "MolHighlighter compares a query MS/MS spectrum against a reference spectrum with a known structure and predicts which atoms of the reference may be conserved in the query. The authors report a Spearman correlation of 0.710 between predicted structural conservation and fingerprint Tanimoto similarity, versus 0.361 for conventional spectral similarity; the amino acid-conjugated bile acid substructures suggested by stool data remain candidate annotations, not confirmed compound identities.",
+        "zh": "MolHighlighter 将查询 MS/MS 与已知结构的参考谱对照，预测参考分子的哪些原子可能也存在于查询分子中。作者报告，预测的结构保留比例与指纹 Tanimoto 相似度的 Spearman ρ 为 0.710，常规谱图相似度为 0.361；粪便数据中提示的氨基酸缀合胆汁酸子结构仍是候选注释，不能当成化合物确证。"
+      }
+    },
+    {
+      "title": "A call to acquire MS/MS data on adducts in untargeted metabolomics: Differentiating sugar phosphates as a case study",
+      "authors": [
+        "Triston Groff",
+        "Yunwon Kang",
+        "Michaela Schwaiger-Haber",
+        "Ronald Fowle-Grider",
+        "Kevin Cho",
+        "Allison B. Grenell",
+        "Hao Zhang",
+        "Gary J. Patti"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-10",
+      "doi": "10.64898/2026.12.07.771973",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771973v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "The authors used NIST23 to identify more than 9,000 associations between substructures and precursor-ion types, then tested fragmentation differences in sugar phosphate standards. A sodium-adduct MRM transition distinguished coeluting inositol 1-phosphate from glucose 1-phosphate in mouse brain, illustrating why libraries should retain fragmentation evidence for different adducts; transfer to other compound classes was not established.",
+        "zh": "作者从 NIST23 谱库筛出 9,000 余个子结构与前体离子类型的关联，再用标准品检验糖磷酸异构体的碎裂差异。小鼠脑样品中，一条钠加合物的 MRM 离子对区分了共洗脱的肌醇 1-磷酸与葡萄糖 1-磷酸；这为谱库保留不同加合物的碎片证据提供了实例，但尚不能推广到其他化合物类别。"
+      }
+    },
+    {
+      "title": "Number-Resolved Aggregation Kinetics of Gold Nanoparticles via Single-Particle ICP−MS",
+      "authors": [
+        "Hongwu Li",
+        "Dexing Li",
+        "Yinglu Ji",
+        "Yuting Guo",
+        "Chunhui Wang",
+        "Min Zhu",
+        "Xiaochun Wu",
+        "Guanglu Ge"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "first_online": "2026-12-12",
+      "doi": "10.1021/acs.analchem.6c03862",
+      "url": "https://doi.org/10.1021/acs.analchem.6c03862",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式发表"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "Deconvolution with an instrument response function improved separation of signals from particles with different aggregation numbers in single-particle ICP-MS. The authors checked the method with controlled binary mixtures and tracked concentrations of gold nanoparticle monomers, dimers, trimers and larger aggregates over time. Measured kinetics deviated from model predictions at low initial particle number concentrations, especially for smaller particles, and transfer to other materials was not established.",
+        "zh": "作者利用仪器响应函数反卷积，改善单颗粒 ICP-MS 中不同聚集数的信号分辨，并以受控二元混合物检验；随后追踪了金纳米颗粒单体、二聚体、三聚体及更大聚集体的浓度随时间变化。低起始颗粒数浓度下，尤其是较小颗粒，实测动力学偏离模型预测，跨材料适用性仍未验证。"
+      }
+    }
+  ]
+}
