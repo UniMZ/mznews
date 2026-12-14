@@ -1,0 +1,89 @@
+{
+  "category": "Latest",
+  "date": "2026-12-14",
+  "slug": "literature-2026-12-14",
+  "title": {
+    "en": "Literature Brief (December 14, 2026)",
+    "zh": "2026年12月14日文献简报"
+  },
+  "summary": {
+    "en": "Two studies tackle different bottlenecks in mass spectrometry: searching large spectral libraries efficiently and reacquiring informative peptides for protein–ligand binding curves.",
+    "zh": "两篇研究分别处理质谱分析中的两个瓶颈：如何加快大规模谱库检索，以及如何选择值得靶向重采的肽段来测定结合曲线。"
+  },
+  "body": {
+    "en": [
+      "Two studies tackle different bottlenecks in mass spectrometry: searching large spectral libraries efficiently and reacquiring informative peptides for protein–ligand binding curves.",
+      "The next checks are whether faster library search preserves recall and whether targeted reacquisition consistently improves binding curves in independent data. Coverage includes journal listings, preprints and bibliographic indexes. Some publisher pages were inaccessible; benchmark details were not independently verified."
+    ],
+    "zh": [
+      "两篇研究分别处理质谱分析中的两个瓶颈：如何加快大规模谱库检索，以及如何选择值得靶向重采的肽段来测定结合曲线。",
+      "后续值得关注谱库加速能否保住检索召回，以及靶向重采能否在独立数据中稳定改善结合曲线。已检查期刊在线目录、预印本和文献索引；部分页面不可直读，评测细节尚未独立核查。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Matchms 1.0 - A Python library for large-scale processing and comparisons of tandem mass spectra",
+      "authors": [
+        "Julian Pollmann",
+        "Niek F. de Jonge",
+        "Luca Cappelletti",
+        "Roman Bushuiev",
+        "Adriano Rutz",
+        "Rosina Torres Ortega",
+        "Tornike Onoprishvili",
+        "Marco Visani",
+        "Pierre-Marie Allard",
+        "Justin J.J. van der Hooft",
+        "Helge Hecht",
+        "Florian Huber"
+      ],
+      "journal": "ChemRxiv",
+      "year": "2026",
+      "first_online": "2026-12-08",
+      "doi": "10.26434/chemrxiv.15013584/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15013584/v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract and software documentation",
+        "zh": "作者摘要与软件文档"
+      },
+      "commentary": {
+        "en": "Matchms 1.0 processes spectral collections using column-oriented metadata and sparse fragment storage, with reusable indexes for cosine and modified-cosine searches. The authors report 10- to 1,000-fold speedups for common metadata and fragment operations and up to about three orders of magnitude for indexed similarity calculations. These gains are relative to earlier implementations on selected workloads; speedups on other hardware and approximate-search recall were not verified.",
+        "zh": "Matchms 1.0 用列式元数据和稀疏碎片存储整批处理谱图，并为余弦和修正余弦检索建立可复用的索引。作者基准中，常见元数据和碎片操作加速 10–1,000 倍，索引相似度计算最高加速约三个数量级；这些是特定负载与旧实现的对比，未核验其他硬件上的加速或近似检索的召回。"
+      }
+    },
+    {
+      "title": "A limited proteolysis pipeline for target deconvolution enables intelligent data acquisition strategies and reveals dynamics of protein complex architecture",
+      "authors": [
+        "Alex J. Bott",
+        "Christopher D. McGann",
+        "Emmanuella Owolabi",
+        "Joao A. Paulo",
+        "Edward L. Huttlin",
+        "Steven P. Gygi",
+        "Jonathan G. Van Vranken"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-10",
+      "doi": "10.64898/2026.12.07.771435",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771435v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "作者摘要"
+      },
+      "commentary": {
+        "en": "SL-TMT-PELSA uses plate-based isobaric labeling to quantify peptides after limited proteolysis; in a study of nine compounds, the authors report more than 100,000 quantified peptides per experiment without missing values and validated CAMKK2 as an off-target in cells. TargetDig uses responsive peptides from a discovery run to guide real-time acquisition and improve binding curves in an unfractionated run; peptides mapping near predicted complex interfaces do not by themselves establish direct binding.",
+        "zh": "SL-TMT-PELSA 用板式同量异位标记对有限蛋白水解后的肽段定量；作者在九种化合物的研究中报告每次实验可定量逾 10 万条肽且无缺失，并在细胞中验证了 CAMKK2 脱靶。targetDig 则用发现实验选出的响应肽段引导实时采集，在未分级样品中改善结合曲线；肽段落在预测复合物界面附近并不足以证明直接结合。"
+      }
+    }
+  ]
+}
