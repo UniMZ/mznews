@@ -1,0 +1,165 @@
+{
+  "category": "Latest",
+  "date": "2026-12-15",
+  "slug": "literature-2026-12-15",
+  "title": {
+    "en": "Literature Brief (December 15, 2026)",
+    "zh": "2026年12月15日文献简报"
+  },
+  "summary": {
+    "en": "Today’s studies ask how much confidence to place in computational outputs from mass spectrometry: peptide matches, MALDI classifications and image or molecular annotations.",
+    "zh": "今天的研究关注如何判断质谱计算结果的可信度，从肽谱匹配、MALDI 分类，到图像或分子注释。"
+  },
+  "body": {
+    "en": [
+      "Today’s studies ask how much confidence to place in computational outputs from mass spectrometry: peptide matches, MALDI classifications and image or molecular annotations.",
+      "A priority is to test whether ordering and error rates remain reliable on new instruments and samples or in other laboratories, with parameters and thresholds held fixed. Coverage included official Nature feeds, journal listings, preprints and bibliographic indexes; some publisher or index requests were rate-limited."
+    ],
+    "zh": [
+      "今天的研究关注如何判断质谱计算结果的可信度，从肽谱匹配、MALDI 分类，到图像或分子注释。",
+      "值得优先验证的是：固定参数与阈值后，方法换到新仪器、样本或实验室时，排序和错误率是否仍可靠。已查 Nature 官方订阅源、期刊目录、预印本和文献索引；部分期刊入口或索引限流。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "De novo peptide sequencing rescoring and false discovery rate estimation with Winnow",
+      "authors": [
+        "Jemma Daniel",
+        "Amandla Mabona",
+        "Henrik Servais Janssen Knudsen",
+        "Rachel Catzel",
+        "Kevin Michael Eloff",
+        "Erwin M. Schoof",
+        "Nicolas Lopez Carranza",
+        "Timothy P. Jenkins",
+        "Jeroen Van Goey",
+        "Konstantinos Kalogeropoulos"
+      ],
+      "journal": "Nature Communications",
+      "year": "2026",
+      "first_online": "2026-12-11",
+      "doi": "10.1038/s41467-026-80056-z",
+      "url": "https://www.nature.com/articles/s41467-026-80056-z",
+      "publication_status": {
+        "en": "Peer-reviewed article in press",
+        "zh": "同行评审预览版，非最终出版版"
+      },
+      "read_scope": {
+        "en": "Selected Results, Methods and figures in the journal preview; compared with arXiv v2",
+        "zh": "已读期刊预览版部分结果、方法与图，并与 arXiv v2 比对"
+      },
+      "commentary": {
+        "en": "The journal preview extends the 2025 preprint with Casanovo and π-PrimeNovo evaluations and comparisons with NovoBoard and Glissade at separate reporting levels. On the newly added Astral data, Winnow improved match ordering but was overconfident relative to the authors’ proxy benchmark; analysis of the existing EThcD panel also points to a mismatch between b/y-oriented features and c/z-rich spectra. Ranking and error-rate calibration warrant separate validation, and database-derived labels are not ground truth for novel sequences.",
+        "zh": "相较 2025 年预印本，期刊预览版新增 Casanovo、π-PrimeNovo 的肽谱匹配评测，以及与 NovoBoard、Glissade 的分层比较。新增 Astral 数据上，Winnow 改善了匹配排序，却相对作者的代理基准偏乐观；旧有 EThcD 数据的失败分析也提示，偏重 b/y 峰的特征不宜直接迁移到 c/z 丰富的谱图。排序与错误率校准应分开验证，数据库代理标签也不能为新序列提供真值。"
+      }
+    },
+    {
+      "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
+      "authors": [
+        "Sanghyun Lee",
+        "Seungho Han",
+        "Kwangsoo Kim"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-14",
+      "doi": "10.64898/2026.12.10.773108",
+      "url": "https://doi.org/10.64898/2026.12.10.773108",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract and deposited metadata",
+        "zh": "已读作者摘要与登记元数据"
+      },
+      "commentary": {
+        "en": "The model learns cell and neighborhood representations from fluorescence spatial proteomics alone and applies its frozen embeddings to nine held-out cohorts, eight from imaging mass cytometry. In patient-grouped cell-type evaluation, mean macro-F1 was 0.601 versus 0.576 for measured markers. It led in only five cohorts, however, and measured markers performed better on the scGraph metric, so the average improvement does not establish a universal cross-modality advantage.",
+        "zh": "模型只用荧光空间蛋白组数据预训练，以细胞及邻域构图，再把冻结表征用于 9 个留出队列，其中 8 个来自成像质谱流式（IMC）。按患者分组的细胞类型评测中，平均 macro-F1 为 0.601，直接用实测标记为 0.576；但只在 5 个队列领先，且实测标记在 scGraph 指标上更好，因此不能把平均提升视为普遍的跨模态优势。"
+      }
+    },
+    {
+      "title": "Impact of preprocessing strategies for MALDI-TOF mass spectrometry data on machine learning-based antimicrobial resistance prediction",
+      "authors": [
+        "Dominic Enders",
+        "Niklas Wiesmann",
+        "Antje Westendorf",
+        "Thomas Maier",
+        "Frieder Schaumburg",
+        "Raphael Koch"
+      ],
+      "journal": "npj Antimicrobials and Resistance",
+      "year": "2026",
+      "first_online": "2026-12-10",
+      "doi": "10.1038/s44259-026-00305-5",
+      "url": "https://www.nature.com/articles/s44259-026-00305-5",
+      "publication_status": {
+        "en": "Version of record",
+        "zh": "正式版"
+      },
+      "read_scope": {
+        "en": "Selected Results and Methods",
+        "zh": "已读部分结果与方法"
+      },
+      "commentary": {
+        "en": "The study separates mass-axis calibration from linear, dynamic and exponential binning for MALDI-TOF. Calibration generally improved local classification, and nonlinear bins sometimes maintained similar performance with fewer features. Some preprocessing benefits persisted on DRIAMS-A, but external performance was limited, highlighting the difference between better preprocessing and cross-site model transfer.",
+        "zh": "研究将 MALDI-TOF 的质量轴校准与线性、动态和指数分箱分开比较：校准总体改善本地分类，非线性分箱有时能用较少特征达到相近表现。将本地预处理参数和模型带到 DRIAMS-A 后，部分处理仍有帮助，但外部表现受限，提示应分开检验谱图预处理的收益和模型的跨站点泛化。"
+      }
+    },
+    {
+      "title": "Protein Module Detection Analysis in Single-Cell Proteomics",
+      "authors": [
+        "Enes Sefa Ayar",
+        "Laurent Gatto"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-14",
+      "doi": "10.64898/2026.12.11.773216",
+      "url": "https://doi.org/10.64898/2026.12.11.773216",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract and deposited metadata",
+        "zh": "已读作者摘要与登记元数据"
+      },
+      "commentary": {
+        "en": "Across seven public single-cell proteomics datasets, four preprocessing strategies and nine module detection methods yielded 16,347 module sets. Preprocessing had the largest impact; single-cell-specific preprocessing paired with spectral clustering or self-organizing maps gave more coherent annotations relative to randomized modules. The resulting modules favored well-quantified proteins, and annotation coherence does not independently verify protein interactions.",
+        "zh": "作者在 7 个公开单细胞蛋白组数据集上组合 4 种预处理策略与 9 种模块检测方法，得到 16,347 套结果；预处理对模块组成的影响最大。以 KEGG、GO 注释和随机模块为参照，单细胞专用预处理搭配谱聚类或自组织映射的结果更一致，但偏向量化充分的蛋白，注释一致性也不等于独立验证了蛋白互作。"
+      }
+    },
+    {
+      "title": "GlycoRNA-MF: An integrated platform for extracting glycoRNA molecular features from mass spectrometry data",
+      "authors": [
+        "Tingting Wang",
+        "Zibo Wang",
+        "Feifei Qu",
+        "Peixin Guan",
+        "Li Yi",
+        "Zhuocheng Liu",
+        "Junjie Cheng",
+        "Yixuan Xie"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-10",
+      "doi": "10.64898/2026.12.08.772463",
+      "url": "https://doi.org/10.64898/2026.12.08.772463",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract and deposited metadata",
+        "zh": "已读作者摘要与登记元数据"
+      },
+      "commentary": {
+        "en": "GlycoRNA-MF profiles released glycans, modified nucleosides and intact glyconucleosides in three modes, with an interface for inspecting chromatographic peaks, supporting spectra and relative abundance. The authors demonstrate profiling in two human glioma cell lines; the abstract does not establish independent quantitative or structural annotation performance.",
+        "zh": "GlycoRNA-MF 分别提取释放糖链、修饰核苷和完整糖基核苷的信号，并在界面中并排呈现色谱峰、支持谱图和相对丰度。两种人胶质瘤细胞系展示了流程能比较分子特征，但摘要没有提供独立的定量或结构注释基准。"
+      }
+    }
+  ]
+}
