@@ -1,0 +1,154 @@
+{
+  "category": "Latest",
+  "date": "2026-12-16",
+  "slug": "literature-2026-12-16",
+  "title": {
+    "en": "Literature Brief (December 16, 2026)",
+    "zh": "2026年12月16日文献简报"
+  },
+  "summary": {
+    "zh": "今天的四篇研究分别关注肽谱重打分、小分子结构检索、代谢时间序列和空间蛋白组可视化。",
+    "en": "Today’s four studies cover peptide-spectrum rescoring, small-molecule structure retrieval, metabolite time series and spatial proteomics visualization."
+  },
+  "body": {
+    "zh": [
+      "今天的四篇研究分别关注肽谱重打分、小分子结构检索、代谢时间序列和空间蛋白组可视化。",
+      "下一步尤其值得验证的是：重打分在独立采集中的错误率是否可靠，以及碎裂先验能否在更换候选库后仍改善结构检索。本次筛查包括 Nature 官方订阅源、部分分析化学和生物信息期刊目录、预印本及 PubMed；ChemRxiv、部分期刊和索引访问受限。"
+    ],
+    "en": [
+      "Today’s four studies cover peptide-spectrum rescoring, small-molecule structure retrieval, metabolite time series and spatial proteomics visualization.",
+      "Two priorities for follow-up are error-rate calibration on independent acquisitions and testing whether fragmentation priors still improve structure retrieval with a different candidate library. Coverage included official Nature feeds, selected analytical chemistry and bioinformatics journal listings, preprints and PubMed. Access to ChemRxiv, some journal listings and some indexes was limited."
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "π-UltraProt: a multimodal foundation model with run-adaptive rescoring for proteomics mass spectrometry",
+      "authors": [
+        "Pan Liu",
+        "Tianze Ling",
+        "Yifan Li",
+        "Zikun Wang",
+        "Chenming Xu",
+        "Yunhua Zhong",
+        "Jingbo Zhou",
+        "Shaorong Chen",
+        "Lecheng Zhang",
+        "Yixuan Du",
+        "Bozhen Hu",
+        "Zhiyuan Yuan",
+        "Yuqiang Li",
+        "Fuchu He",
+        "Stan Z. Li",
+        "Cheng Chang",
+        "Jun Xia"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-15",
+      "doi": "10.64898/2026.12.12.773531",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773531v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract and repository documentation",
+        "zh": "已读作者摘要与仓库说明"
+      },
+      "commentary": {
+        "en": "π-UltraProt pretrains a 266-million-parameter model on 136 million annotated peptide-spectrum matches to share representations across search, de novo sequencing and spectral clustering. UltraProt+ adapts to each run using agreement between the native search and the model, without using target/decoy labels for that adaptation; the authors report recovering more reproducible HLA-I ligands. Agreement within a run is not independent error-rate calibration, and the abstract does not establish transfer to acquisitions with no overlap with pretraining.",
+        "zh": "π-UltraProt 用 1.36 亿条已注释肽谱匹配预训练 2.66 亿参数模型，让数据库检索、从头测序和谱图聚类共享表征。UltraProt+ 根据原生搜索和模型在单次采集内的一致性做自适应重打分，适配时不用目标/诱饵标签；作者报告回收到更多可重复检出的 HLA-I 配体。采集内的一致性不能替代独立错误率校准，摘要也不足以判断它在与预训练完全不重叠的采集上能否保持表现。"
+      }
+    },
+    {
+      "title": "Physics-Informed Fine-Grained Alignment for Structure Elucidation in Mass Spectrometry",
+      "authors": [
+        "Wentao Wei",
+        "Xichen Sun",
+        "Xinye Yang",
+        "Yu Wang",
+        "Jiahua Rao",
+        "Yuedong Yang"
+      ],
+      "journal": "arXiv",
+      "year": "2026",
+      "first_online": "2026-12-10",
+      "doi": "10.48550/arXiv.2612.14462",
+      "url": "https://arxiv.org/abs/2612.14462v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Selected methods, results and tables in the preprint",
+        "zh": "已读预印本部分方法、结果和表格"
+      },
+      "commentary": {
+        "en": "PiFA uses simulated peak–fragment links as weak supervision during training, while aligning whole spectra with candidate molecular graphs. On the authors’ MassSpecGym comparison, top-1 retrieval was 17.19% with mass-restricted candidates and 13.87% with formula-restricted candidates, versus 15.13% and 11.85% for JESTR. These are candidate-library results; the simulated links are not experimentally confirmed fragment assignments.",
+        "zh": "PiFA 在训练中用模拟的峰—碎片对应关系提供弱监督，同时对齐整张谱图与候选分子图。在作者的 MassSpecGym 对照中，按质量和分子式限定候选时，首位命中率分别为 17.19% 和 13.87%，JESTR 分别为 15.13% 和 11.85%。结果依赖候选库，模拟对应关系也不是实验确认的碎片归属。"
+      }
+    },
+    {
+      "title": "MetaboDynamics: A Bayesian Approach to Quantifying the Plasticity of Longitudinal Metabolite Abundances",
+      "authors": [
+        "Katja Danielzik",
+        "Kexu Xiang",
+        "Dzmitry Mukha",
+        "Simo Kitanovski",
+        "Verena Jendrossek",
+        "Tomer Shlomi",
+        "Johann Matschke",
+        "Daniel Hoffmann"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-13",
+      "doi": "10.64898/2026.12.10.771662",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.771662v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract",
+        "zh": "已读作者摘要"
+      },
+      "commentary": {
+        "en": "MetaboDynamics jointly models metabolite abundances and cell counts with a Bayesian hierarchy, propagating uncertainty when comparing trajectory shape across conditions with destructive sampling. In nine cancer cell lines, greater nucleotide-metabolite trajectory plasticity was associated with faster resolution of γH2AX foci. That readout is a proxy; the association neither establishes causality nor demonstrates transfer beyond this experiment.",
+        "zh": "MetaboDynamics 用分层贝叶斯模型联合拟合代谢物丰度和细胞数，在比较破坏性取样条件下的时间轨迹形状时传播不确定性。作者在九种癌细胞系中观察到，核苷酸代谢物的轨迹可塑性越高，γH2AX 焦点消退越快。焦点消退只是代理指标，这一关联不能证明因果，也未证明方法可迁移到其他实验。"
+      }
+    },
+    {
+      "title": "ROI Protein Browser: from tissue regions of interest to publication-ready spatial omics figures",
+      "authors": [
+        "Bianca Ribeiro de Souza",
+        "Erik Gomez-Cardona",
+        "Jehan Nazri",
+        "Maryam Aletaha",
+        "Haniyeh Ghaffari-Nazari",
+        "Mahlegha Ghavami",
+        "Chinten James Lim",
+        "Gregor S. D. Reid",
+        "Philipp F. Lange"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "first_online": "2026-12-13",
+      "doi": "10.64898/2026.12.12.773555",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773555v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Author abstract and selected source documentation",
+        "zh": "已读作者摘要及部分源码说明"
+      },
+      "commentary": {
+        "en": "ROI Protein Browser overlays measured region-level values on tissue images and exports feature views in a consistent style. The authors demonstrate it with deep visual proteomics, immunofluorescence-guided phosphoproteomics and spot-level spatial transcriptomics. The viewer works after quantification: the ROI identifiers and image alignment still need checking, and an overlay does not validate identification or statistical inference.",
+        "zh": "ROI Protein Browser 把已经测得的区域级数据叠加到组织图像上，并以统一样式批量导出不同特征的视图。作者展示了深度视觉蛋白组、免疫荧光引导的磷酸化蛋白组和点位级空间转录组案例。它用于定量之后的解读，区域标识与图像对齐仍须核对，叠图不能验证鉴定或统计推断。"
+      }
+    }
+  ]
+}
