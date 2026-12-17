@@ -1,0 +1,160 @@
+{
+  "category": "Latest",
+  "date": "2026-12-17",
+  "slug": "literature-2026-12-17",
+  "title": {
+    "zh": "2026年12月17日文献简报",
+    "en": "Literature Brief (December 17, 2026)"
+  },
+  "summary": {
+    "zh": "本期关注小分子结构候选如何生成和排序、脂质位点如何由诊断碎片判别，以及高场离子淌度和成像分析怎样影响下游解释。",
+    "en": "This issue covers how small-molecule candidates are generated and ranked, how diagnostic fragments resolve lipid positions, and how high-field ion mobility and imaging workflows shape interpretation."
+  },
+  "body": {
+    "zh": [
+      "本期关注小分子结构候选如何生成和排序、脂质位点如何由诊断碎片判别，以及高场离子淌度和成像分析怎样影响下游解释。",
+      "值得优先验证的是更换候选库后结构排序能否保持，以及换平台后脂质注释和成像分析能否复用。本次筛查覆盖 Nature 官方订阅源、部分分析化学和蛋白组期刊、预印本及可用索引；部分期刊目录和索引访问受限。"
+    ],
+    "en": [
+      "This issue covers how small-molecule candidates are generated and ranked, how diagnostic fragments resolve lipid positions, and how high-field ion mobility and imaging workflows shape interpretation.",
+      "Priorities for follow-up are whether structure ranking holds up with different candidate libraries and whether lipid annotation and imaging workflows transfer across platforms. Screening covered official Nature feeds, selected analytical chemistry and proteomics journals, preprints and available indexes; access to some journal listings and indexes was limited."
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "TwinCut combines fingerprint prediction with learned graph-cut rates for candidate ranking from tandem mass spectra",
+      "authors": [
+        "Ajay Choudhary",
+        "Aayushi Chatterji"
+      ],
+      "journal": "ChemRxiv",
+      "first_online": "2026-12-14",
+      "doi": "10.26434/chemrxiv.15013876/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15013876/v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Abstract only",
+        "zh": "仅摘要"
+      },
+      "commentary": {
+        "zh": "TwinCut 将 MIST 预测的分子指纹与图神经网络对一键、两键断裂所产生碎片质量的匹配证据结合，用于同分子式候选排序。作者在预注册的 1,771 个 GNPS 分子上报告，按分子计的首位命中率比 MIST 高 15.2 个百分点；但在 MassBank 上未达到相对内部集成模型的预设非劣效门槛，因此换库后仍需单独验证。",
+        "en": "TwinCut ranks same-formula candidates by combining MIST-predicted fingerprints with evidence from a graph neural network that matches measured peaks to fragment masses from one- and two-bond cuts. In a preregistered GNPS test on 1,771 molecules, the authors report a 15.2 percentage-point gain in molecule-weighted top-1 accuracy over MIST, but the method missed its prespecified noninferiority margin against an internal ensemble on MassBank."
+      },
+      "year": "2026"
+    },
+    {
+      "title": "UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra",
+      "authors": [
+        "Yanting Li",
+        "Lei Wang",
+        "Wen-Cai Ye",
+        "Enyan Dai",
+        "Li Liu"
+      ],
+      "journal": "arXiv",
+      "first_online": "2026-12-16",
+      "doi": "10.48550/arXiv.2612.23572",
+      "url": "https://arxiv.org/abs/2612.23572v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Full text and appendices",
+        "zh": "全文及附录"
+      },
+      "commentary": {
+        "zh": "UniMS 让谱图模拟和结构推断共享表示，并用模拟谱辅助从头生成的候选重排。在 MassSpecGym 的 17,556 条谱图中，未知分子式时正确二维结构只进入 14.47% 的原始候选池，最终前十命中率为 12.90%，而已知分子式时为 20.35%。这表明应优先改善候选覆盖；评测未验证立体化学或负离子模式。",
+        "en": "UniMS shares representations between spectrum simulation and structure inference, using simulated spectra to rerank generated candidates. On 17,556 MassSpecGym spectra, the correct 2D structure reached the raw candidate pool for only 14.47% of spectra when the formula was unknown; top-10 accuracy was 12.90%, versus 20.35% with a known formula. Candidate coverage is a clear bottleneck, and the evaluation does not establish stereochemical or negative-ion performance."
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Sodium Adduct EAD MS/MS with Postcolumn Sodium Infusion Enables sn-Position-Resolved Phospholipidomics",
+      "authors": [
+        "Kuniyoshi Shimizu",
+        "Yuki Matsuzawa",
+        "Yuto Kurizaki",
+        "Hiroaki Takeda",
+        "Fumika Mi-ichi",
+        "Hiroshi Tsugawa"
+      ],
+      "journal": "Journal of the American Society for Mass Spectrometry",
+      "first_online": "2026-12-16",
+      "doi": "10.1021/jasms.6c00361",
+      "url": "https://pubs.acs.org/doi/10.1021/jasms.6c00361",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "期刊正式版"
+      },
+      "read_scope": {
+        "en": "Abstract only",
+        "zh": "仅摘要"
+      },
+      "commentary": {
+        "zh": "作者将钠加合物电子活化解离（EAD）的诊断碎片规则纳入 MS-DIAL，用于标注磷脂脂肪链的 sn 位点。标准品中，PE、PI 和 PS 的钠加合物给出了可判别 sn-1 的碎片，诊断离子的线性校准范围跨约 1.3–2 个数量级；生物应用只展示了一个菌株，尚不足以验证跨平台的注释表现。",
+        "en": "The authors add diagnostic fragments from sodium-adduct electron-activated dissociation (EAD) to MS-DIAL rules for assigning phospholipid sn-positions. PE, PI and PS standards yielded sn-1 diagnostic fragments, with linear calibration ranges spanning about 1.3–2 orders of magnitude. The biological demonstration used one strain and does not establish annotation performance across platforms."
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Direct experimental and theoretical evidence of spatiotemporal high-field effects in high-resolution traveling wave ion mobility separations",
+      "authors": [
+        "Paige E. Robinson",
+        "Wiljones Djoutsop",
+        "Noah D. Roberts",
+        "Leyan Hua",
+        "Carlos Larriba-Andaluz",
+        "Gabe Nagy"
+      ],
+      "journal": "ChemRxiv",
+      "first_online": "2026-12-13",
+      "doi": "10.26434/chemrxiv.15013852/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15013852/v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Abstract only",
+        "zh": "仅摘要"
+      },
+      "commentary": {
+        "zh": "作者以理论上具有相同碰撞截面的同位素体作对照，发现高场行波离子淌度下的分离幅度明显大于经典低场约化质量关系的预测，IMoS 2 输运模拟复现了趋势。对建模和校准的启示是需考虑离子经历的时变电场；有限校准物上的结果还不能给出通用的碰撞截面校正。",
+        "en": "Using isotopologues expected to have identical collision cross sections, the authors observed larger separations under high-field traveling-wave conditions than classical low-field reduced-mass scaling predicts. IMoS 2 transport simulations reproduced the trend. The results motivate accounting for time-varying fields in mobility models and calibration, but do not establish a general cross-section correction."
+      },
+      "year": "2026"
+    },
+    {
+      "title": "MSIAgent: An Autonomous Large Language Model Agent for Mass Spectrometry Imaging",
+      "authors": [
+        "Xindi Tang",
+        "Xingpeng Sun",
+        "Alyssa Moore",
+        "Emerson Hernly",
+        "Julia Laskin"
+      ],
+      "journal": "ChemRxiv",
+      "first_online": "2026-12-15",
+      "doi": "10.26434/chemrxiv.15014052/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15014052/v1",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本 v1"
+      },
+      "read_scope": {
+        "en": "Abstract only",
+        "zh": "仅摘要"
+      },
+      "commentary": {
+        "zh": "MSIAgent 把离子图、特征提取、区域选择和统计比较接入可记录操作步骤的语言模型代理。在既有小鼠脑 nano-DESI 数据上，作者重现了已报道的区域脂质差异；六个受测模型中三个通过全部 25 次任务运行，其余成功率为 64%–80%，尚无独立样本或跨平台验证。",
+        "en": "MSIAgent connects ion imaging, feature detection, region selection and statistical comparison to a language-model agent that records its analysis steps. It reproduced a reported regional lipid difference in existing mouse-brain nano-DESI data. Three of six models passed all 25 task runs and the others achieved 64–80%; independent samples and cross-platform performance were not evaluated."
+      },
+      "year": "2026"
+    }
+  ]
+}
