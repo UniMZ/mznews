@@ -1,0 +1,279 @@
+{
+  "slug": "literature-2026-12-24",
+  "date": "2026-12-24",
+  "category": "Latest",
+  "title": {
+    "en": "Literature Brief (December 24, 2026)",
+    "zh": "2026年12月24日文献简报"
+  },
+  "summary": {
+    "zh": "本期关注小分子注释的风险控制和跨实验室可靠性、DIA解卷积与重新积分、碎片结构实验证据、空间多组学，以及测序基准和自动化质控。",
+    "en": "Today's selection covers risk control and cross-laboratory reliability for molecular annotation, DIA fragment attribution and reintegration, experimental evidence for fragment structures, spatial multi-omics, sequencing benchmarks and automated QC."
+  },
+  "body": {
+    "en": [
+      "Research direction: evaluate retrieval, evidence attribution, quantification and error calibration separately, preserving the distinction between original detection and reintegration and testing against independent or cross-source references. Coverage includes Nature RSS feeds, selected journal listings, PubMed, Europe PMC, Crossref, arXiv and bioRxiv; direct access to parts of ACS, MCP, OUP and Wiley was restricted, and some bioRxiv pages timed out. No experiments were reproduced."
+    ],
+    "zh": [
+      "研究方向：分别评价候选检索、证据归属、定量与错误校准，尤其应保留原始检测与再积分的区别，并采用跨来源或独立真值检验。覆盖：Nature系列RSS、部分期刊在线列表、PubMed、Europe PMC、Crossref、arXiv及bioRxiv等；ACS、MCP、OUP、Wiley部分直开受限，bioRxiv部分分页超时，未复现实验。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra",
+      "authors": [
+        "Mira Jürgens",
+        "Gaetan De Waele",
+        "Morteza Rakhshaninejad",
+        "Willem Waegeman"
+      ],
+      "journal": "Journal of Cheminformatics",
+      "year": "2026",
+      "url": "https://doi.org/10.1186/s13321-026-01337-9",
+      "commentary": {
+        "en": "On MassSpecGym, the authors compare uncertainty at the embedding, fingerprint and candidate-retrieval levels; total retrieval uncertainty is the strongest rejection criterion, with inexpensive first-order confidence also competitive. Selection with guaranteed risk offers a finite-sample bound for accepted annotations given independent calibration from the query distribution and the true structure in the candidate pool, not an identification FDR guarantee across arbitrary laboratories.",
+        "zh": "在MassSpecGym中系统比较输入嵌入距离、分子指纹不确定性和候选检索层不确定性，发现检索层总不确定性最适合拒绝高风险注释，廉价的一阶检索置信度亦是强基线。基于独立校准集的SGR可对接受注释的风险给出有限样本概率保证，但要求校准与查询同分布且正确结构在候选库内，不能迁移为任意实验室的鉴定FDR保证。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "en": "Journal article (earlier arXiv preprint)",
+        "zh": "正式期刊版（已有arXiv预印本）"
+      },
+      "read_scope": {
+        "en": "Article methods and results",
+        "zh": "主文方法与结果"
+      },
+      "doi": "10.1186/s13321-026-01337-9"
+    },
+    {
+      "title": "FreeDIA: Search-Free Pretraining for DIA De Novo Peptide Sequencing",
+      "authors": [
+        "Seungheun Baek",
+        "Eunha Lee",
+        "Yan Ting Chok",
+        "Jaewoo Kang"
+      ],
+      "journal": "arXiv",
+      "year": "2026",
+      "url": "https://doi.org/10.48550/arXiv.2612.36468",
+      "commentary": {
+        "en": "FreeDIA pretrains on chromatographic precursor–fragment attribution from 372 CPTAC DIA runs without search labels, retains co-isolated and background traces, then learns peptide decoding and reranking. On unseen-peptide OC/UTI tests, peptide recall was 43.55%/43.68% versus DIANovo's 37.46%/37.74%; it did not lead every held-out-run setting, and downstream supervision still uses database-search labels and supplied precursor m/z and charge.",
+        "zh": "从372个CPTAC DIA运行中用DIA-Umpire的色谱归属进行无需数据库搜索标签的预训练，保留共隔离与背景碎片轨迹，再训练肽序列解码和候选重排序。未见肽测试OC/UTI的肽级召回率为43.55%/43.68%，DIANovo为37.46%/37.74%；但部分运行留出测试并非全面领先，下游监督仍需数据库搜索标签，输入也需已给定前体m/z与电荷。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本v1"
+      },
+      "read_scope": {
+        "en": "Article and appendices",
+        "zh": "正文及附录"
+      },
+      "doi": "10.48550/arXiv.2612.36468"
+    },
+    {
+      "title": "Improved quantitation in data-independent acquisition proteomics via retention time boundary imputation",
+      "authors": [
+        "Lincoln Harris",
+        "Michael Riffle",
+        "Nicholas Shulman",
+        "William E. Fondrie",
+        "Christine C. Wu",
+        "Danielle P. Johnson Erickson",
+        "Alec Morimoto",
+        "Benjamin A. Shaver",
+        "Taylor N. Stein",
+        "Ning Cao",
+        "Eric C. Ford",
+        "William Stafford Noble",
+        "Michael J. MacCoss"
+      ],
+      "journal": "Nature Communications",
+      "year": "2026",
+      "url": "https://doi.org/10.1038/s41467-026-81264-3",
+      "commentary": {
+        "en": "Nettle estimates missing retention-time boundaries and integrates measured chromatographic signal with Skyline instead of filling abundance values, an approach introduced in its 2025 preprint. In the journal article's abundance-biased mixed-missingness holdout, MSE was 0.17 versus 0.40 for MissForest, with DIA-NN quantities as proxy truth; both arms reported 347 peptide identifications in the 0% human dilution, highlighting interference and identity uncertainty. Reintegrated area does not establish acceptor-run identification.",
+        "zh": "Nettle将缺失丰度问题转化为保留时间边界估计，再以Skyline重新积分实际色谱信号；该思想已见2025年预印本。期刊版偏向低丰度的混合缺失遮蔽中MSE为0.17，MissForest为0.40，但参照为DIA-NN测量值而非独立真值；0%人源稀释样本两组均有347个肽鉴定，提示干扰与归属风险，重新积分不能视为受体运行鉴定。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "en": "Peer-reviewed early article (earlier bioRxiv preprint)",
+        "zh": "同行评审在线接受稿（已有bioRxiv预印本）"
+      },
+      "read_scope": {
+        "en": "Indexed Results and Discussion",
+        "zh": "出版方索引的结果与讨论"
+      },
+      "doi": "10.1038/s41467-026-81264-3"
+    },
+    {
+      "title": "Spectroscopic Validation of MS/MS Fragment Ion Structures Predicted by Mechanistic Fragmentation Modeling",
+      "authors": [
+        "Lara van Tetering",
+        "Lieke Bianchi",
+        "Anne Kramer",
+        "Zoltan Takáts",
+        "Jonathan Martens",
+        "Giel Berden",
+        "Béla Paizs",
+        "Jos Oomens"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c07358",
+      "commentary": {
+        "en": "Infrared ion spectroscopy and quantum chemistry test UFM predictions for CID fragments: all five precursor protonation sites were predicted correctly, but some products have competing isomeric structures or kinetic trapping. About 80% of phenylalanine's ammonia-loss m/z 149 population was assigned to the higher-energy phenonium structure, illustrating why pathway accessibility matters; this small chemical panel does not establish broad accuracy, and the research deFrag build is available by collaboration.",
+        "zh": "利用红外离子光谱与量子化学计算验证UFM预测的CID碎片结构，五个苯丙氨酸及其异构体的前体质子化位置均预测正确，但部分产物存在多个同质量结构或动力学俘获；例如苯丙氨酸脱氨的m/z 149产物约80%为较高能的phenonium结构。结果支持在碎裂模型中纳入路径可达性和动力学竞争，小样本不能代表整个化学空间，研究版deFrag需合作获取。"
+      },
+      "first_online": "2026-12-19",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "正式期刊版"
+      },
+      "read_scope": {
+        "en": "Indexed methods and selected results",
+        "zh": "出版方索引的方法与部分结果"
+      },
+      "doi": "10.1021/acs.analchem.6c07358"
+    },
+    {
+      "title": "Cross-Laboratory Reliability of Tandem Mass Spectral Library Shortlists: Coverage Failures and Identity Uncertainty",
+      "authors": [
+        "Arvin Gupta"
+      ],
+      "journal": "ChemRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.26434/chemrxiv.15014201/v2",
+      "commentary": {
+        "en": "With 100,135 MassBank spectra and 29 held-out contributors, nominal 90% conformal coverage was 89.93% across pooled reference-present queries but averaged 80.20% by contributor, with five below 50%. Version 2 adds a fixed top-two comparison achieving 98.83% coverage in seven later ring-trial laboratories with a smaller mean shortlist than standard calibration; provisional identities and the limited trial constrain generalization.",
+        "zh": "用100,135条MassBank谱图对29个留出贡献者校准短名单：名义90%覆盖时，参考结构存在的合并查询覆盖89.93%，贡献者平均仅80.20%，5个低于50%。在v2新增的固定top-2对照中，后续7个实验室覆盖98.83%，且平均名单短于标准校准；该结果与有限环试验及暂定身份有关，不能保证任意跨实验室覆盖。"
+      },
+      "first_online": "2026-12-23",
+      "publication_status": {
+        "en": "Preprint v2 (v1 December 17)",
+        "zh": "预印本v2（v1为12月17日）"
+      },
+      "read_scope": {
+        "en": "Deposited abstract; v1 and v2 comparison",
+        "zh": "登记摘要及v1/v2摘要比较"
+      },
+      "doi": "10.26434/chemrxiv.15014201/v2"
+    },
+    {
+      "title": "Integrated metabolomics and proteomics from voxelated cortical hemispheres of adult rhesus monkeys",
+      "authors": [
+        "Qiuyi Wu",
+        "Alev M. Brigande",
+        "Michael W. Lutz",
+        "Pixu Shi",
+        "Anita A. Disney"
+      ],
+      "journal": "Scientific Reports",
+      "year": "2026",
+      "url": "https://doi.org/10.1038/s41598-026-80544-8",
+      "commentary": {
+        "en": "Paired voxel aliquots measured by LC/FIA-MS metabolomics and DIA proteomics are reduced using PChclust and integrated by graph-Laplacian-regularized sparse CCA, introduced in the April preprint. The tagged correction log shows excluding 63 commercial plasma QC rows reduced retained A27 metabolites from 343 to 300 without changing its 508 mapped voxels; the two animals supplied 233 and 508 mapped voxels, not 741 independent biological subjects or direct MS images.",
+        "zh": "对同一物理切分体素的LC/FIA-MS代谢组与DIA蛋白组实行PChclust特征压缩，再以图拉普拉斯正则化稀疏CCA识别跨组学空间成分；核心方法已见4月预印本。作者修订记录显示在A27排除63条商业血浆QC行后保留代谢物由343降至300，映射体素仍508；两只动物分别233/508体素，不是741个独立生物样本，也不是直接成像质谱。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "en": "Article in Press (earlier bioRxiv preprint)",
+        "zh": "在线接受稿（已有bioRxiv预印本）"
+      },
+      "read_scope": {
+        "en": "Indexed abstract and Table 1; tagged revision log",
+        "zh": "出版方摘要与表1，作者版本修订记录"
+      },
+      "doi": "10.1038/s41598-026-80544-8"
+    },
+    {
+      "title": "DLDN‑Bench: A Benchmark Framework for Deep Learning de Novo Peptide Sequencing in Proteomics",
+      "authors": [
+        "Jannik Schneider",
+        "Sonja Hartwig",
+        "Alexandra Chadt",
+        "Stefan Lehr",
+        "Hadi Al-Hasani",
+        "Michael Turewicz"
+      ],
+      "journal": "Bioinformatics Advances",
+      "year": "2026",
+      "url": "https://doi.org/10.1093/bioadv/vbag386",
+      "commentary": {
+        "en": "DLDN-Bench provides an extensible, standardized evaluation workflow for de novo peptide sequencing, using PRIDE human skeletal-muscle spectra and agreement among database-search engines as proxy truth to compare precision and coverage. The framework appeared in a June preprint; consensus is not independent sequence truth, and transfer to unusual peptides, other tissues and acquisition modes remains limited.",
+        "zh": "面向de novo肽测序构建可扩展的统一评价流程，以PRIDE人骨骼肌质谱数据和多个数据库搜索引擎一致结果作为伪真值，提供深度学习及传统方法的精度与覆盖比较。核心框架已在6月预印本公开，适合作为可重用基准，但跨引擎一致性不是独立序列真值，对非典型肽、不同组织和采集模式的外推仍有限。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "en": "Accepted manuscript (earlier bioRxiv preprint)",
+        "zh": "在线接受稿（已有bioRxiv预印本）"
+      },
+      "read_scope": {
+        "en": "Journal deposited abstract and preprint abstract",
+        "zh": "期刊登记摘要及预印本摘要"
+      },
+      "doi": "10.1093/bioadv/vbag386"
+    },
+    {
+      "title": "AlphaKraken: a robust and scalable pipeline for fully automated proteomics raw data analysis",
+      "authors": [
+        "Schwoerer, M.",
+        "Skowronek, P.",
+        "Baggio Lorenz, M.",
+        "Heymann, T.",
+        "Paron, I.",
+        "Strauss, M. T.",
+        "Mueller-Reif, J. B.",
+        "Mann, M."
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.21.775702",
+      "commentary": {
+        "en": "AlphaKraken automates acquisition monitoring, checksum-verified backup, command-line processing and QC metric storage, with web/API access and anomaly alerts. The authors report over 370,000 raw files (600 TB) processed over more than two years from up to 13 instruments across three vendors; operational scale does not validate the statistical accuracy of every analysis engine or independent laboratory deployments.",
+        "zh": "AlphaKraken把采集监控、校验备份、命令行分析和QC指标入库串联为自动化流水线，并提供Web/API接口及异常告警。作者报告两年多处理了超过37万原始文件（600 TB），最多13台三厂商仪器；运行规模证明工程可用性，不代表每个分析引擎的统计准确性或独立实验室部署效果。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "en": "Preprint v1",
+        "zh": "预印本v1"
+      },
+      "read_scope": {
+        "en": "Official deposited abstract and complete deposited byline",
+        "zh": "官方登记摘要及完整登记作者名单"
+      },
+      "doi": "10.64898/2026.12.21.775702"
+    },
+    {
+      "title": "Isotope Post-Translational Modification (IsoPTM-DIA): Proof of Principle for Unambiguously Identifying Protein Modifications",
+      "authors": [
+        "Rashmi Karki",
+        "Alina M. Garcia",
+        "Hannah Mathew",
+        "Francisca N. L. Vitorino",
+        "Xingyu Liu",
+        "Yixuan Xie",
+        "Zongtao Lin",
+        "Benjamin A. Garcia"
+      ],
+      "journal": "Journal of the American Society for Mass Spectrometry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/jasms.6c00230",
+      "commentary": {
+        "en": "IsoPTM-DIA combines chemoenzymatic isotope labeling with DIA, detecting matched light/heavy peptide ions at both MS1 and MS2 as extra evidence for modification assignment. Proof-of-principle experiments cover O-GlcNAc, histone acetylation and arginylation without enrichment; the design motivates paired-detection algorithms, but is not yet a validated large-scale automatic search or site-level error calibration method.",
+        "zh": "IsoPTM-DIA结合化学酶促同位素标记和DIA，在MS1与MS2层匹配轻重肽离子，作为PTM指认的辅助证据；作者在O-GlcNAc、组蛋白乙酰化及精氨酰化模型中展示了无需富集的可行性。该实验设计为配对检测算法提供依据，但尚不是经大规模验证的自动搜索软件，也未证明全局或位点级错误校准。"
+      },
+      "first_online": "2026-12-23",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "正式期刊版"
+      },
+      "read_scope": {
+        "en": "Publisher-deposited abstract",
+        "zh": "出版方登记摘要"
+      },
+      "doi": "10.1021/jasms.6c00230"
+    }
+  ]
+}
