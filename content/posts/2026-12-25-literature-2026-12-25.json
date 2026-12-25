@@ -1,0 +1,180 @@
+{
+  "slug": "literature-2026-12-25",
+  "date": "2026-12-25",
+  "category": "Latest",
+  "title": {
+    "en": "Literature Brief (December 25, 2026)",
+    "zh": "2026年12月25日文献简报"
+  },
+  "summary": {
+    "zh": "本期关注前体信息驱动的实时碎裂、群体基因组指导的蛋白搜索空间、糖型变化与蛋白丰度的分离，以及成像定量校准和跨来源评测。",
+    "en": "Today's selection covers precursor-informed real-time fragmentation, population-genome-guided protein search spaces, separation of glycoform and protein abundance changes, imaging calibration, and evaluation across data sources."
+  },
+  "body": {
+    "en": [
+      "Research direction: validate precursor-product feature recognition, candidate search-space optimization, structural and quantitative evidence, and cross-source calibration separately. Coverage includes selected Nature RSS feeds, journal listings and publisher indexing, PubMed, Europe PMC, Crossref and preprint indexes. Direct access to Nature Communications, Scientific Reports and Genome Biology failed; parts of ACS, MCP, OUP and Wiley were restricted, the bioRxiv API timed out and the arXiv API was rate-limited. Coverage was not exhaustive; no experiments were reproduced."
+    ],
+    "zh": [
+      "研究方向：把前体衍生物信号识别、候选搜索空间优化、结构与定量证据及跨来源校准分开验证。今日覆盖Nature部分RSS、期刊在线目录与出版方索引、PubMed、Europe PMC、Crossref及预印本索引；Nature Communications、Scientific Reports、Genome Biology直连失败，ACS、MCP、OUP、Wiley部分直连受限，bioRxiv接口超时及arXiv接口限流，未宣称全面覆盖或复现实验。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Precursor-Informed Discovery Metabolomics for Mapping Microbial Biotransformations by Real-Time Isotope-Triggered MS/MS",
+      "authors": [
+        "Bin Wang",
+        "Han Bao",
+        "Zengqi Yan",
+        "Peng Gao",
+        "Xinjie Zhao",
+        "Chunxia Zhao",
+        "Xinyu Liu",
+        "Xin Lu",
+        "Guowang Xu"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06963",
+      "commentary": {
+        "en": "Tri-IPTA uses shared triple-isotope patterns to trigger MS/MS of precursor-derived products retaining an alkyne group without predefined m/z or retention times. In aliquots of the same processed samples it yielded 2.5- and 1.7-fold as many reporter-positive spectra as DDA and inclusion-list acquisition, respectively, with results across three aromatic amino-acid probe systems. The tryptophan example yielded 177 annotated features at four confidence levels, including 42 Level 1/2 assignments; the approach informs real-time feature recognition and acquisition prioritization, but probe chemistry limits its applicability and spectrum or annotation counts do not establish structural truth for all products.",
+        "zh": "Tri-IPTA利用三重同位素标记的共同模式实时选择保留炔基的前体衍生物进行MS/MS，无须预先设置其m/z或保留时间；在相同处理样本中，报告离子阳性谱数分别为DDA与包含列表采集的2.5倍、1.7倍，并在三种芳香族氨基酸探针体系中验证。在色氨酸体系中获得177个前体相关特征的四级注释，其中42个为Level 1/2；这提供了实时信号识别和采集优先级优化的路径，但受探针化学适用范围限制，谱数和高置信注释数仍不等于所有产物的结构真值。"
+      },
+      "first_online": "2026-12-24",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "正式期刊版"
+      },
+      "read_scope": {
+        "en": "Publisher-deposited abstract (Crossref); article page inaccessible",
+        "zh": "出版社提交的摘要（Crossref）；原文页面不可访问"
+      },
+      "doi": "10.1021/acs.analchem.6c06963"
+    },
+    {
+      "title": "Genome-Informed Protein Search Databases Improve Bacterial Antigen Discovery",
+      "authors": [
+        "Elisabeth Hjortswang",
+        "Alejandro Gomez Toledo",
+        "Lars Malmström",
+        "Johan Malmström"
+      ],
+      "journal": "Journal of Proteome Research",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.jproteome.6c00204",
+      "commentary": {
+        "en": "The workflow clusters proteins from a population pan-genome into representative search sequences, evaluating identifications, cluster-specific peptides and within-cluster coverage to balance reference bias against redundancy. Preferred sequence-identity thresholds differed between the Streptococcus datasets (75% for S. dysgalactiae and 60% for S. pyogenes), motivating dataset-specific validation. Choosing the longest representative may omit real variants, and identification counts at nominal FDR do not establish independently verified sequence accuracy.",
+        "zh": "将群体泛基因组的蛋白序列聚类为代表序列库，比较聚类阈值下可识别的肽、簇特异肽及簇内序列覆盖，以缓解参考基因组偏差与搜索空间冗余。不同链球菌数据的最优序列一致性阈值不同（S. dysgalactiae为75%，S. pyogenes为60%），说明数据库粒度需要针对数据验证；以最长序列为代表可能遗漏真实变体，名义FDR下的鉴定量亦不能代替独立的序列判定准确率。"
+      },
+      "first_online": "2026-12-20",
+      "publication_status": {
+        "en": "Journal article (online ahead of print)",
+        "zh": "正式期刊版（在线先发）"
+      },
+      "read_scope": {
+        "en": "Publisher-indexed methods/results and PubMed abstract",
+        "zh": "出版社索引的部分方法与结果、PubMed摘要"
+      },
+      "doi": "10.1021/acs.jproteome.6c00204"
+    },
+    {
+      "title": "Separating glycoform change from protein abundance in lung adenocarcinoma: a site-level glycoproteomic reanalysis of the CPTAC cohort",
+      "authors": [
+        "Anishkiran Balasundar"
+      ],
+      "journal": "Expert Review of Proteomics",
+      "year": "2026",
+      "url": "https://doi.org/10.1080/14789450.2026.2785053",
+      "commentary": {
+        "en": "In a CPTAC lung adenocarcinoma cohort, glycoform abundances were adjusted for the corresponding protein within each sample, with comparisons of changes before and after adjustment, within-site changes and the added value of structure-based ranking. Of 2,718 glycoforms changing at least 1.5-fold before adjustment, 424 retained their direction and 88 reversed after adjustment; another 723 changed only after adjustment. This motivates distinguishing protein abundance from glycoform composition, but the evidence comes from one cohort without independent experimental validation, and relative abundance adjustment does not establish absolute site occupancy.",
+        "zh": "在CPTAC肺腺癌队列中逐样本对糖型丰度进行母蛋白校正，并比较校正前后改变、位点内变化及结构排序的增量价值；原始至少1.5倍变化的2718种糖型中，校正后424种保持方向、88种反转，另有723种仅在校正后变化。结果提示应把蛋白丰度与位点糖型组成解释分开，但证据来自单队列、没有独立实验验证；相对丰度校正不能直接证明绝对位点占有率。"
+      },
+      "first_online": "2026-12-23",
+      "publication_status": {
+        "en": "Journal article",
+        "zh": "正式期刊版"
+      },
+      "read_scope": {
+        "en": "Publisher listing and deposited PubMed abstract",
+        "zh": "出版社在线列表及PubMed摘要"
+      },
+      "doi": "10.1080/14789450.2026.2785053"
+    },
+    {
+      "title": "Development and Optimisation of a Biomimetic Calibration Approach for Cholesterol Quantification by Mass Spectrometry Imaging",
+      "authors": [
+        "Paulina Kret‐Bułat",
+        "Przemysław Mielczarek",
+        "Paweł Link‐Lenczowski",
+        "Piotr Suder",
+        "Anna Bodzon‐Kulakowska"
+      ],
+      "journal": "Journal of Mass Spectrometry",
+      "year": "2026",
+      "url": "https://doi.org/10.1002/jms.70150",
+      "commentary": {
+        "en": "Biomimetic standards consist of tissue homogenates spiked with deuterated cholesterol for derivatization-based MSI. Hyperbolic saturation models fit both brain and liver calibration data better than a linear model, highlighting matrix-associated nonlinearity as a concern for quantitative imaging. Endogenous cholesterol, reagent amount, spraying conditions and standard storage all affect response; cross-tissue transfer and quantitative error require independent validation.",
+        "zh": "采用加入氘代胆固醇的组织匀浆构建仿生标定样本，配合衍生化MSI；脑和肝组织的校准数据均以双曲饱和模型比线性模型拟合更好，提示基质相关非线性是成像定量算法必须处理的问题。内源胆固醇、试剂量、喷涂条件和标定样本保存均可影响响应，尚需独立校验跨组织标定迁移与定量误差。"
+      },
+      "first_online": "2026-12-23",
+      "publication_status": {
+        "en": "Journal article (online early)",
+        "zh": "正式期刊版（在线先发）"
+      },
+      "read_scope": {
+        "en": "Publisher-deposited abstract and PubMed; article page inaccessible",
+        "zh": "出版社提交的摘要及PubMed；原文页面不可访问"
+      },
+      "doi": "10.1002/jms.70150"
+    },
+    {
+      "title": "Advancements in Mass Spectrometry for the Structural Characterization of Glycoproteoforms",
+      "authors": [
+        "David S. Roberts",
+        "Carolyn R. Bertozzi",
+        "Sharon J. Pitteri"
+      ],
+      "journal": "Mass Spectrometry Reviews",
+      "year": "2026",
+      "url": "https://doi.org/10.1002/mas.70062",
+      "commentary": {
+        "en": "This review considers evidence for glycan composition, linkage and glycosylation-site information from bottom-up glycopeptide and top-down glycoprotein perspectives, alongside ion mobility, DIA, spatial and single-cell approaches and error control. It is useful for designing structure-specific candidate generation, fragment scoring and isomer validation; the available abstract does not establish a harmonized quantitative benchmark or new algorithm, and detailed error-control methods require full-text review.",
+        "zh": "从bottom-up糖肽与top-down糖蛋白两种视角梳理质谱对糖链组成、连接位置、糖基化位点等不同结构信息的证据要求，同时讨论离子淌度、DIA、空间和单细胞分析以及错误控制。对设计结构特异的候选生成、碎片评分及异构体验证有参考价值，但摘要未建立统一的量化评测或新的算法，具体错误控制方法仍待全文核查。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "en": "Journal review (Early View)",
+        "zh": "期刊综述（Early View）"
+      },
+      "read_scope": {
+        "en": "Publisher Early View listing and deposited abstract",
+        "zh": "出版社Early View列表及提交摘要"
+      },
+      "doi": "10.1002/mas.70062"
+    },
+    {
+      "title": "AI for Multidimensional Signals in Optical Spectroscopy and Laser-Enabled Mass Spectrometry: A Cross-Modality Review",
+      "authors": [
+        "Saleh Mahmoud",
+        "Turki AlQemlas"
+      ],
+      "journal": "Analytica",
+      "year": "2026",
+      "url": "https://doi.org/10.3390/analytica0004714428",
+      "commentary": {
+        "en": "The review organizes 66 studies and 74 experiments across six optical and laser-enabled mass-spectrometry modalities by signal representation, independent validation unit, leakage and target-domain adaptation; evaluation level was unclear in seven studies. Cited fixed MALDI antimicrobial-resistance models lost 0.10–0.25 AUROC over 18 months. Its cross-source evaluation framework is transferable, but MALDI is only a subset of the review and heterogeneous literature results are not a unified rerun benchmark.",
+        "zh": "以信号表示、独立验证单元、数据泄漏和目标域适配为维度梳理六类光谱及激光质谱技术的66项研究、74个实验，并指出7项研究的验证层级无法判断；引用的固定MALDI耐药性预测模型在18个月后AUROC下降0.10–0.25。适合借鉴其跨来源评测问题框架，但MALDI仅为综述的一部分，数据来自异质既有研究，未做统一模型重跑。"
+      },
+      "first_online": "2026-12-23",
+      "publication_status": {
+        "en": "Journal review (early access)",
+        "zh": "期刊综述（在线先发）"
+      },
+      "read_scope": {
+        "en": "Publisher early-access abstract",
+        "zh": "出版社在线先发摘要"
+      },
+      "doi": "10.3390/analytica0004714428"
+    }
+  ]
+}
