@@ -1,0 +1,235 @@
+{
+  "slug": "literature-2026-12-26",
+  "date": "2026-12-26",
+  "category": "Latest",
+  "title": {
+    "en": "Literature Brief (December 26, 2026)",
+    "zh": "2026年12月26日文献简报"
+  },
+  "summary": {
+    "zh": "今天重点关注反应相关谱图的评估、碰撞截面预测与不确定性、微生物de novo肽测序及自动化质谱诊断，并讨论多维结构注释和代谢组统计证据的适用边界。",
+    "en": "Today's brief focuses on reaction-related spectra, collision cross-section prediction and uncertainty, microbial de novo sequencing, and automated mass-spectrometer diagnosis, alongside the evidence limits of multidimensional annotation and metabolomics statistics."
+  },
+  "body": {
+    "en": [
+      "Today's brief focuses on reaction-related spectra, collision cross-section prediction and uncertainty, microbial de novo sequencing, and automated mass-spectrometer diagnosis, alongside the evidence limits of multidimensional annotation and metabolomics statistics.",
+      "These studies emphasize task-specific evaluation, independent reference evidence, and the distinction between prediction performance and reliable identification. Screening covered PubMed, Europe PMC, Crossref, bioRxiv, arXiv and accessible publisher pages; several official feeds and journal or preprint pages were unavailable, so coverage is not exhaustive."
+    ],
+    "zh": [
+      "今天重点关注反应相关谱图的评估、碰撞截面预测与不确定性、微生物de novo肽测序及自动化质谱诊断，并讨论多维结构注释和代谢组统计证据的适用边界。",
+      "这些工作共同提示，应明确评价任务和独立真值，区分预测性能、匹配证据与实际鉴定可靠性。本次检查包括PubMed、Europe PMC、Crossref、bioRxiv及arXiv索引和可访问出版社页面；Nature主要官方RSS在有限重试后仍未返回，部分期刊及预印本原文访问受限，覆盖并非穷尽。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "RxnPairMS-Bench: a reaction-pair MS/MS benchmark for evaluating spectral-similarity-based methods of identifying transformation products",
+      "authors": [
+        "Gang Wu",
+        "Minxin Ji",
+        "Rensheng Huang",
+        "Yangtao Zhou",
+        "Qiong Tao",
+        "Xu-Xiang Zhang"
+      ],
+      "journal": "Data Express in Chemistry & Engineering",
+      "year": "2026",
+      "url": "https://doi.org/10.3724/dece-20260021",
+      "commentary": {
+        "en": "RxnPairMS-Bench comprises 1,838 reactant–product pairs and 15,435 MS/MS spectra to compare cosine, modified cosine, neutral-loss similarity, Spec2Vec, spectral entropy and the learned structural-similarity predictor. the learned structural-similarity predictor best reflected structural similarity, whereas spectral entropy better distinguished reaction from non-reaction pairs, with reported thresholds of 0.318 and 0.337 for positive and negative ions. A validation using spectra of 43 standards provides further evidence, but the abstract does not establish precise false-positive rates or negative-pair construction; reaction-pair matching is not structural confirmation or proof of biotransformation, and threshold transfer requires testing.",
+        "zh": "RxnPairMS-Bench包含1838对反应物—产物及15435张MS/MS谱，比较cosine、modified cosine、neutral loss、Spec2Vec、谱熵与学习型结构相似性预测模型等方法；作者发现结构相似性最接近的学习型结构相似性预测模型并非区分真实反应对与非反应对的最佳方法，谱熵在该任务中更有效，并报告正负离子阈值分别0.318与0.337。43种标准品的验证提供额外证据，但摘要未给精确假阳性率及负例构造细节，反应关联也不等同于结构确认或证明生物转化，阈值仍需要跨化学类别与仪器验证。"
+      },
+      "first_online": "2026-12-24",
+      "publication_status": {
+        "zh": "数据论文（在线接受稿）",
+        "en": "Data paper (just accepted)"
+      },
+      "read_scope": {
+        "zh": "出版社原始摘要及数据集入口；未阅读全文或复现",
+        "en": "Publisher abstract and dataset landing reference; no full-text or reproduction"
+      },
+      "doi": "10.3724/dece-20260021"
+    },
+    {
+      "title": "ChemFusionCCS: Integrating Molecular Representations and Ion-Related Features for High-Throughput Collision Cross-Section Prediction in Metabolomics",
+      "authors": [
+        "Qiang Huang",
+        "Xuan Wen",
+        "Jigen Luo",
+        "Wenting Xu",
+        "Shalong Chen",
+        "Yucong He",
+        "Jianqiang Du"
+      ],
+      "journal": "International Journal of Molecular Sciences",
+      "year": "2026",
+      "url": "https://doi.org/10.3390/ijms0004721537",
+      "commentary": {
+        "en": "ChemFusionCCS combines frozen ChemBERTa molecular representations with RDKit descriptors, m/z, adduct type and optional aggregation state in a residual regression network. Median absolute relative errors on compound-separated AllCCS2 and METLIN monomer tests were 0.88% and 1.29%; on a METLIN scaffold holdout the latter rose to 1.54%. A nominal 90% conformal interval covered all observations for 90.54% of held-out compounds, with a mean width of 22.36 Å²; this is evidence of within-dataset uncertainty estimation, not independent platform or unseen-adduct validation, and the mixed monomer/dimer comparison uses unequal input information.",
+        "zh": "ChemFusionCCS将冻结的ChemBERTa分子表示与RDKit描述符、m/z、加合物类型及可选单体/二聚体状态融合，使用残差网络预测CCS；在按化合物划分的AllCCS2及METLIN单体测试中，绝对相对误差中位数为0.88%和1.29%，后者在骨架留出时升至1.54%。作者在METLIN单体试验中还报告名义90%的保形区间覆盖90.54%的化合物（所有观测均被覆盖），平均区间宽22.36 Å²；这是库内预测不确定性的证据，尚不能外推至独立平台或未知加合物，混合单体/二聚体比较也使用不同输入信息。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "zh": "正式期刊版",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "已读正文的结果、方法与结论；未复现",
+        "en": "Full-text results, methods and conclusions; not reproduced"
+      },
+      "doi": "10.3390/ijms0004721537"
+    },
+    {
+      "title": "π-MNovo: expanding peptide coverage in metaproteomics through de novo sequencing informed by deep bacterial proteome profiling",
+      "authors": [
+        "Ye, J.",
+        "Zhang, X.",
+        "Sun, B.",
+        "Liang, Z.",
+        "Ling, T.",
+        "Yang, X.",
+        "Wang, S.",
+        "Dong, J.",
+        "Zheng, Y.",
+        "Yuan, J.",
+        "Jin, L.",
+        "Hao, Z.",
+        "He, F.",
+        "Li, L.",
+        "Chang, C."
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.09.22.753549",
+      "commentary": {
+        "en": "π-MNovo fine-tunes π-PrimeNovo on nearly ten million annotated bacterial spectra and integrates candidate reranking, sequence confidence and separate error-rate control. Compared with the initial abstract, v2 expands the evaluation to 42 bacterial species in six phyla and reports 9.9–15.0% relative gains in maximum recall at at least 95% reference-based precision in two stool metaproteomes. It also compares out-of-database recall over 1,023 strain-omission combinations and reports additional sequence-specific support for 465 candidate microproteins following database reduction; reference precision and added evidence do not establish independent error rates or confirmed protein identities.",
+        "zh": "π-MNovo利用近1000万张细菌参考谱微调π-PrimeNovo，结合候选重排、序列置信度和分开的错误率控制；v2相对原摘要扩大到42种细菌（6个门），在两份粪便宏蛋白组的参考标签精度≥95%时，最大召回较最强对照相对提高9.9%–15.0%。另报告1023种菌株遗漏组合下的库外肽召回比较，以及缩减数据库为465个候选微蛋白增加序列特异肽证据；参考标签精度和新增证据并非独立真实错误率或蛋白验证，版本完整方法和泛化仍待全文核查。"
+      },
+      "first_online": "2026-09-24",
+      "publication_status": {
+        "zh": "预印本 v2（2026-12-24；原版2026-09-24）",
+        "en": "Preprint v2 (December 24, 2026; original September 24, 2026)"
+      },
+      "read_scope": {
+        "zh": "bioRxiv v2原始摘要及v1摘要比较；作者按出版社索引完整缩写列示，全文未读",
+        "en": "Publisher v2 abstract and comparison with v1 abstract; complete author list in publisher-index abbreviated form, full text not read"
+      },
+      "doi": "10.64898/2026.09.22.753549"
+    },
+    {
+      "title": "From Faulty Spectra to Optimal Parameters: End-to-End Multimodal Diagnosis and Control for Miniature Ion Trap Mass Spectrometers",
+      "authors": [
+        "Weize Zhao",
+        "Jiawen Ai",
+        "Yuanhao Zhou",
+        "Haizhu Qiu",
+        "Chengfeng Li",
+        "Yaqing Li",
+        "Xiang Qian",
+        "Xiaohao Wang",
+        "Yiming Li",
+        "Xiaojun Liang",
+        "Xinming Huo",
+        "Fei Tang"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c07279",
+      "commentary": {
+        "en": "SpecMD links peak morphology encoded by a one-dimensional CNN with nine predefined adjustment actions represented by Sentence-BERT, learning to recommend instrument tuning actions from spectra. Closed-loop success was 91.43% for a PEG 400 peak at m/z 476 withheld from training and 93.32% for a higher sibutramine concentration; the predefined action set, limited samples and miniature ion-trap platform constrain transfer, but suggest a testable path for automated spectral QC and control.",
+        "zh": "SpecMD将一维CNN提取的峰形特征与Sentence-BERT编码的九种预定义仪器调节动作关联，用多标签学习从谱峰异常直接推荐调参。对训练时未使用的PEG 400 m/z 476峰及1 ppm西布曲明，作者报告闭环调节成功率分别为91.43%和93.32%；受限于单类小型离子阱、预定义动作及有限样本，跨仪器泛化尚未建立，但为自动谱图QC与闭环控制提供了可检验路径。"
+      },
+      "first_online": "2026-12-18",
+      "publication_status": {
+        "zh": "正式期刊版（在线先发）",
+        "en": "Version of record (online ahead of issue)"
+      },
+      "read_scope": {
+        "zh": "出版社摘要及PubMed；全文未读",
+        "en": "Publisher abstract and PubMed; full text not read"
+      },
+      "doi": "10.1021/acs.analchem.6c07279"
+    },
+    {
+      "title": "What Single-Deletion Metabolomics Can and Cannot Validate in a Growth-Coupling Gene-Deletion Database",
+      "authors": [
+        "Y-h. Taguchi",
+        "Takeyuki Tamura"
+      ],
+      "journal": "arXiv",
+      "year": "2026",
+      "url": "https://doi.org/10.48550/arXiv.2612.40985",
+      "commentary": {
+        "en": "The study represents flow-injection mass-spectrometry intensities from 3,784 E. coli single-deletion strains as a tensor that retains replicates, using higher-order singular value decomposition and a coherence statistic to evaluate additive responses. Across 945 proposed deletion sets, coherence exceeded size-matched random sets but achieved an AUC of only 0.519 against one-gene-removed neighbors; none of 166 target metabolites passed multiple-testing correction. The statistic is therefore a coarse filter, not validation of multi-deletion yields, fluxes or unresolved isomer identities.",
+        "zh": "利用3784个大肠杆菌单基因缺失株的流动注射质谱强度，保留重复观测构造三阶张量，通过高阶奇异值分解与一致性指标评估多基因缺失策略的加性响应。945个候选基因集合的一致性高于同规模随机集合，但与仅删除一个成员的近邻区分AUC仅0.519，166个目标代谢物均未通过多重检验；这说明该指标可作粗筛，却不能验证多基因缺失时的产量、通量或未分离异构体的身份。"
+      },
+      "first_online": "2026-12-24",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "已读正文引言、方法与部分结果和讨论；未复现",
+        "en": "Introduction, methods and selected results and discussion; not reproduced"
+      },
+      "doi": "10.48550/arXiv.2612.40985"
+    },
+    {
+      "title": "Machine learning prediction and natural structure analogs simulation-driven multidimensional information library supporting wide-scale and efficient screening of mycotoxins in complex plant samples",
+      "authors": [
+        "Lianxing Wang",
+        "Yangna Feng",
+        "Min Zhang",
+        "Feiyang Yu",
+        "Qing Tian",
+        "Jin He",
+        "Yuefei Wang",
+        "Kefeng Li",
+        "Xue Li",
+        "Wenzhi Yang"
+      ],
+      "journal": "Research Square",
+      "year": "2026",
+      "url": "https://doi.org/10.21203/rs.3.rs-12089536/v1",
+      "commentary": {
+        "en": "MycMIL integrates molecular formulas, precursor m/z, predicted retention times, CCS and fragments for 905 mycotoxins and metabolites, using 73 toxin standards and 82 natural structural analogues to supplement the evidence. Among 20 learning algorithms, Extra Trees attained reported R² values of 0.9485 for retention time and 0.9908 for CCS; 12 toxins or metabolites were reported across 40 plant types. The abstract does not establish independent splits, absolute prediction errors or structural confirmation rates, and analogue-derived predictions are not equivalent to authentic reference standards.",
+        "zh": "MycMIL为905种真菌毒素及代谢物整合分子式、前体m/z、预测保留时间、CCS与MS/MS碎片，以73种毒素标准品及82种天然类似物补充训练与评估数据；20种机器学习算法比较中Extra Trees对保留时间和CCS的R²分别为0.9485和0.9908。40种植物样本中报告12种毒素或代谢物，但摘要未交代独立划分方式、绝对误差及结构确认率；类似物并非真实标准品，预测精度不等于化合物鉴定准确率。"
+      },
+      "first_online": "2026-12-24",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "出版社提交摘要（Crossref）；原文页面不可访问",
+        "en": "Publisher-deposited abstract (Crossref); original page inaccessible"
+      },
+      "doi": "10.21203/rs.3.rs-12089536/v1"
+    },
+    {
+      "title": "Identification of volatile coffee aroma compounds by comprehensive two-dimensional gas chromatography coupled with high-resolution mass spectrometry and software-aided structure identification",
+      "authors": [
+        "Robert B. Cody",
+        "Benedetta Garosi",
+        "Rabi A. Musah"
+      ],
+      "journal": "ChemRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.26434/chemrxiv.15014869/v1",
+      "commentary": {
+        "en": "The GC×GC high-resolution MS workflow combines EI and optional CI information with molecular formula, fragment and retention-index matching, using AI-assisted structural annotation for 53 compounds absent from commercial libraries. Selected alkylpyrrole structures were tested with synthesized standards and measured retention indices, and two coeluting pyrroles were annotated despite incomplete chromatographic separation. These are useful examples of out-of-library inference, but do not establish independent confirmation of all 53 candidates or a calibrated overall identification error rate.",
+        "zh": "以GC×GC高分辨质谱中的EI及可选CI证据联合匹配分子式、碎片和保留指数，对于商业谱库未收录的53个化合物使用AI辅助结构注释。作者合成若干烷基吡咯标准品核验谱图和保留指数，并报告在常规柱组合未能分离的两个共洗脱吡咯上获得结构注释；这为谱库外结构推断提供了有验证实例的应用证据，但不代表53个候选均有独立确认，也未建立总体识别错误率。"
+      },
+      "first_online": "2026-12-24",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "出版社提交摘要（Crossref）；原文页面不可访问",
+        "en": "Publisher-deposited abstract (Crossref); original page inaccessible"
+      },
+      "doi": "10.26434/chemrxiv.15014869/v1"
+    }
+  ]
+}
