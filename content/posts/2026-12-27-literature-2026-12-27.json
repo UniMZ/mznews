@@ -1,0 +1,183 @@
+{
+  "slug": "literature-2026-12-27",
+  "date": "2026-12-27",
+  "category": "Latest",
+  "title": {
+    "en": "Literature Brief (December 27, 2026)",
+    "zh": "2026年12月27日文献简报"
+  },
+  "summary": {
+    "zh": "今日重点是半监督多重检验与单细胞分布差异分析、转化产物结构网络、交联质谱和复合物谱互验证，以及可追溯的蛋白酰化位点资源。",
+    "en": "Today's brief covers semi-supervised multiple testing, distributional differences in single-cell proteomics, transformation-product molecular networks, cross-linking and complexome mutual validation, and traceable protein acylation sites."
+  },
+  "body": {
+    "en": [
+      "Today's brief covers semi-supervised multiple testing, distributional differences in single-cell proteomics, transformation-product molecular networks, cross-linking and complexome mutual validation, and traceable protein acylation sites.",
+      "These studies highlight statistical error control, orthogonal evidence and traceable provenance; theoretical assumptions, experimental reference labels and actual identification error are distinct. Screening covered PubMed, Europe PMC, Crossref, bioRxiv, arXiv and accessible publisher pages. Nature RSS remained unavailable after limited retries, and access to several ACS, MCP, OUP and Wiley entry points was restricted; coverage is not exhaustive."
+    ],
+    "zh": [
+      "今日重点是半监督多重检验与单细胞分布差异分析、转化产物结构网络、交联质谱和复合物谱互验证，以及可追溯的蛋白酰化位点资源。",
+      "这些研究分别关注统计错误控制、正交证据和来源可追溯性，需区分理论假设、实验参考标签与真实鉴定误差。本次检查包括PubMed、Europe PMC、Crossref、bioRxiv、arXiv及可访问的期刊原始页面；Nature官方RSS有限重试仍失败，ACS、MCP、OUP及Wiley部分入口受限，覆盖并非穷尽。"
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "A semi-supervised framework for diverse multiple hypothesis testing scenarios",
+      "authors": [
+        "Jack Freestone",
+        "William Stafford Noble",
+        "Uri Keich"
+      ],
+      "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "year": "2026",
+      "url": "https://doi.org/10.1093/jrsssb/qkag154",
+      "commentary": {
+        "en": "RESET randomly partitions winning decoys into training and estimation subsets, allowing semi-supervised learning to incorporate auxiliary information while controlling finite-sample FDR or FDX under stated assumptions. The general framework and FDX proofs extend the earlier proteomics-specific Percolator-RESET; in HEK293 peptide detection the ensemble averaged 17.7 minutes on 20 cores versus an estimated 1.07 days for AdaKO GAM, and reported generally more discoveries across narrow and open searches on 13 small PRIDE datasets. Measured and estimated runtimes are not directly matched, and validity depends on conditional independence of true-null labels and decoy probability bounds; discovery counts alone are not ground truth.",
+        "zh": "RESET将获胜的诱饵随机分为训练与估计两部分，使半监督学习可利用辅助信息，并在条件成立时提供有限样本FDR或FDX控制；相对早期专用Percolator-RESET，该论文给出通用框架及FDX证明。HEK293肽鉴定中集成实现平均17.7分钟（20核），AdaKO GAM估计1.07天，13个PRIDE小型数据集的窄窗与开放搜索总体报告更多发现；运行时间实测与估计口径不同，且控制保证依赖真零假设标签的条件独立性及诱饵概率界，发现数并非鉴定真值。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "zh": "正式期刊版（早期预印本2024年）",
+        "en": "Version of record (earlier 2024 preprint)"
+      },
+      "read_scope": {
+        "zh": "正文定向核查：方法、蛋白组结果、表2及图2；未复现",
+        "en": "Targeted full-text review: methods, proteomics results, Table 2 and Figure 2; not reproduced"
+      },
+      "doi": "10.1093/jrsssb/qkag154"
+    },
+    {
+      "title": "gamdid: generalized additive models for differential distributions in single-cell proteomics experiments",
+      "authors": [
+        "Lucas Beerland",
+        "Stijn Vandenbulcke",
+        "Christophe Vanderaa",
+        "Lennart Martens",
+        "Lieven Clement"
+      ],
+      "journal": "Molecular & Cellular Proteomics",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.mcpro.2026.101736",
+      "commentary": {
+        "en": "gamdid fits Poisson generalized additive models to binned single-cell abundance distributions and combines their tests with msqrob2 mean-shift tests via harmonic-mean p-values, supporting omnibus and stagewise pairwise comparisons. Semi-synthetic evaluations based on two real datasets showed improved detection of shape differences with comparable mean-shift performance; a cell-mixture case with 824 cells and 1,316 features took 16 seconds versus 256 seconds for distinct on one core. Neither method controlled nominal 5% FDR well at the peptide level of the Leduc dataset, and cell-level distribution differences and simulated signals do not establish donor-level inference.",
+        "zh": "gamdid将单细胞丰度直方图拟合为Poisson广义加性模型，以调和平均p值结合msqrob2均值差异检验，支持多组整体检验及分阶段两两比较。两份真实单细胞数据衍生的半合成评测显示形状差异检测增益而均值变化表现相近；824细胞、1316特征的混合细胞案例中单核平均16秒，对照distinct为256秒。Leduc数据的肽段层级两法均未良好控制名义5% FDR，且模拟和细胞层级分布并不能建立跨供体推断的可靠性。"
+      },
+      "first_online": "2026-12-21",
+      "publication_status": {
+        "zh": "期刊预校样（2026-06-18预印本）",
+        "en": "Journal pre-proof (June 18, 2026 preprint)"
+      },
+      "read_scope": {
+        "zh": "正文定向核查：方法、模拟与案例结果；未复现",
+        "en": "Targeted full-text review: methods, simulations and case-study results; not reproduced"
+      },
+      "doi": "10.1016/j.mcpro.2026.101736"
+    },
+    {
+      "title": "Structural Molecular Networking with In Silico Expansion for Nontargeted Screening of Transformation Products in Wastewater",
+      "authors": [
+        "Yueyi Xia",
+        "Luoxing Yang",
+        "Xiaoli Sun",
+        "Shuai Sun",
+        "Yalan Xu",
+        "Huiping Wen",
+        "Ningbo Geng",
+        "Jiping Chen"
+      ],
+      "journal": "Environmental Science & Technology",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.est.6c13615",
+      "commentary": {
+        "en": "Structural molecular networking is combined with graph-neural-network retention-time prediction and multistep transformation candidate expansion. On 195 independent test standards, the RT constraint improved annotation accuracy by up to 22.8 percentage points; the application proposed 471 transformation products connected to 324 parents, including 384 not previously reported. Candidate relationships are not independently confirmed structures, and transfer across chromatographic systems and actual identification error rates remain unverified.",
+        "zh": "该方法将结构分子网络与图神经网络保留时间预测、多步转化候选扩展结合，195种独立测试标准品的评估中RT约束使注释准确率最高提高22.8个百分点。应用中提出与324种母体相关的471种候选转化产物，其中384种此前未报道；候选关系不等于独立结构确证，跨色谱体系迁移能力及实际鉴定错误率仍需核实。"
+      },
+      "first_online": "2026-12-22",
+      "publication_status": {
+        "zh": "正式期刊版（在线先发）",
+        "en": "Version of record (online first)"
+      },
+      "read_scope": {
+        "zh": "出版社原始摘要及作者元数据；全文未读",
+        "en": "Publisher abstract and author metadata; full text not read"
+      },
+      "doi": "10.1021/acs.est.6c13615"
+    },
+    {
+      "title": "SIMUV: A Mass Spectrometry Workflow to Detect de novo Protein Proximity Networks in Heart Tissue",
+      "authors": [
+        "Amedei, H. A.",
+        "Dybkov, O.",
+        "El Chami, D.",
+        "Muthyala, S.",
+        "Langer, O.",
+        "Neuenroth, L.",
+        "Syed, S. B.",
+        "Foo, B.",
+        "Papanicolaou, K. N.",
+        "O'Rourke, B.",
+        "Lehnart, S. E.",
+        "Urlaub, H.",
+        "Foster, D. B.",
+        "Lenz, C."
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.18.775033",
+      "commentary": {
+        "en": "SIMUV combines DDA cross-linking MS using DSSO/BS3 with size-exclusion separation and DIA-based complexome profiling in a serial error-controlled mutual-validation workflow. The mouse cardiac proximity network has 185 nodes and 140 edges, with additional co-immunoprecipitation and microscopy support for SERCA2a–VWA8. The abstract does not establish the sequential error-control assumptions, realized network-level FDP or independent validation of all edges; proximity does not imply direct binding.",
+        "zh": "SIMUV将DDA交联质谱（DSSO/BS3）与尺寸排阻分离、DIA复合物谱分析相结合，通过串行错误率控制及互验证构建小鼠心脏185节点、140边的接近网络，对SERCA2a–VWA8联系另有共免疫沉淀和显微成像支持。摘要尚不足以核实串行错误控制的假设、网络级真实FDP及所有边的独立验证；物理接近也不等于直接结合。"
+      },
+      "first_online": "2026-12-25",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "出版社API原始摘要及完整作者缩写名单；全文未读",
+        "en": "Publisher API abstract and complete abbreviated byline; full text not read"
+      },
+      "doi": "10.64898/2026.12.18.775033"
+    },
+    {
+      "title": "AcylationDB: a disease-centred, AI-ready database for site-resolved human protein acylation",
+      "authors": [
+        "Bing Yang",
+        "Zhi-Zhi Yang",
+        "Qi Qin",
+        "Hao Huang",
+        "Jien Wang",
+        "Qiaoling Liang",
+        "Jingyuan Zhang",
+        "Kaishun Hu",
+        "Ziling Zhan",
+        "Jinsi Deng",
+        "Yushan Ye",
+        "Le-Xin Xiao",
+        "Bing-Qi Zheng",
+        "Yi-Ming Dong",
+        "Yang Li",
+        "Jian-You Liao",
+        "Dong Yin"
+      ],
+      "journal": "Nucleic Acids Research",
+      "year": "2026",
+      "url": "https://doi.org/10.1093/nar/gkag1028",
+      "commentary": {
+        "en": "AcylationDB integrates 254 human MS-based proteomic datasets, primary literature and five PTM resources, harmonizing UniProt coordinates and deduplicating 314,037 protein–site–modification records across 14,145 proteins and 25 acylation types; 220,133 records were absent from the comparison resources. Source tables were filtered at PEP ≤ 0.05 and localization probability ≥ 0.95 where available, otherwise retaining source confidence flags. Coordinate agreement and catalogue novelty are not independent localization ground truth, and no uniform raw-spectrum re-search or database-wide FLR is established; the resource supports traceable evidence retrieval and candidate prioritization.",
+        "zh": "AcylationDB整合254份人类质谱蛋白组数据、原始文献及5种PTM资源，通过UniProt坐标规范化和去重形成314037条蛋白—位点—酰化类型记录，覆盖14145种蛋白、25类酰化，其中220133条未出现在比较资源中。来源表有相应字段时按PEP≤0.05与定位概率≥0.95过滤，否则保留来源置信度标识；目录新增和坐标一致并非独立定位真值，也未统一重搜原始谱或建立全库FLR，适合证据追溯和候选优先化。"
+      },
+      "first_online": "2026-12-18",
+      "publication_status": {
+        "zh": "正式期刊版（资源论文）",
+        "en": "Version of record (resource paper)"
+      },
+      "read_scope": {
+        "zh": "正文定向核查：数据整合、质控与结果；未独立审计",
+        "en": "Targeted full-text review: data integration, quality control and results; not independently audited"
+      },
+      "doi": "10.1093/nar/gkag1028"
+    }
+  ]
+}
