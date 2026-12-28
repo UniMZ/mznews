@@ -1,0 +1,166 @@
+{
+  "slug": "literature-2026-12-28",
+  "date": "2026-12-28",
+  "category": "Latest",
+  "title": {
+    "zh": "2026年12月28日文献简报",
+    "en": "Literature Brief (December 28, 2026)"
+  },
+  "summary": {
+    "zh": "本期关注修饰肽碎裂证据、跨模态分子谱表征、DIA 高通量计算、配对测量的核苷酸代谢组分析及磷酸化位点质控。",
+    "en": "This brief covers modified-peptide fragmentation evidence, cross-modality molecular spectral representations, scalable DIA computation, paired-measurement nucleotide metabolomics and phosphosite quality control."
+  },
+  "body": {
+    "zh": [
+      "本期关注修饰肽碎裂证据、跨模态分子谱表征、DIA 高通量计算、配对测量的核苷酸代谢组分析及磷酸化位点质控。",
+      "共同值得关注的是把计算输出与独立证据、误差控制和可扩展性相联系。已检查 ACS 官方 ASAP RSS、可读期刊页面及 PubMed、Europe PMC、Crossref、arXiv、bioRxiv 等获取的部分索引；Nature RSS、部分期刊入口和预印本分页出现访问失败，未能完整覆盖。"
+    ],
+    "en": [
+      "This brief covers modified-peptide fragmentation evidence, cross-modality molecular spectral representations, scalable DIA computation, paired-measurement nucleotide metabolomics and phosphosite quality control.",
+      "Across these topics, independent evidence, error control and scalability matter as much as output counts. Coverage includes ACS ASAP RSS, accessible journal pages and portions of PubMed, Europe PMC, Crossref, arXiv and bioRxiv; access to Nature RSS, some journal pages and preprint-index pages was incomplete."
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "MassSpectrum Analyzer: An interactive platform for proteomic searching parameter refinement and peptide modification focused rescoring",
+      "authors": [
+        "Kristian I. Karlic",
+        "Nichollas E. Scott"
+      ],
+      "journal": "Molecular & Cellular Proteomics",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.mcpro.2026.101726",
+      "commentary": {
+        "zh": "MassSpectrum Analyzer 将修饰特异中性丢失、残留离子、诊断离子及糖链 Y 离子纳入可定制的谱图标注、批量碎裂统计和搜索后重评估，结合目标–诱饵与 mokapot 估计 PSM 错误率。作者汇总10,980条 AETMA 修饰 PSM，在含至少两个标签的肽中，三甲胺丢失相关离子占观测 b/y 碎片强度的一半以上；对高度不稳定修饰的鉴定规则开发和位点歧义排查有直接价值。用同一数据选择离子规则并评估可能过度乐观，PSM 层面的错误控制不能替代独立的位点定位错误率验证。",
+        "en": "MassSpectrum Analyzer integrates customizable modification-specific neutral losses, remnant and diagnostic ions, and glycan Y ions into spectrum annotation, batch fragmentation statistics and post-search reevaluation, using target-decoy evidence with mokapot for PSM-level error estimation. Across 10,980 AETMA-modified PSMs, ions associated with trimethylamine loss represented more than half of the observed b/y fragment intensity for peptides bearing at least two tags, making the approach relevant to labile-modification identification and ambiguity assessment. Optimizing ion rules and evaluating them on the same data can be optimistic; PSM-level error control is not independent validation of modification-site error rates."
+      },
+      "first_online": "2026-12-16",
+      "publication_status": {
+        "zh": "期刊预校样（官方在线日期；早于此的预印本已存在）",
+        "en": "Journal pre-proof (following an earlier preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方方法与结果定向核查；未复现",
+        "en": "Selected publisher methods and results; no replication"
+      },
+      "doi": "10.1016/j.mcpro.2026.101726"
+    },
+    {
+      "title": "Unifying molecular spectrum simulation and structure elucidation in a predictive latent space",
+      "authors": [
+        "Jianbo Qiao",
+        "Shaoye Zhang",
+        "Junru Jin",
+        "Ding Wang",
+        "Quan Zou",
+        "Ran Su",
+        "Leyi Wei"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.09.772517",
+      "commentary": {
+        "zh": "SpectJEPA 用双任务联合嵌入预测架构在同一隐空间中联合学习从结构预测谱图和从谱图检索结构，预训练涉及逾67万种三维分子几何及配对 MS/MS、IR、NMR 等谱。作者报告 MS/MS 模拟优于专用基线、可不经分子式过滤进行结构检索，并尝试将 NMR 预训练表征迁移到盲 MS 结构解析；这种正向验证与逆向检索联合设计值得关注，但 MS 专属测试划分、绝对性能以及候选库缺失正确结构时的错误率尚未核验，跨模态结果不能当作 MS 单独性能。",
+        "en": "SpectJEPA uses a dual-task joint embedding predictive architecture to connect structure-to-spectrum simulation with spectrum-to-structure retrieval in one latent space, pretrained on over 670,000 3D molecular geometries and paired MS/MS, IR and NMR spectra. The authors report improved tandem-MS simulation over dedicated baselines, retrieval without formula filtering and transfer from NMR pretraining to blind MS structure elucidation. Combining forward verification and inverse retrieval is promising, but MS-specific test splits, absolute performance and error rates when the correct structure is absent from the library remain unverified; cross-modality results are not MS-only performance."
+      },
+      "first_online": "2026-12-18",
+      "publication_status": {
+        "zh": "预印本 v2（12月20日更新）",
+        "en": "Preprint v2 (updated December 20)"
+      },
+      "read_scope": {
+        "zh": "bioRxiv 官方 API 摘要；全文访问受限",
+        "en": "Official bioRxiv API abstract; full text inaccessible"
+      },
+      "doi": "10.64898/2026.12.09.772517"
+    },
+    {
+      "title": "Spectronaut-nf: A Nextflow Pipeline for Parallel Processing of DIA Data with Spectronaut",
+      "authors": [
+        "Chinmaya Narayana Kotimoole",
+        "Mohammad Arefian",
+        "Emma C. McKay",
+        "Sandeep Kasaragod",
+        "Grzegorz Skoraczyński",
+        "Ben C. Collins"
+      ],
+      "journal": "Journal of Proteome Research",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.jproteome.6c00684",
+      "commentary": {
+        "zh": "Spectronaut-nf 以 Nextflow 将 directDIA 谱库生成、DIA 搜索与结果汇总拆分为可在 HPC 上调度的阶段；72个 diaPASEF 文件（288 GB）耗时23.77小时，Windows GUI 与单节点 Linux 分别耗时39.09和67.04小时，三种流程均鉴定超过207,000个前体及9,000个蛋白组。1,037文件压力测试包含928个复制文件，不代表千例独立样本；硬件配置并不等资源，商业许可证席位及串行汇总是瓶颈，大规模 Combine SNE 对跨 run 归一化和 MaxLFQ 等分析也有限制。",
+        "en": "Spectronaut-nf orchestrates library generation, DIA searching and result aggregation across HPC nodes through Nextflow. Processing 72 diaPASEF files (288 GB) took 23.77 hours versus 39.09 hours on Windows GUI and 67.04 hours on single-node Linux; all three workflows identified over 207,000 precursors and 9,000 protein groups. The 1,037-file stress test included 928 replicated files rather than a thousand independent samples; hardware was not resource-matched, commercial license seats and serial aggregation constrain scaling, and the large-study Combine SNE route restricts some cross-run normalization and MaxLFQ options."
+      },
+      "first_online": "2026-12-14",
+      "publication_status": {
+        "zh": "正式版（早于此的预印本已存在）",
+        "en": "Version of record (following an earlier preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方方法、结果与局限定向阅读；未复现",
+        "en": "Selected publisher methods, results and limitations; no replication"
+      },
+      "doi": "10.1021/acs.jproteome.6c00684"
+    },
+    {
+      "title": "Subtractive Nucleotidomics: Extending Reversed-Phase Metabolomics to Untargeted Nucleotide Analysis",
+      "authors": [
+        "Krzysztof Urbanowicz",
+        "Oliwier Krajewski",
+        "Aleksandra Bogucka",
+        "Mikołaj Opiełka",
+        "Cecilia Bergonzini",
+        "Jacek Turyn",
+        "Marika A. Frańczak",
+        "Elisa Giovannetti",
+        "Erik H. J. Danen",
+        "Godefridus J. Peters",
+        "Ryszard T. Smoleński"
+      ],
+      "journal": "ACS Measurement Science Au",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acsmeasuresciau.6c00317",
+      "commentary": {
+        "zh": "将同一样本分为原样和酶消化样本，使酶可及的磷酸化核苷转为母体核苷，再用两份信号差估计磷酸化核苷总池，扩展常规反相 LC–MS 的代谢物覆盖。在两种吉西他滨处理的胰腺癌细胞系中，配对7分钟进样获得1,071种推定注释和67个磷酸化总池候选，其中25个经审核保留。该差分读数仅为间接半定量，无法区分单、二、三磷酸，痕量新候选仍需独立标准验证；其主要计算意义在于结合配对测量与化学转化恢复不可直接检测的组分。",
+        "en": "The paired-aliquot workflow converts enzyme-accessible phosphorylated nucleosides to parent nucleosides and uses the signal difference against an untreated aliquot to estimate their combined phosphorylated pool on conventional reversed-phase LC–MS. In two gemcitabine-treated pancreatic cancer cell lines, paired seven-minute injections yielded 1,071 putative metabolite annotations and 67 phosphorylated-pool candidates, of which 25 survived curation. The subtraction is an indirect semiquantitative readout that cannot resolve mono-, di- and triphosphates; trace candidates require independent standards. The computational value is the integration of paired measurements with chemical conversion to recover otherwise inaccessible components."
+      },
+      "first_online": "2026-12-26",
+      "publication_status": {
+        "zh": "正式版（早于此的预印本已存在）",
+        "en": "Version of record (following an earlier preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方 RSS 摘要及 Crossref 作者登记摘要；未读全文",
+        "en": "Publisher RSS abstract and Crossref abstract; full text not read"
+      },
+      "doi": "10.1021/acsmeasuresciau.6c00317"
+    },
+    {
+      "title": "PhosView: an integrated and interactive tool for quantitative proteomics and phosphoproteomics analysis",
+      "authors": [
+        "Kevin Roger",
+        "Sara Ceccacci",
+        "Maria Emilia Puig Lombardi",
+        "Ida Chiara Guerrera"
+      ],
+      "journal": "Frontiers in Bioinformatics",
+      "year": "2026",
+      "url": "https://doi.org/10.3389/fbinf.2026.2035876",
+      "commentary": {
+        "zh": "PhosView 集成 DIA-NN/Spectronaut 全蛋白与磷酸化位点定量矩阵、定位概率质控、差异分析、PhosR 激酶–底物推断和 KEGG 可视化；EGF 刺激与对照各5个 HeLa 样本中，平均16,455个未筛选位点在不同重复比例阈值（50%、70%、100%，定位概率>0.75）下分别保留8,152、7,190和5,240个，示例报告358个差异位点。工具便于检查筛选与覆盖之间的权衡，但本质是现有方法的集成；概率阈值不等于校准后的定位错误率，默认低丰度高斯填补及并排观察蛋白与位点变化也不等于蛋白丰度校正的磷酸化占有率。",
+        "en": "PhosView combines DIA-NN/Spectronaut protein and phosphosite matrices, localization-probability QC, differential analysis, PhosR kinase-substrate inference and KEGG visualization. In five EGF-stimulated and five control HeLa samples, an average of 16,455 unfiltered sites was reduced to 8,152, 7,190 and 5,240 under replicate-percentage requirements of 50%, 70% and 100% at localization probability above 0.75; the demonstration reported 358 differential sites. The interface helps inspect coverage versus filtering stringency, but integrates existing methods; localization thresholds do not establish calibrated localization error, and low-intensity Gaussian imputation and side-by-side protein/site changes are not protein-adjusted phosphorylation occupancy."
+      },
+      "first_online": "2026-12-16",
+      "publication_status": {
+        "zh": "正式版",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "出版方方法与结果定向阅读；未复现",
+        "en": "Selected publisher methods and results; no replication"
+      },
+      "doi": "10.3389/fbinf.2026.2035876"
+    }
+  ]
+}
