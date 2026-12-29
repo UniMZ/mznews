@@ -1,0 +1,136 @@
+{
+  "slug": "literature-2026-12-29",
+  "date": "2026-12-29",
+  "category": "Latest",
+  "title": {
+    "zh": "2026年12月29日文献简报",
+    "en": "Literature Brief (December 29, 2026)"
+  },
+  "summary": {
+    "zh": "本期关注亚细胞蛋白组空间分级的半监督发现、跨样本质谱成像表征、非靶向代谢组特征质控与基于碎裂信息的异构体判别。",
+    "en": "This brief covers semi-supervised discovery in subcellular proteome fractionation, cross-sample mass spectrometry imaging representations, feature-level quality control in untargeted metabolomics, and fragmentation-based isomer discrimination."
+  },
+  "body": {
+    "zh": [
+      "本期关注亚细胞蛋白组空间分级的半监督发现、跨样本质谱成像表征、非靶向代谢组特征质控与基于碎裂信息的异构体判别。",
+      "这些研究共同强调计算表征与实际分析证据之间的联系，尤其是跨样本泛化、候选范围以及独立质量验证。已查 ACS 官方 ASAP RSS、可访问的期刊页面及 PubMed、Crossref、arXiv 等索引；Nature RSS、部分期刊入口及 Europe PMC、bioRxiv 等接口访问不完整，不能视为穷尽。"
+    ],
+    "en": [
+      "This brief covers semi-supervised discovery in subcellular proteome fractionation, cross-sample mass spectrometry imaging representations, feature-level quality control in untargeted metabolomics, and fragmentation-based isomer discrimination.",
+      "A common theme is connecting computational representations to analytical evidence, especially cross-sample generalization, candidate scope and independent quality validation. Coverage includes ACS ASAP RSS, accessible journal pages and portions of PubMed, Crossref and arXiv; access to Nature RSS, other journal pages and Europe PMC and bioRxiv was incomplete."
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Subcellular proteome niche discovery using semi-supervised functional clustering",
+      "authors": [
+        "Ziyue Zheng",
+        "Loay J. Jabre",
+        "Matthew McIlvin",
+        "Mak A. Saito",
+        "Sangwon Hyun"
+      ],
+      "journal": "PLOS Computational Biology",
+      "year": "2026",
+      "url": "https://doi.org/10.1371/journal.pcbi.1015021",
+      "commentary": {
+        "zh": "SPFmix 以半监督函数型高斯混合模型对有序亚细胞分级丰度曲线进行平滑和聚类，联合已有定位标记与未知组分的发现。六个数据集的重复60/40划分中，部分单重复数据的中位准确率约为 KNN 的1.1倍；对隐藏两个已知类别的15次试验，AIC 在11次中恢复了正确的类别数。其价值在于允许未预先定义的蛋白定位亚群，但对重尾和异常值敏感，隐藏标记的回顾性测试并不等于新亚细胞定位的独立真值验证。",
+        "en": "SPFmix models ordered subcellular fractionation profiles with a semi-supervised functional Gaussian mixture, combining known localization markers and discovery of latent groups. Across repeated 60/40 splits on six datasets, median accuracy on some single-replicate datasets was about 1.1 times that of KNN; AIC recovered two withheld classes in 11 of 15 trials. The approach can reveal previously unspecified localization groups, but is sensitive to heavy tails and outliers, and retrospective marker recovery is not independent validation of newly discovered locations."
+      },
+      "first_online": "2026-12-17",
+      "publication_status": {
+        "zh": "正式版（已有2025年预印本）",
+        "en": "Version of record (following a 2025 preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方全文方法与结果定向核查；未复现",
+        "en": "Selected methods and results in publisher full text; no replication"
+      },
+      "doi": "10.1371/journal.pcbi.1015021"
+    },
+    {
+      "title": "Self-Supervised Learning of Molecular Image Representations for Cross-Sample and Multi-modal Integration in Mass Spectrometry Imaging",
+      "authors": [
+        "Jun Yang",
+        "Xiang Mei",
+        "Di Yu",
+        "Jiuming He",
+        "Guowang Xu",
+        "Xinyu Liu"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06181",
+      "commentary": {
+        "zh": "MSImage2Vec 用多尺度卷积网络、自监督学习与图像增强，将每个分子离子图编码为定长空间向量，避免将不同切片的像素逐一对齐。作者报告这些表示可用于跨切片聚类、空间相似检索、组间比较，以及代谢物、脂质和转录本的空间关联网络。其潜在价值是提高跨样本 MSI 的扩展性，但摘要未给出定量评测或独立跨平台泛化结果，共同空间分布也不代表分子间机制关联。",
+        "en": "MSImage2Vec uses a multiscale convolutional network with self-supervised learning and augmentation to encode each molecular ion image into a fixed-length spatial vector without pixel-by-pixel alignment across sections. The authors report applications to clustering, spatial retrieval, group comparison and networks relating metabolites, lipids and transcripts by their distributions. This may improve scalability of cross-sample MSI, but quantitative validation and independent cross-platform generalization are not established in the abstract, and spatial association does not establish a molecular mechanism."
+      },
+      "first_online": "2026-12-28",
+      "publication_status": {
+        "zh": "正式版",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "出版商登记摘要与PubMed摘要；正文访问受限",
+        "en": "Publisher-deposited and PubMed abstracts; full text inaccessible"
+      },
+      "doi": "10.1021/acs.analchem.6c06181"
+    },
+    {
+      "title": "CPVA 2.0: A Web Application for Feature-Level Visualization and Annotation of Chemical Exposomics/Metabolomics Data",
+      "authors": [
+        "Hemi Luan",
+        "Tiangang Luan"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06505",
+      "commentary": {
+        "zh": "CPVA 2.0 将原始 LC–MS 数据的特征提取、参数交互优化、注释与色谱峰形态质量检查整合到可共享的网页界面，强调逐特征的可追溯评估。与已支持峰形及加合物、同位素等注释的2020年版本相比，新摘要强调从原始数据开始的流程；尚未提供独立的准确率、效率或错误注释率改善依据，适合辅助数据质控而非取代鉴定置信度验证。",
+        "en": "CPVA 2.0 combines raw LC–MS feature extraction, interactive parameter adjustment, annotation and chromatographic peak-shape inspection in a shareable web interface for traceable feature-level assessment. The new abstract emphasizes a raw-data workflow relative to the 2020 version, which already supported peak morphology and adduct/isotope annotation; no independent improvement in accuracy, efficiency or annotation error rate is established, so the tool complements rather than replaces identification confidence assessment."
+      },
+      "first_online": "2026-12-28",
+      "publication_status": {
+        "zh": "正式版",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "出版商登记摘要与PubMed摘要；对照旧版原文，当前正文访问受限",
+        "en": "Publisher-deposited and PubMed abstracts; prior version checked, current full text inaccessible"
+      },
+      "doi": "10.1021/acs.analchem.6c06505"
+    },
+    {
+      "title": "Machine Learning-Enabled Identification of Isomers from High-Resolution Mass Spectrometry Data with Interpretable Fragment Ion Feature",
+      "authors": [
+        "Miao Zhang",
+        "Jialin Feng",
+        "Yiling Tang",
+        "Yuan Li",
+        "Taiang Liu",
+        "Yuanzhe Li",
+        "Ping Xiang",
+        "Hui Yan",
+        "Junbo Zhao"
+      ],
+      "journal": "Journal of Chemical Information and Modeling",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03626",
+      "commentary": {
+        "zh": "研究在四对药物异构体上比较5种机器学习模型与3种特征选择策略，作者报告梯度提升树及弹性网逻辑回归结合遗传算法表现较好，利用 SHAP 归因筛选有判别力的 MS/MS 碎片，并用加标及实际样品展示应用。该方向可补充依赖色谱保留时间的候选判别，但属于预定义异构体对分类，不能外推为开放结构鉴定；独立批次与仪器迁移的定量结果尚未核验。",
+        "en": "The study compares five machine-learning models and three feature-selection strategies across four drug-isomer pairs. The authors report favorable performance for gradient-boosted trees and elastic-net logistic regression combined with genetic-algorithm selection, use SHAP attribution to examine discriminating MS/MS fragments, and demonstrate applications in spiked and authentic samples. This can complement retention-time-based discrimination, but classification of predefined isomer pairs is not open-world structure identification, and quantitative transfer across independent batches and instruments remains unverified."
+      },
+      "first_online": "2026-12-15",
+      "publication_status": {
+        "zh": "正式版（出版方在线日期）",
+        "en": "Version of record (publisher online date)"
+      },
+      "read_scope": {
+        "zh": "出版方索引摘要及PubMed摘要；正文访问受限",
+        "en": "Publisher-indexed and PubMed abstracts; full text inaccessible"
+      },
+      "doi": "10.1021/acs.jcim.6c03626"
+    }
+  ]
+}
