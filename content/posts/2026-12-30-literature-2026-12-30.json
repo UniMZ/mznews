@@ -1,0 +1,232 @@
+{
+  "slug": "literature-2026-12-30",
+  "date": "2026-12-30",
+  "category": "Latest",
+  "title": {
+    "zh": "2026年12月30日文献简报",
+    "en": "Literature Brief (December 30, 2026)"
+  },
+  "summary": {
+    "zh": "本期重点关注常规 HCD 谱图的 I/L 判别、共享肽带来的蛋白归属歧义、肽到基因组映射，以及 GC–MS 分子离子约束、乳酰化证据资源和脂质异构体成像。",
+    "en": "This brief focuses on I/L discrimination from conventional HCD spectra, protein attribution under peptide sharing, peptide-to-genome mapping, molecular-ion constraints for GC–MS, lactylation evidence resources, and lipid-isomer imaging."
+  },
+  "body": {
+    "zh": [
+      "本期重点关注常规 HCD 谱图的 I/L 判别、共享肽带来的蛋白归属歧义、肽到基因组映射，以及 GC–MS 分子离子约束、乳酰化证据资源和脂质异构体成像。",
+      "共同值得关注的是将质谱输出的覆盖、辨别能力与分子归属证据分离，再针对不确定性开展独立校准。已检查 Nature 三刊官方 RSS、ACS 官方 ASAP RSS、可访问期刊入口，以及 PubMed、Crossref、arXiv 和 bioRxiv 的可获取记录；部分期刊、Europe PMC 和预印本分页访问受限，不能视为穷尽。"
+    ],
+    "en": [
+      "This brief focuses on I/L discrimination from conventional HCD spectra, protein attribution under peptide sharing, peptide-to-genome mapping, molecular-ion constraints for GC–MS, lactylation evidence resources, and lipid-isomer imaging.",
+      "These studies emphasize separating coverage and discriminatory power from evidence for molecular attribution, then independently assessing uncertainty. Coverage included the three Nature journal RSS feeds, ACS ASAP feeds, accessible journal listings, and available records from PubMed, Crossref, arXiv and bioRxiv. Some journal pages, Europe PMC and preprint-index pagination remained inaccessible; coverage is not exhaustive."
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Deep learning-based de novo peptide sequencing enables discrimination of isoleucine and leucine from conventional tandem mass spectra",
+      "authors": [
+        "Bittremieux, W.",
+        "Straub, G.",
+        "Sanders, J.",
+        "Hatungimana, B. J.",
+        "Lundeen, R.",
+        "Cavacini, L.",
+        "Vance, D. J.",
+        "MANTIS, N. J.",
+        "Guttman, M.",
+        "Noble, W. S."
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.26.776900",
+      "commentary": {
+        "zh": "Casanovo I/L 让 Transformer 从常规 HCD 谱分别预测等质量的亮氨酸和异亮氨酸，在按序列相似性控制的测试中 AUC 为0.823，序列信息单独分类为0.552；不限制候选序列的 de novo 测序中 I/L 特异残基平均精确率由0.671升至0.830。谱图扰动指向局部骨架碎片强度差异，四个独立表征抗体可变区被覆盖的 I/L 位点中88%判对，提示不依赖特殊碎裂的判别思路；但覆盖位点不代表全部位点，尚需核查跨仪器、HLA 肽与不同电荷的可迁移性及概率校准。",
+        "en": "Casanovo I/L adapts a transformer to predict the isobaric leucine and isoleucine separately from conventional HCD spectra. On a sequence-similarity-controlled test set, AUC was 0.823 versus 0.552 for a sequence-only classifier; I/L-specific residue average precision rose from 0.671 to 0.830 in unrestricted de novo sequencing. Perturbation implicates local backbone fragment intensities, and 88% of covered I/L positions in the variable regions of four independently characterized antibodies were correct. Covered sites are not all sites, and transfer to other instruments, HLA peptides and charge states, as well as probability calibration, remains to be verified."
+      },
+      "first_online": "2026-12-28",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "bioRxiv 官方 API 摘要及数据存档元数据；完整作者列采用官方缩写，正文访问受限",
+        "en": "Official bioRxiv API abstract and dataset metadata; complete author list as abbreviated by the source, full text inaccessible"
+      },
+      "doi": "10.64898/2026.12.26.776900"
+    },
+    {
+      "title": "Peptide sharing limits protein attribution across human proteomics",
+      "authors": [
+        "Capasso, L.",
+        "Donald, W. A."
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.20.775502",
+      "commentary": {
+        "zh": "作者从32项人类研究的1,535,232个肽序列分析共享证据，发现共享涉及91.0%的已匹配参考蛋白及56.9%的已代表基因；阿尔茨海默病与帕金森病脑脊液数据重分析中，33.9%的传统疾病关联失去统计支持或合并了方向相反的肽变化。提出按肽证据所能支持的蛋白、基因或基因群层级报告差异丰度，并建立归属图谱和统计工作台。共享不意味着所有涉及蛋白均不可区分，回顾性疾病结果也不等于已验证的实际错误发现率，但对于蛋白推断和差异分析的分母及归属单位具有重要价值。",
+        "en": "Across 1,535,232 peptide sequences from 32 human studies, sharing involved 91.0% of matched reference proteins and 56.9% of represented genes; reanalysis of Alzheimer’s and Parkinson’s cerebrospinal-fluid studies found that 33.9% of conventional disease associations lost statistical support or combined peptide changes in opposite directions. The authors propose differential-abundance reporting at the protein, gene or gene-group level supported by peptide evidence, with an attribution atlas and statistical workbench. Sharing does not render every affected protein unresolvable, and retrospective disease findings do not establish realized false-discovery proportions, but the distinction of inference and reporting units is important."
+      },
+      "first_online": "2026-12-29",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "bioRxiv 官方 API 摘要；完整作者列采用官方缩写，正文访问受限",
+        "en": "Official bioRxiv API abstract; complete author list as abbreviated by the source, full text inaccessible"
+      },
+      "doi": "10.64898/2026.12.20.775502"
+    },
+    {
+      "title": "PepLocus: direct, splice-aware, and error-tolerant peptide-to-genome mapping at scale",
+      "authors": [
+        "Abbas, Q.",
+        "Schröder, E. A.",
+        "Wilhelm, M."
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.21.775766",
+      "commentary": {
+        "zh": "PepLocus 将六读框精确搜索、剪接位点、近似匹配及不确定残基处理结合，用于将数据库和从头测序肽映射回基因组。在九种作物中，纳入剪接后174万条 FragPipe 肽的精确覆盖从87.3%升至99.97%（仅 RNA-seq 支持时99.72%），近似匹配使 Casanovo 肽覆盖从8.5%升至16.7%；对约300万条 Casanovo 肽逐基因组精确映射中位耗时20分钟。I/L 归一及近似搜索可能增加多义匹配，可兼容的基因组位置不等于真实序列、变异或剪接位点证实。",
+        "en": "PepLocus combines six-frame exact search, splice-aware mapping, approximate matching and handling of uncertain residues to map database-derived and de novo peptides to genome assemblies. In nine crops, splice junctions increased exact coverage of 1.74 million FragPipe peptides from 87.3% to 99.97% with annotations (99.72% using RNA-seq alone), and approximate matching increased Casanovo coverage from 8.5% to 16.7%; exact mapping of about three million Casanovo peptides took a median of 20 minutes per genome. I/L equivalence and approximate search can amplify ambiguity; compatible genomic placements do not independently verify a peptide, variant or splice junction."
+      },
+      "first_online": "2026-12-29",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "bioRxiv 官方 API 摘要及作者软件文档；完整作者列采用官方缩写，正文访问受限",
+        "en": "Official bioRxiv API abstract and author documentation; complete author list as abbreviated by the source, full text inaccessible"
+      },
+      "doi": "10.64898/2026.12.21.775766"
+    },
+    {
+      "title": "Molecular-Ion-Constrained Non-Targeted Annotation by Dual-Energy EI GC−MS",
+      "authors": [
+        "Yanting Xiao",
+        "Siyi Zhao",
+        "Jijie Kong",
+        "Maoxin Cao",
+        "Han Zhang",
+        "Qinyu Bao",
+        "Zhaoyu Jiao",
+        "Xuebing Wang",
+        "Hongxia Yu",
+        "Nanyang Yu",
+        "Jingping Yang",
+        "Si Wei"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c04870",
+      "commentary": {
+        "zh": "该方法将70 eV EI 的谱库检索与15 eV EI 提供的分子离子质量约束结合，通过跨能量特征配对及谱预测、分子网络提高非靶向注释。323种标准品的配对率99.4%，15 eV 保留或增强155个分子离子并获得74个在70 eV 缺失的分子离子；50 ng/mL 的注释率87.9%（提高10.7个百分点），10 ng/mL 则从31种增至75种。腕带样品中112/292个原本低匹配质量的注释获分子离子支持，但质量约束和注释增加均不能直接等同于化学身份或校准错误率，跨仪器鲁棒性尚待核验。",
+        "en": "The approach combines 70 eV EI library matching with molecular-ion mass constraints from 15 eV EI through cross-energy feature pairing, spectral prediction and molecular networking. Pairing reached 99.4% for 323 standards; 15 eV preserved or enhanced 155 molecular ions and yielded 74 absent at 70 eV. Annotation reached 87.9% at 50 ng/mL (up 10.7 percentage points), and increased from 31 to 75 compounds at 10 ng/mL. In wristbands, molecular-ion evidence supported 112 of 292 initially weak matches; mass compatibility and increased annotations are not chemical identity or calibrated error, and cross-instrument robustness remains to be verified."
+      },
+      "first_online": "2026-12-29",
+      "publication_status": {
+        "zh": "正式版",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "ACS 官方 ASAP 及出版商登记摘要；正文访问受限",
+        "en": "ACS ASAP listing and publisher-deposited abstract; full text inaccessible"
+      },
+      "doi": "10.1021/acs.analchem.6c04870"
+    },
+    {
+      "title": "A standardized multi-species lysine lactylome for leakage-aware benchmarking of lactylation site predictors",
+      "authors": [
+        "Li, Y.",
+        "Wu, Y.",
+        "Zhang, Y.",
+        "Yang, T.",
+        "Tang, K.",
+        "Zhang, J.",
+        "Zhang, M."
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.23.776300",
+      "commentary": {
+        "zh": "作者统一重分析12个物种44个乳酰化富集数据集的438份原始文件，构建包含48,744位点/11,767蛋白的 KlaAtlas，与下篇同名资源为不同研究；40个选定位点中21个获 PRM 支持。七种预测器直接迁移到该基准时性能下降，统一数据重训练后改善；按序列相似性而非蛋白划分通常降低性能，负背景构造也显著改变评估结果。四组独立 DIA 数据保留了预测信号，但未观测位点不能直接视为真实阴性，位点参考标签、校准及具体跨物种表现仍需全文核验。",
+        "en": "Uniform reprocessing of 438 raw files from 44 lactylation-enriched datasets across 12 species produced 48,744 sites on 11,767 proteins in a resource called KlaAtlas, distinct from the similarly named study below; PRM supported 21 of 40 selected sites. Seven predictors transferred poorly to the benchmark but improved after retraining; sequence-similarity-based rather than protein-level splitting generally reduced performance, and background definitions materially changed results. Predictive signal persisted in four independent DIA datasets, but unobserved sites are not established negatives, and reference label quality, calibration and detailed cross-species performance need full-text scrutiny."
+      },
+      "first_online": "2026-12-28",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "bioRxiv 官方 API 摘要；完整作者列采用官方缩写，正文访问受限",
+        "en": "Official bioRxiv API abstract; complete author list as abbreviated by the source, full text inaccessible"
+      },
+      "doi": "10.64898/2026.12.23.776300"
+    },
+    {
+      "title": "KlaAtlas: A Cross-Species Resource for Positional and Functional Analysis of Lysine Lactylation",
+      "authors": [
+        "Zixuan Ma",
+        "Chun Yang",
+        "Jue Wang",
+        "Zhenghui He",
+        "Yingwei Gao",
+        "Yuhan Han",
+        "Ru Gong",
+        "Xiaokun Gu",
+        "Jiyao Jiang",
+        "Weiji Weng",
+        "Junfeng Feng"
+      ],
+      "journal": "Journal of Proteome Research",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.jproteome.6c00866",
+      "commentary": {
+        "zh": "该文汇集24个物种/菌株144份来源报告的212,444位点和46,280蛋白条目，以蛋白特异赖氨酸背景研究末端富集、局部聚集、溶剂可及性与功能关联。84组人类来源在200次随机顺序累积中，新增至已出现蛋白的位点中位数36,208（最终人类图谱的约63.1%），提示位点采样仍不充分；不同研究的异质鉴定与定位标准并非统一重搜索或 FLR 校准，功能关联也不是因果机制。",
+        "en": "This study aggregates 212,444 sites and 46,280 protein entries from 144 source reports across 24 species or strains, assessing terminal enrichment, local clustering, solvent accessibility and functional associations with protein-specific lysine backgrounds. Across 200 randomized orderings of 84 human source groups, a median 36,208 sites were added to already represented proteins (about 63.1% of the final human map), suggesting incomplete site sampling. Heterogeneous identification and localization standards are not a uniform raw-data reanalysis or false-localization calibration, and functional associations do not establish causality."
+      },
+      "first_online": "2026-12-29",
+      "publication_status": {
+        "zh": "正式版",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "ACS ASAP 及 PubMed 摘要，作者资源；正文访问受限",
+        "en": "ACS ASAP listing, PubMed abstract and author resource; full text inaccessible"
+      },
+      "doi": "10.1021/acs.jproteome.6c00866"
+    },
+    {
+      "title": "Resolving Bis(monoacylglycero)phosphate and Phosphatidylglycerol Isomers in Tissue by Ion Mobility-Guided Tandem Mass Spectrometry Imaging",
+      "authors": [
+        "Emanuela Salviati",
+        "Fabrizio Merciai",
+        "Sandro Montefusco",
+        "Aniello Emanuele Giacco",
+        "Diego Luis Medina",
+        "Pietro Campiglia",
+        "Eduardo Maria Sommella"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c05966",
+      "commentary": {
+        "zh": "利用 HILIC-DDA-PASEF 的保留时间、碎裂与离子淌度信息设置靶向 MALDI-iPRM-PASEF 前体坐标，对组织中等质量的 BMP/PG 类异构体（16:0_18:1实例；含二型同位素干扰）作成像判别。作者报告窄淌度窗口将相互串扰控制在4%以下，并在 CLN3 缺失组织中发现 BMP 相关离子强度降低；正交证据有利于减少类异构体混淆，但这是特定脂质及实验条件的验证，离子强度并非绝对浓度或任意异构体的普适识别。",
+        "en": "HILIC-DDA-PASEF retention, fragmentation and mobility evidence defines precursor coordinates for targeted MALDI-iPRM-PASEF imaging of isobaric BMP and PG lipid classes, including 16:0_18:1 and type-II isotopic interference. The authors report reciprocal cross-talk below 4% with narrow mobility windows and reduced BMP-associated ion intensities in CLN3-deficient tissue. Orthogonal evidence can reduce isomer-class confusion, but validation is specific to the lipids and experimental conditions; image intensity is not absolute concentration or universal isomer identification."
+      },
+      "first_online": "2026-12-29",
+      "publication_status": {
+        "zh": "正式版（已有8月预印本）",
+        "en": "Version of record (following an August preprint)"
+      },
+      "read_scope": {
+        "zh": "ACS 官方 ASAP 及出版商登记摘要；正文访问受限",
+        "en": "ACS ASAP listing and publisher-deposited abstract; full text inaccessible"
+      },
+      "doi": "10.1021/acs.analchem.6c05966"
+    }
+  ]
+}
