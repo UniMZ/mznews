@@ -1,0 +1,258 @@
+{
+  "slug": "literature-2026-12-31",
+  "date": "2026-12-31",
+  "category": "Latest",
+  "title": {
+    "zh": "2026年12月31日文献简报",
+    "en": "Literature Brief (December 31, 2026)"
+  },
+  "summary": {
+    "zh": "今日聚焦碎裂模式适配、跨研究重复性、低计数成像与微蛋白可检测性，并关注谱图直接预测性质、分类域偏移和自动分析的可审计性。",
+    "en": "Today’s brief covers fragmentation-specific prediction, cross-study reproducibility, low-count imaging and microprotein detectability, together with direct property prediction, classification domain shift and auditable automated analysis."
+  },
+  "body": {
+    "zh": [
+      "今日聚焦碎裂模式适配、跨研究重复性、低计数成像与微蛋白可检测性，并关注谱图直接预测性质、分类域偏移和自动分析的可审计性。",
+      "值得关注的共同方向是区分模型检出增益与独立错误校准，以及在真实采集条件偏移下检验方法的可迁移性。本次核查 Nature 三刊及 ACS 官方 RSS、Springer/PLOS 期刊入口，并结合 PubMed、Crossref、Europe PMC 与预印本目录；MCP、Wiley、OUP 部分直接入口受限，arXiv 与 bioRxiv 部分查询未能完成，覆盖并非穷尽。"
+    ],
+    "en": [
+      "Today’s brief covers fragmentation-specific prediction, cross-study reproducibility, low-count imaging and microprotein detectability, together with direct property prediction, classification domain shift and auditable automated analysis.",
+      "A common direction is to distinguish detection gains from independent error calibration and assess transfer under changes in real acquisition conditions. Coverage included Nature and ACS feeds, Springer and PLOS journal listings, PubMed, Crossref, Europe PMC and preprint directories. Direct access to parts of MCP, Wiley and OUP and some arXiv and bioRxiv queries was limited; coverage is not exhaustive."
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "Revisiting Resonance-Excitation Collision-Induced Dissociation for Data-Independent Acquisition",
+      "authors": [
+        "Chris Hsu",
+        "Lilian R. Heil",
+        "Bo Wen",
+        "Graeme McAlister",
+        "Gennifer E. Merrihew",
+        "Philip M. Remes",
+        "Deanna L. Plubell",
+        "Rafael Melani",
+        "Vlad Zabrouskov",
+        "Michael J. MacCoss"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c04824",
+      "commentary": {
+        "zh": "在匹配采集速率的 HeLa DIA 实验中，Apex reCID 配合 Carafe 微调的碎裂模式专属谱库，达到与 HCD 相近的前体和蛋白检出深度；微调使 reCID 前体检出增加24%，HCD 为5%，七种细胞系的蛋白丰度排序亦总体一致。这说明碎裂模式匹配对谱图预测与检索很重要，但结果依赖仪器和采集设置，尚不证明复杂修饰或其他平台上的独立错误控制。",
+        "en": "At matched acquisition rates in HeLa DIA, Apex reCID with fragmentation-matched Carafe-fine-tuned libraries achieved detection depth close to HCD; fine-tuning increased precursor detections by 24% for reCID versus 5% for HCD, and protein abundance rankings were broadly conserved across seven cell lines. This highlights fragmentation-specific spectral prediction, but results are instrument- and acquisition-dependent and do not establish independent error control for complex modifications or other platforms."
+      },
+      "first_online": "2026-12-30",
+      "publication_status": {
+        "zh": "正式论文（此前有预印本）",
+        "en": "Version of record (earlier preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方提交的摘要、预印本部分方法",
+        "en": "Publisher-deposited abstract and selected methods of the preprint"
+      },
+      "doi": "10.1021/acs.analchem.6c04824"
+    },
+    {
+      "title": "DART Reveals Reproducible Associations Across Discordant Parkinson's Disease Proteomics Studies",
+      "authors": [
+        "Peter Cimermancic",
+        "Dejan Stepec",
+        "Aljaz Potocnik",
+        "Yelena Bronevetsky",
+        "Cassia Maues Cuoco",
+        "Jacqueline M Leung",
+        "Domen Zafred",
+        "Charles C Kim",
+        "Maximilen Burq"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.17.774723",
+      "commentary": {
+        "zh": "DART 以跨研究差异方向一致性及标签置换估计经验 FDR，无需统一各研究的效应量尺度；在14项帕金森病蛋白组研究、约1,100人及24个分层中，识别127种至少四个分层方向一致的蛋白（经验 FDR 0.027），传统逐分析显著结果仅26种在至少两项研究重复。分层并不等于独立研究，且置换依赖标签可交换性；该方法适合优先筛选可重复关联，不能代替独立疾病特异性验证。",
+        "en": "DART uses directional agreement and label permutations to estimate empirical FDR without harmonizing effect-size scales. Across 14 Parkinson’s disease proteomic studies, approximately 1,100 participants and 24 strata, 127 proteins changed consistently in at least four strata (empirical FDR 0.027), versus 26 conventionally significant proteins in at least two studies. Strata are not independent studies, and valid permutations depend on label exchangeability; the framework prioritizes reproducible associations rather than establishing disease specificity in an independent cohort."
+      },
+      "first_online": "2026-12-26",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "官方目录、出版方提交的摘要",
+        "en": "Official directory and publisher-deposited abstract"
+      },
+      "doi": "10.64898/2026.12.17.774723"
+    },
+    {
+      "title": "Quantifying the Effects of Spatial Binning on Dimensionality‐Reduction‐Based Pseudo‐Color Visualization of Low‐Count 3D TOF‐SIMS Data",
+      "authors": [
+        "Shinichi Yamaguchi",
+        "Kaoru Nakagawa",
+        "Shin‐ichi Iida",
+        "Gabriele Di Stadio"
+      ],
+      "journal": "Rapid Communications in Mass Spectrometry",
+      "year": "2026",
+      "url": "https://doi.org/10.1002/rcm.70230",
+      "commentary": {
+        "zh": "作者将低计数 TOF-SIMS 数据的离子计数拆分，在一部分拟合空间分箱或逐体素的降维模型，再在另一部分用 Fourier 相关指标评价可重复空间分辨率，并用 OLED 已知层评价对比度；13/15个同方法比较中分箱有益。UMAP 分箱的层对比度优越但分辨率并非始终领先，五次重复来自同一计数的重新拆分而非独立采集，两类样品的结论仍需跨样本验证。",
+        "en": "Ion counts from low-count 3D TOF-SIMS were split to fit dimensionality-reduction models with or without spatial binning and assess reproducible spatial resolution using Fourier correlations and OLED layer contrast. Binning improved 13 of 15 within-method comparisons; binned UMAP had strong layer contrast but not consistently better resolution. Five repetitions were resplits of the same counts, not independent acquisitions, and the two samples limit generalization."
+      },
+      "first_online": "2026-12-28",
+      "publication_status": {
+        "zh": "正式论文",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "期刊目录、出版方提交的摘要",
+        "en": "Journal contents and publisher-deposited abstract"
+      },
+      "doi": "10.1002/rcm.70230"
+    },
+    {
+      "title": "Translation uniformity and evolutionary conservation are associated with microprotein mass spectrometry detectability",
+      "authors": [
+        "Ivo Fierro-Monti"
+      ],
+      "journal": "BMC Biology",
+      "year": "2026",
+      "url": "https://doi.org/10.1186/s12915-026-02777-3",
+      "commentary": {
+        "zh": "利用7,097个有 Ribo-seq 支持的人 ncORF（1,725个有 PeptideAtlas 肽段证据），生物特征加 ESM2 的分类模型 ROC-AUC 为0.768；翻译均匀性、进化保守性及预测 HLA-I 结合肽密度是重要关联变量，前三个特征加入 ESM2 未改善 AUC。约90%阳性仅有 HLA 免疫肽组证据，按整个生物类型保留测试时 AUC 降至0.659–0.669，因此优先级针对有翻译证据的 ncORF 的质谱可检测性，不是微蛋白真实存在概率或通用丰度预测。",
+        "en": "A classifier combining biological features and ESM2 embeddings reached ROC-AUC 0.768 on 7,097 Ribo-seq-supported human ncORFs, 1,725 with PeptideAtlas peptide evidence. Translation uniformity, evolutionary conservation and predicted HLA-I-binding peptide density were prominent correlates; ESM2 did not improve the three-feature model. Around 90% of positives had only HLA immunopeptidomics evidence and biotype-held-out AUC fell to 0.659–0.669, restricting interpretation to detection conditional on translation rather than universal protein existence or abundance."
+      },
+      "first_online": "2026-12-30",
+      "publication_status": {
+        "zh": "正式论文（此前有预印本）",
+        "en": "Version of record (earlier preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方摘要",
+        "en": "Publisher abstract"
+      },
+      "doi": "10.1186/s12915-026-02777-3"
+    },
+    {
+      "title": "Trypsin exhibits exopeptidase-like activity toward N-terminal arginine that biases proteomic analyses",
+      "authors": [
+        "Evan A. Ambrose",
+        "Ganapathi Kandasamy",
+        "Mia M. Meulener",
+        "Jennifer R. Bethard",
+        "Lauren E. Ball",
+        "Fangliang Zhang"
+      ],
+      "journal": "Molecular & Cellular Proteomics",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.mcpro.2026.101737",
+      "commentary": {
+        "zh": "多种实验提示胰蛋白酶可去除原本预期保留的肽 N 端精氨酸，且依赖序列与反应条件；Arg-C、Lys-C 也可能出现序列相关的去除，改变蛋白 N 端和精氨酰化分析的预期检出。该发现值得用于重新审视搜索酶切模型和缺失证据解释，但尚无全蛋白组假阴性率或通用校正模型。",
+        "en": "Experiments indicate that trypsin can remove N-terminal arginine expected to survive digestion, with sequence- and condition-dependent effects; Arg-C and Lys-C can also remove it in some sequence contexts. This is relevant to digestion models and the interpretation of missing N-terminal or arginylation evidence, but no proteome-wide false-negative rate or general computational correction has been established."
+      },
+      "first_online": "2026-12-24",
+      "publication_status": {
+        "zh": "期刊预排版稿（此前有预印本）",
+        "en": "Journal pre-proof (earlier preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方预排版稿部分方法、结果与讨论",
+        "en": "Selected methods, results and discussion of journal pre-proof"
+      },
+      "doi": "10.1016/j.mcpro.2026.101737"
+    },
+    {
+      "title": "MS2Kd: A mass spectrometry data driven machine learning model for predicting the adsorption coefficient of microplastics-unknown structure compounds",
+      "authors": [
+        "Xihe Yang",
+        "Wanhao Sun",
+        "Neng Xiong",
+        "He Tang",
+        "Fengjian Chu",
+        "Jiancong Liao",
+        "Qing Li",
+        "Sicheng Liu",
+        "Hongru Feng",
+        "Yuanjiang Pan"
+      ],
+      "journal": "Analytica Chimica Acta",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.aca.2026.346638",
+      "commentary": {
+        "zh": "MS2Kd 将 MS/MS 提取的45维特征与5项微塑料性质结合，用 CatBoost 预测未知结构化合物的吸附系数（log10 Kd），作者报告 R²=0.80、RMSE=0.65。直接从谱图推断性质具有向其他任务迁移的思路，但外部数据规模、化合物和聚合物留出设计及泛化误差仍待全文核查，模型不提供结构鉴定。",
+        "en": "MS2Kd combines 45 MS/MS-derived features with five microplastic properties to predict log10 Kd for compounds without a structurally resolved identity using CatBoost (reported R² 0.80, RMSE 0.65). Direct prediction of properties from spectra is a transferable concept, but external dataset sizes, compound and polymer holdout design, and generalization error require full-text examination; the model is not a structure identifier."
+      },
+      "first_online": "2026-12-04",
+      "publication_status": {
+        "zh": "正式论文",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "出版方摘要与部分方法预览；PubMed电子日期",
+        "en": "Publisher abstract and selected methods preview; PubMed electronic date"
+      },
+      "doi": "10.1016/j.aca.2026.346638"
+    },
+    {
+      "title": "ShigaLMS: an in silico artificial intelligence prediction tool for Shigella species identification and serotyping from MALDI-TOF MS lipid profiles",
+      "authors": [
+        "Lara Díaz-Formoso",
+        "Albert Moreno-Mingorance",
+        "Pablo Aja-Macaya",
+        "Roberto Estévez-Alfaya",
+        "Ana Candela",
+        "Ana Fernández-González",
+        "Casper Jamin",
+        "Luis Mancera",
+        "Sergio Sánchez",
+        "Lorena López-Cerero",
+        "Germán Bou",
+        "Juan José González-López",
+        "Marina Oviaño"
+      ],
+      "journal": "Journal of Clinical Microbiology",
+      "year": "2026",
+      "url": "https://doi.org/10.1128/jcm.01085-26",
+      "commentary": {
+        "zh": "210株有基因组表征的分离株随机划分为161/49训练与验证，全脂质谱随机森林优于选定标志峰，验证中判对47/49；文中给出的敏感性100%、特异性86.67%对应的平衡准确率应为93.33%，不宜将95.92%总体准确率混称为平衡准确率。更换培养条件且不重新训练时平衡准确率降至50%，这是谱图分类对样本条件域偏移敏感的直接警示，随机分割并非跨中心独立验证。",
+        "en": "Among 210 genomically characterized isolates split randomly into 161 training and 49 validation cases, whole-lipid-spectrum random forests outperformed selected-feature approaches and classified 47 of 49 validation cases correctly. The reported sensitivity of 100% and specificity of 86.67% imply balanced accuracy of 93.33%, rather than the 95.92% overall accuracy. Balanced accuracy fell to 50% under a different culture condition without retraining, highlighting domain shift; a random split is not independent cross-center validation."
+      },
+      "first_online": "2026-12-17",
+      "publication_status": {
+        "zh": "正式论文",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "正文定向核查：方法、结果与表1",
+        "en": "Targeted full-text review: methods, results and Table 1"
+      },
+      "doi": "10.1128/jcm.01085-26"
+    },
+    {
+      "title": "Auditable Record Specifications and a Reference Implementation for Large Language Model-Based Mass Spectrometry from Raw Data",
+      "authors": [
+        "Liang Wen",
+        "Xuan Zhang",
+        "Jia Jia"
+      ],
+      "journal": "Preprints.org",
+      "year": "2026",
+      "url": "https://doi.org/10.20944/preprints202612.3202.v1",
+      "commentary": {
+        "zh": "将原始谱到结论的可审计性拆分为来源追溯与数值可重算，设计五类记录及18个结构化工具，涵盖原始文件处理、谱库匹配、候选判断和弃权。这为质谱 AI 工作流设计提供可核查的接口思路，但作者仅展示两个归档中的三组输出，没有受控对照或鉴定准确性主张。",
+        "en": "The work separates traceability of claims from numerical recomputability, defining five record classes and 18 structured tools covering raw-data ingestion, spectral-library matching, candidate judgment and abstention. This offers an auditable interface design for AI-assisted MS workflows, but only three output sets from two archives are illustrated, with no controlled comparison or identification accuracy claim."
+      },
+      "first_online": "2026-12-29",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "原始摘要",
+        "en": "Original abstract"
+      },
+      "doi": "10.20944/preprints202612.3202.v1"
+    }
+  ]
+}
