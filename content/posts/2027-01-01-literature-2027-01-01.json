@@ -1,0 +1,430 @@
+{
+  "slug": "literature-2027-01-01",
+  "date": "2027-01-01",
+  "category": "Latest",
+  "title": {
+    "zh": "2027年1月1日文献简报",
+    "en": "Literature Brief (January 1, 2027)"
+  },
+  "summary": {
+    "zh": "今日聚焦跨运行定量匹配、单位分辨率 DIA、结构候选优化与混合谱解卷积，并关注信号定量 QC、单细胞归一化、变异肽数据库和糖型周转。",
+    "en": "Today’s brief covers match-between-runs quantification, unit-resolution DIA, structural candidate optimization and chimeric-spectrum deconvolution, together with quantitative QC, single-cell normalization, variant peptide databases and glycoform turnover."
+  },
+  "body": {
+    "zh": [
+      "今日聚焦跨运行定量匹配、单位分辨率 DIA、结构候选优化与混合谱解卷积，并关注信号定量 QC、单细胞归一化、变异肽数据库和糖型周转。",
+      "共同方向是将检出、候选覆盖与归属可靠性分开评价，充分利用正交采集、保留行为和离子淌度，同时检验弱信号及跨平台失效。本次核查 Nature 三刊及 ACS 官方 RSS、Springer/PLOS 期刊入口，并结合 PubMed、Europe PMC、Crossref 及预印本目录；MCP、Wiley、OUP 部分直接入口受限，部分 Crossref 或预印本查询受限，覆盖并非穷尽。"
+    ],
+    "en": [
+      "Today’s brief covers match-between-runs quantification, unit-resolution DIA, structural candidate optimization and chimeric-spectrum deconvolution, together with quantitative QC, single-cell normalization, variant peptide databases and glycoform turnover.",
+      "A common direction is to evaluate detection, candidate coverage, and assignment reliability separately, leverage complementary acquisition, retention behavior and ion mobility, and test failure under weak signal or platform shifts. Coverage included Nature and ACS official feeds, Springer and PLOS journal listings, PubMed, Europe PMC, Crossref and preprint directories. Direct access to parts of MCP, Wiley and OUP and some Crossref or preprint queries was limited; coverage is not exhaustive."
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "SWAPS-FFM: Feature Morphology and Context-Aware Image-based Match-Between-Runs for Deep and Consistent MS1 Quantification in ddaPASEF",
+      "authors": [
+        "Zixuan Xiao",
+        "Stephanie Kaspar-Schoenefeld",
+        "Philipp Strohmidel",
+        "Katharina Joham",
+        "Johanna Tueshaus",
+        "Bernhard Kuster",
+        "Mathias Wilhelm"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.16.774484",
+      "commentary": {
+        "zh": "SWAPS-FFM 将 ddaPASEF 跨运行匹配从标量特征转为解卷积 RT×离子淌度二维特征图像的直接比较，以共识图像分水岭划定统一峰界，并用局部边界框诱饵交换及 Percolator 估计转移 FDR。10次 HeLa 重复的数据完整度达96.4%，HYE 三物种混合物的可定量蛋白数提升21%，诱捕评测也支持减少错误转移；低输入信号减弱时名义1% FDR 下填补率下降，重复信号相关性并不证明归属正确或跨平台可迁移。",
+        "en": "SWAPS-FFM replaces scalar match-between-runs features for ddaPASEF with comparisons of deconvolved RT-by-ion-mobility activation images, using consensus-image watershed boundaries and local bounding-box decoy swapping with Percolator to estimate transfer-level FDR. Ten HeLa replicates achieved 96.4% completeness and an HYE mixed-proteome experiment yielded 21% more quantifiable proteins; entrapment also supported reduced false transfers, but lower signal in the low-input dilution series reduced fill rate at nominal 1% FDR, and correlated replicate intensities do not establish correct assignments or cross-platform transfer."
+      },
+      "first_online": "2026-12-23",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "摘要",
+        "en": "Abstract"
+      },
+      "doi": "10.64898/2026.12.16.774484"
+    },
+    {
+      "title": "Reconsidering Unit Resolution: High-Performance DIA on an Ion Trap MS",
+      "authors": [
+        "Lauren Fields",
+        "Bo Wen",
+        "Chris Hsu",
+        "Vagisha Sharma",
+        "Deanna L. Plubell",
+        "Philip M. Remes",
+        "Lilian R. Heil",
+        "Michael J. MacCoss"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.26.776899",
+      "commentary": {
+        "zh": "针对单位分辨率线性离子阱 DIA，MARS 利用局部离子环境重新校准碎片 m/z，并联合关闭 MS1 评分、用匹配的 Astral 测量约束候选空间及 Carafe 优化谱库；四项改动令气相分级实验前体检出数提升3.2倍。优化后的 Stellar 在24分钟、2 Th 窗口下检出48,232个前体（基线2.8倍），三物种混合物在1.5–9倍变化中的中位 log2 比值与期望差不超过0.22；联合优化的收益不能归因于单独 MARS，匹配高分辨率参考也限制了独立使用的结论。",
+        "en": "For unit-resolution linear-ion-trap DIA, MARS recalibrates fragment m/z using the local ion environment; disabling MS1 evidence in candidate evaluation, restricting candidates with matched Astral data and refining the library with Carafe together raised gas-phase-fractionation precursor detections 3.2-fold. An optimized 24-minute Stellar run using 2 Th windows detected 48,232 precursors (2.8-fold baseline), and median log2 ratios in three-species mixtures were within 0.22 of expected across 1.5–9-fold changes. Gains reflect combined acquisition and analysis, not MARS alone, and a matched high-resolution reference limits conclusions about standalone operation."
+      },
+      "first_online": "2026-12-30",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "摘要与作者数据存档实验说明",
+        "en": "Abstract and deposited experiment description"
+      },
+      "doi": "10.64898/2026.12.26.776899"
+    },
+    {
+      "title": "Generative Structural Elucidation from Mass Spectra as an Iterative Optimization Problem",
+      "authors": [
+        "Mrunali Manjrekar",
+        "Runzhong Wang",
+        "Samuel Goldman",
+        "Jenna C. Fromer",
+        "Connor W. Coley"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c02603",
+      "commentary": {
+        "zh": "FOAM 将结构解析视为分子式约束的图遗传搜索，通过 ICEBERG 模拟谱图迭代扩展并评价候选。2月预印本表1中，在 MassSpecGym 将 DiffMS 与 PubChem 候选送入 FOAM 后，Top10 二维结构正确率由4.25%升至10.28%，但 Top1 由2.30%降至1.50%；实验假定分子式已知，依赖前向模拟质量与搜索预算，且 NIST 数据受商业许可约束，候选覆盖改善不等于最终鉴定校准。",
+        "en": "FOAM treats structural elucidation as a formula-constrained graph genetic search, iteratively expanding and evaluating candidates with ICEBERG spectral simulation. Table 1 of the February preprint reports that refining DiffMS and PubChem seeds raised MassSpecGym top-ten 2D exact-match accuracy from 4.25% to 10.28%, but reduced top-one accuracy from 2.30% to 1.50%. Experiments assumed known formulae, depend on simulator quality and search budget, and NIST data are commercially licensed; improved candidate coverage does not establish calibrated final identification."
+      },
+      "first_online": "2026-12-31",
+      "publication_status": {
+        "zh": "正式论文（此前有预印本）",
+        "en": "Version of record (earlier preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方摘要及预印本定向方法、结果",
+        "en": "Publisher-deposited abstract and selected preprint methods and results"
+      },
+      "doi": "10.1021/acs.analchem.6c02603"
+    },
+    {
+      "title": "Deconvolution of Direct Infusion Chimeric Tandem Mass Spectra by Clustering Intensity Profiles",
+      "authors": [
+        "Wei Tang",
+        "Arina Ivanova",
+        "Kai Dührkop",
+        "Fleming Kretschmer",
+        "Carsten Simon",
+        "Gerd Gleixner",
+        "Sebastian Böcker"
+      ],
+      "journal": "ChemRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.26434/chemrxiv.15014541/v1",
+      "commentary": {
+        "zh": "SPICA 利用移动隔离窗采集的强度变化及加权 k-means 归属碎片，不要求 MS/MS 中保留前体离子或依赖谱库。63组由两种等质量化合物组成的混合物共111次测量，重构谱与参考谱平均余弦相似度0.895；校正15/120条重构谱的前体 m/z 后，SIRIUS 分子式首选正确率89.2%（参考95.8%），67条生物化合物谱的 CSI:FingerID 结构首选正确率59.7%（参考68.7%）。证据主要来自两组分混合物，前体校正影响端到端评估，复杂真实样本仍需检验。",
+        "en": "SPICA assigns fragments from shifting-window intensity profiles by weighted k-means, without requiring precursor ions in MS/MS spectra or library matching. Across 63 mixtures of two isobaric compounds and 111 measurements, reconstructed spectra averaged cosine similarity 0.895 to reference spectra; after correcting precursor m/z in 15 of 120 reconstructed spectra, SIRIUS formula top-one accuracy was 89.2% (reference 95.8%), and CSI:FingerID structure top-one accuracy across 67 biocompound spectra was 59.7% (reference 68.7%). Evidence mainly comes from two-component mixtures; precursor correction affects end-to-end estimates, and complex real samples need testing."
+      },
+      "first_online": "2026-12-20",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "作者机构文献目录与出版方提交的摘要",
+        "en": "Author institution publication list and publisher-deposited abstract"
+      },
+      "doi": "10.26434/chemrxiv.15014541/v1"
+    },
+    {
+      "title": "Multiple Gradient Liquid Chromatography Coupled to High‐Resolution Mass Spectrometry Strategy for Enhanced Data Deconvolution and Annotation",
+      "authors": [
+        "Rémy De Boni",
+        "Delphine Arquier",
+        "Jérome Lemoine",
+        "Sophie Ayciriex",
+        "Yohann Clement",
+        "Jérôme Randon",
+        "Arnaud Salvador"
+      ],
+      "journal": "Journal of Separation Science",
+      "year": "2026",
+      "url": "https://doi.org/10.1002/jssc.70637",
+      "commentary": {
+        "zh": "研究改变短、中、长液相梯度，并用烷基吡啶鎓磺酸盐保留时间指数跨条件对齐，以持续共洗脱构建高阶特征簇（hyper-clusters），同时汇总不同梯度下的 DIA 碎片谱。在血浆中每簇平均特征数从11.0降至7.0，高置信注释谱由中等梯度的45增至71；多次采集增加实验成本，注释计数并非独立结构真值或错误率验证。",
+        "en": "The method aligns short, medium and long LC gradients using alkylpyridinium sulfonate retention indices, then builds hyper-clusters from persistent coelution and combines DIA spectra across gradients. In plasma, mean features per cluster fell from 11.0 to 7.0 and confidently annotated spectra increased from 45 under the medium gradient to 71; extra acquisitions cost time, and annotation counts do not establish independent structural truth or error calibration."
+      },
+      "first_online": "2026-12-30",
+      "publication_status": {
+        "zh": "正式论文",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "期刊目录及出版方提交的摘要",
+        "en": "Journal listing and publisher-deposited abstract"
+      },
+      "doi": "10.1002/jssc.70637"
+    },
+    {
+      "title": "Feature-level filtering with serial dilutions of pooled samples in untargeted LC-MS metabolomics",
+      "authors": [
+        "Christian Edlich-Muth",
+        "Nico Tchorz",
+        "Frederik Dethloff",
+        "Yvonne Rautenstrauch",
+        "Patrick Giavalisco"
+      ],
+      "journal": "ChemRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.26434/chemrxiv.15014552/v1",
+      "commentary": {
+        "zh": "delta-range 算法在对数强度尺度以固定误差容差寻找与浓度成比例的区间，用混合 QC 样本系列稀释评价特征能否相对定量。六份稀释系列重复及两个平台的概念验证显示，即使 Pearson 相关系数很高，超线性或亚线性响应仍可能不合格；固定容差与基质、平台依赖性仍需验证，不宜视为通用定量保证。",
+        "en": "The delta-range algorithm identifies concentration intervals consistent with proportional response at a fixed log-scale error tolerance, using serial dilutions of pooled quality-control samples to assess features for relative quantification. A proof of concept with six dilution-series replicates and two platforms showed that strongly correlated responses can still be super- or sublinear; tolerance choice and matrix or platform dependence warrant validation before universal quantitative claims."
+      },
+      "first_online": "2026-12-20",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "出版方提交的摘要",
+        "en": "Publisher-deposited abstract"
+      },
+      "doi": "10.26434/chemrxiv.15014552/v1"
+    },
+    {
+      "title": "Contribution of Cell Size to Proteome Variation in Arabidopsis Root Single-Cell Proteomics",
+      "authors": [
+        "Rui Hu",
+        "Christian Montes",
+        "Justin W Walley"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.30.777648",
+      "commentary": {
+        "zh": "成像分选与无标记 DIA 联合分析137个拟南芥根细胞（体积跨度54倍），蛋白检出深度与总信号均随体积增加（r=0.87和0.85）；按每细胞总信号归一化后，实测体积仍解释核心蛋白17%的方差，而核心蛋白总信号解释21%。组蛋白信号受内复制与倍性影响，不宜默认恒定；应显式保存细胞体积与信号回收差异，但总信号同时反映细胞大小与回收效率，单一植物体系不足以确立通用归一化方案。",
+        "en": "Imaging-enabled sorting and label-free DIA profiled 137 Arabidopsis root cells spanning a 54-fold volume range: proteome depth and signal intensity correlated with cell volume (r=0.87 and 0.85). After per-cell total normalization, measured volume still explained 17% of core-protein variance, versus 21% for summed core-protein signal. Histone abundance increased with volume, consistent with endoreduplication; retain actual size and recovery metadata, recognizing that total signal confounds size and recovery and that one plant system does not establish universal normalization."
+      },
+      "first_online": "2026-12-31",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "摘要",
+        "en": "Abstract"
+      },
+      "doi": "10.64898/2026.12.30.777648"
+    },
+    {
+      "title": "Orthogonal Chemoproteomic Profiling of Drug−Target Interactions and Affinities",
+      "authors": [
+        "Yun Wu",
+        "Liuqing She",
+        "Wei Liu",
+        "Shun Shen",
+        "Chunhui Deng"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c07330",
+      "commentary": {
+        "zh": "OPTIC 联合亲和纯化质谱及竞争结合，配套 InteractomeProfiler 以 R²-Gain 加权回归识别并降低局部异常点的影响，旨在减少剂量响应拟合漏检。奥拉帕利验证中回收 PARP1/PARP2（EC50 分别0.14和15.74 nM），曲妥珠单抗案例中 EC50 与计算结合自由能相关（r=0.704）；这些是案例证据，不足以证明普遍的假阳性率改善，竞争实验的 EC50 也不等于独立物理结合常数。",
+        "en": "OPTIC combines affinity purification–MS with competition assays and uses R²-Gain-weighted regression in InteractomeProfiler to downweight local outliers in dose-response fitting. Olaparib recovered PARP1 and PARP2 (EC50 0.14 and 15.74 nM), while trastuzumab-associated EC50 values correlated with calculated binding free energies (r=0.704); these case studies do not establish general false-positive control, and competition EC50 is not an independently measured binding constant."
+      },
+      "first_online": "2026-12-31",
+      "publication_status": {
+        "zh": "正式论文",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "期刊目录及出版方提交的摘要",
+        "en": "Journal listing and publisher-deposited abstract"
+      },
+      "doi": "10.1021/acs.analchem.6c07330"
+    },
+    {
+      "title": "XMAn Update─A Database of Homo sapiens Mutated Peptides",
+      "authors": [
+        "Joshua R. S. Haueis",
+        "Iulia M. Lazar"
+      ],
+      "journal": "Journal of Proteome Research",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.jproteome.6c00776",
+      "commentary": {
+        "zh": "XMAn 以 COSMIC v103 的错义及无义变异构建蛋白质质谱搜索 FASTA，正式版较早期预印本新增 CMC 库（3,485,008个变异条目），并将应用扩展至 MDA-MB-231、SKBR-3 两种乳腺癌细胞，作者报告数百条候选变异肽。资源有助于扩大变异肽检索空间，但库条目不等于已观测肽，扩库需单独评价变异肽的错误发现率及独立验证。",
+        "en": "XMAn creates peptide-search FASTA resources from missense and nonsense variants in COSMIC v103; the journal version adds a CMC library of 3,485,008 variant entries beyond the earlier preprint and extends application to MDA-MB-231 and SKBR-3 breast cancer cell lines, reporting hundreds of variant-peptide candidates. It expands the available proteogenomic search space, but database entries are not observed peptides, and variant-specific false discovery and independent validation require separate evaluation."
+      },
+      "first_online": "2026-12-31",
+      "publication_status": {
+        "zh": "正式论文（此前有预印本）",
+        "en": "Version of record (earlier preprint)"
+      },
+      "read_scope": {
+        "zh": "出版方提交的摘要与早期预印本摘要比较",
+        "en": "Publisher-deposited abstract and earlier preprint abstract comparison"
+      },
+      "doi": "10.1021/acs.jproteome.6c00776"
+    },
+    {
+      "title": "Agentic reasoning enables mass spectrometry-guided discovery of metabolic dark matter",
+      "authors": [
+        "Run-Zhou Liu",
+        "Zedong Jiao",
+        "Hanyang Peng",
+        "Savochkin Andrey Vladimirovich",
+        "Qiuzhen Wang",
+        "Lihan Zhang",
+        "Jianyang Zeng"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.28.777087",
+      "commentary": {
+        "zh": "MetroScope 由大语言模型多智能体调度25种工具（8种自研），将分子式和结构候选检索与碎裂分析、生物合成背景及迭代推理结合，提出未注释谱的结构假设。作者在链霉菌基因组指导的代谢组研究中辅助表征了包括 rapalipic acids 在内的复杂新代谢物；摘要未提供盲测错误率、工具贡献消融或跨数据集泛化数字，宜视为候选优先排序与实验指导而非自动结构确证。",
+        "en": "MetroScope orchestrates 25 tools, eight developed in-house, through language-model agents that combine formula and candidate retrieval with fragmentation analysis, biochemical context and iterative hypotheses. The authors report helping characterize complex new metabolites including rapalipic acids in genome-guided Streptomyces metabolomics; the abstract does not quantify blinded error rates, tool ablations or cross-dataset generalization, so it is best viewed as hypothesis prioritization and experimental guidance rather than automatic structure confirmation."
+      },
+      "first_online": "2026-12-30",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "官方目录及出版方提交的摘要",
+        "en": "Official directory and publisher-deposited abstract"
+      },
+      "doi": "10.64898/2026.12.28.777087"
+    },
+    {
+      "title": "A multi-criteria strategy for optimising LC–MS based mRNA oligonucleotide mapping",
+      "authors": [
+        "Athanasios Tsalmpouris",
+        "Kris Morreel",
+        "Helena Vanluchene",
+        "Kim Naryeong",
+        "Julien Camperi",
+        "Koen Sandra",
+        "Davy Guillarme"
+      ],
+      "journal": "Analytica Chimica Acta",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.aca.2026.346700",
+      "commentary": {
+        "zh": "将六种色谱条件的五维评价与 MSsenger 寡核苷酸指认结合，并迭代拟合长度–RT 三次曲线，用95%置信带筛掉与保留行为不一致的指认。双酶切、两种色谱方法联合时三种转录本的序列覆盖率由99%、99%、100%降至92%、90%、94%；过滤可剔除可能的非共价聚集误配，但也可能遗漏真实的异常保留寡核苷酸，覆盖率及模型置信带均非独立 FDR。",
+        "en": "The framework compares six chromatographic conditions on five criteria and couples MSsenger oligonucleotide assignment with an iteratively fitted cubic length–retention-time relationship; assignments outside the 95% confidence band are removed. Combining two enzymes and two chromatographic modes gave sequence coverage of 92%, 90% and 94% for three transcripts after filtering, compared with 99%, 99% and 100% before. Filtering may remove possible noncovalent-aggregate misassignments, but atypically retained true oligonucleotides may also be removed, and coverage or model confidence bands do not establish independent FDR."
+      },
+      "first_online": "2026-12-16",
+      "publication_status": {
+        "zh": "正式论文",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "全文定向方法与结果",
+        "en": "Selected full-text methods and results"
+      },
+      "doi": "10.1016/j.aca.2026.346700"
+    },
+    {
+      "title": "A Four-Dimensional Library for Confident Identification of Oxidized Cholesteryl Esters Using 4D-LC-TIMS-PASEF-MS",
+      "authors": [
+        "Railmara P. da Silva",
+        "Qiuqin Zhou",
+        "Marc A. Schneider",
+        "Flavia C. Meotti",
+        "Carsten Hopf"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c05403",
+      "commentary": {
+        "zh": "LC-TIMS-PASEF 联用流程为氧化胆固醇酯钠加合物构建四维谱库，包含保留时间、m/z、CCS 与特征氧化脂肪酸碎片；作者报告跨日 CCS 相对标准偏差低于1%。这为异构体筛选提供资源，但重复性不能证明结构鉴定错误率，摘要未证实库外或跨平台性能。",
+        "en": "The LC-TIMS-PASEF workflow builds a four-dimensional library for oxidized cholesteryl ester sodium adducts using retention time, m/z, CCS and diagnostic oxidized-fatty-acid fragments; interday CCS relative standard deviations were below 1%. This is a useful isomer-screening resource, but repeatability does not establish structural identification error rates or out-of-library or cross-platform performance."
+      },
+      "first_online": "2026-12-31",
+      "publication_status": {
+        "zh": "正式论文",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "出版方提交的摘要",
+        "en": "Publisher-deposited abstract"
+      },
+      "doi": "10.1021/acs.analchem.6c05403"
+    },
+    {
+      "title": "An in vitro and in vivo N-glycoproteome Turnover Atlas Decodes Functional Glycan States",
+      "authors": [
+        "Yi Di",
+        "Chao Liu",
+        "Wenxue Li",
+        "Yuzhuo Gu",
+        "Shisheng Wang",
+        "Yin Wu",
+        "Xuanfei Song",
+        "Abhijit Dasgupta",
+        "Shuo Qian",
+        "Delyar Khosroabadi",
+        "Yun Yang",
+        "Yun Jiao",
+        "Junmin Peng",
+        "Eugenio F Fornasiero",
+        "Jicong Zhang",
+        "Yansheng Liu"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.28.777120",
+      "commentary": {
+        "zh": "GlycoPPT 整合12种人癌细胞系与15种小鼠组织的稳定同位素标记质谱数据，提供约125,000项位点糖型半衰期测量及匹配母蛋白数据，以比较中间加工糖型与成熟蛋白保留糖型的周转。作者观察到由 Man9 至 Man5 半衰期升高且部分高甘露糖型与母蛋白同样长寿；资源可用作糖型周转建模参照，但拟合不确定性与独立验证尚待核验，半衰期相近并不能单独证明稳定机制。",
+        "en": "GlycoPPT integrates approximately 125,000 site-specific glycoproteomic half-life measurements and matched parent-protein data across 12 human cancer cell lines and 15 mouse tissues, allowing turnover comparisons among glycan-processing intermediates and persistent glycoforms. The authors observe increasing half-lives from Man9 to Man5 and some high-mannose glycoforms as long-lived as their parent proteins; this is a useful quantitative resource, but fit uncertainties and independent validation remain unverified and lifetime similarity alone does not prove a stabilization mechanism."
+      },
+      "first_online": "2026-12-30",
+      "publication_status": {
+        "zh": "预印本 v2（12月31日图版调整）",
+        "en": "Preprint v2 (December 31 figure reformatting)"
+      },
+      "read_scope": {
+        "zh": "摘要及版本说明",
+        "en": "Abstract and revision note"
+      },
+      "doi": "10.64898/2026.12.28.777120"
+    },
+    {
+      "title": "A Longitudinal Analytical Framework Coupling Rapid Metabolic Fingerprinting with Mask-Aware Modeling Enables Accurate Ovarian Cancer Recurrence Prediction",
+      "authors": [
+        "Yinbing Zhao",
+        "Mengji Zhang",
+        "Jiaxin Hou",
+        "Wanshan Liu",
+        "Xiaoyu Xu",
+        "Yu Zeng",
+        "Yida Huang",
+        "Lin Huang",
+        "Wen Di",
+        "Ziheng Qi",
+        "Xia Yin",
+        "Jingjing Wan"
+      ],
+      "journal": "Analytical Chemistry",
+      "year": "2026",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06640",
+      "commentary": {
+        "zh": "该框架将快速 NELDI-MS 代谢指纹与部分卷积、LSTM 时序建模结合，显式处理缺失随访；在68名卵巢癌患者、322份血清样本中，纵向模型报告验证 AUC 0.97，治疗前指纹为0.80，并通过架构消融及时间顺序置换检查依赖性。独立良性队列的七特征面板表现并非复发预测的独立验证，仍需独立患者级复发队列与缺失机制评估。",
+        "en": "The framework combines rapid NELDI-MS metabolic fingerprints with partial convolutions and LSTM temporal modeling to accommodate missing follow-up visits. Across 322 serum samples from 68 ovarian-cancer patients, the longitudinal model reported validation AUC 0.97 versus 0.80 for pretreatment fingerprints, with architecture ablations and visit-order permutation testing. Seven-feature panel performance in an independent benign cohort is not independent validation of recurrence prediction; external patient-level recurrence cohorts and missingness assessment remain necessary."
+      },
+      "first_online": "2026-12-30",
+      "publication_status": {
+        "zh": "正式论文",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "期刊目录及 PubMed 出版方摘要",
+        "en": "Journal listing and publisher abstract in PubMed"
+      },
+      "doi": "10.1021/acs.analchem.6c06640"
+    }
+  ]
+}
