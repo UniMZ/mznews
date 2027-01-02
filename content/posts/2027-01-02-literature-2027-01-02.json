@@ -1,0 +1,172 @@
+{
+  "slug": "literature-2027-01-02",
+  "date": "2027-01-02",
+  "category": "Latest",
+  "title": {
+    "zh": "2027年1月2日文献简报",
+    "en": "Literature Brief (January 2, 2027)"
+  },
+  "summary": {
+    "zh": "今日聚焦细胞内交联约束的多构象建模、蛋白组机器学习的数据泄漏审计、磷酸组信号网络推断，以及单细胞定量和交互分析。",
+    "en": "Today’s brief focuses on conformational ensemble modeling from cellular cross-links, leakage audits for proteomic machine learning, phosphoproteomic signaling-network inference, and single-cell quantification and interactive analysis."
+  },
+  "body": {
+    "zh": [
+      "今日聚焦细胞内交联约束的多构象建模、蛋白组机器学习的数据泄漏审计、磷酸组信号网络推断，以及单细胞定量和交互分析。",
+      "共同方向是区分测量约束、模型拟合与独立真值，按患者或实验单位隔离评测，并验证技术变异和生物变异的可分辨性。今日查阅 Nature 三刊与 ACS 官方 RSS、Springer/PLOS 期刊入口，结合 PubMed、Europe PMC、Crossref 及预印本目录；小分子、脂质、离子淌度和成像未有经充分核实的精选新论文，部分 MCP、Wiley、OUP、Crossref 及预印本原文访问受限，覆盖并非穷尽。"
+    ],
+    "en": [
+      "Today’s brief focuses on conformational ensemble modeling from cellular cross-links, leakage audits for proteomic machine learning, phosphoproteomic signaling-network inference, and single-cell quantification and interactive analysis.",
+      "A common theme is to separate measurement constraints, model fit and independent ground truth, evaluate on disjoint patients or experimental units, and test whether technical and biological variation can be distinguished. Coverage included Nature and ACS official feeds, Springer and PLOS journal listings, PubMed, Europe PMC, Crossref and preprint directories. No sufficiently verified new selections arose in small-molecule, lipid, ion-mobility or imaging methods; access to parts of MCP, Wiley, OUP, Crossref and preprint full texts was limited, so coverage is not exhaustive."
+    ]
+  },
+  "links": [],
+  "papers": [
+    {
+      "title": "X-PIE: ensemble modeling of protein interaction heterogeneity from in-cell cross-linking mass spectrometry",
+      "authors": [
+        "Zhou Gong",
+        "Beirong Zhang",
+        "Xiaofang He",
+        "Bowen Zhong",
+        "Yueling Zhu",
+        "Lichun He",
+        "Kangning Tan",
+        "Zhu Liu",
+        "Jing Chen",
+        "Zhen Liang",
+        "Xu Zhang",
+        "Yukui Zhang",
+        "Lihua Zhang",
+        "Maili Liu",
+        "Qun Zhao"
+      ],
+      "journal": "Nature Methods",
+      "year": "2026",
+      "url": "https://doi.org/10.1038/s41592-026-03378-2",
+      "commentary": {
+        "zh": "X-PIE 将多个交联剂提供的细胞内 XL-MS 距离约束整合，在筛选互作、分类界面和评估蛋白柔性后开展约束驱动的多构象采样，而非仅拟合单一结构。公开评测图包含15个已知参考结构及单界面、多界面和未有实验结构的互作集合；E2–泛素模型的两种构象联合解释 NMR-PRE 信号，提供了独立于交联距离的支持。交联覆盖稀疏且受制备和候选筛选影响，约束满足不等价于构象分布真值，尚需核查全文中的交联错误控制与模型评测划分。",
+        "en": "X-PIE combines cellular XL-MS restraints from multiple cross-linkers, curates interactions and interfaces, and samples conformational ensembles rather than fitting a single structure. Public benchmark figures include 15 known reference structures and sets of single-interface, multiple-interface and experimentally unreported interactions; a two-state E2–ubiquitin ensemble explains NMR-PRE evidence beyond the cross-link restraints. Sparse, biased restraint coverage limits identifiability of the ensemble, and satisfaction of link distances does not establish its true conformational distribution; the full error-control and benchmarking procedures remain to be checked."
+      },
+      "first_online": "2026-12-29",
+      "publication_status": {
+        "zh": "正式发表",
+        "en": "Version of record"
+      },
+      "read_scope": {
+        "zh": "出版方摘要、公开图表与数据/代码说明",
+        "en": "Publisher abstract, public figures and data/code statements"
+      },
+      "doi": "10.1038/s41592-026-03378-2"
+    },
+    {
+      "title": "How much is your proteomic classifier worth? A controlled audit of data leakage in machine learning on clinical proteogenomics",
+      "authors": [
+        "Martony Demes da Silva",
+        "Antonio Daniel de Souza Linhares"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.30.777591",
+      "commentary": {
+        "zh": "这项对 CPTAC 肺腺癌队列（111名患者、213份样本、10,977种蛋白）的审计，在固定模型、超参数与随机种子时分别引入5类数据泄漏，共进行1,350次拟合。组织学分级/分期任务中，使用全队列标签筛选特征分别使中位 AUROC 虚高0.152/0.173，划分前合成过采样分别虚高0.199/0.093；患者级标签置乱后无泄漏流程接近随机，而泄漏流程仍可达0.549–0.746。该研究强调蛋白组机器学习应在训练折内预处理并按患者隔离；单队列中的泄漏效应大小不能直接外推。",
+        "en": "This audit of CPTAC lung adenocarcinoma data (213 samples, 111 patients and 10,977 proteins) introduced five leakage modes individually, holding models, hyperparameters and random seeds fixed for 1,350 fits. In grading and staging tasks, whole-cohort label-informed feature selection inflated median AUROC by 0.152/0.173, and synthetic oversampling before splitting by 0.199/0.093; with patient-level label permutation, honest pipelines were near chance while leaky pipelines reached 0.549–0.746. Preprocessing within training folds and patient-disjoint splits are important safeguards, but the magnitude of leakage effects in one cohort is not necessarily generalizable."
+      },
+      "first_online": "2026-12-31",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "官方目录及出版方提交摘要",
+        "en": "Official listing and publisher-deposited abstract"
+      },
+      "doi": "10.64898/2026.12.30.777591"
+    },
+    {
+      "title": "OBiWalk: Learning specific signaling interaction networks from a diffusion-based model using phosphoproteomic data",
+      "authors": [
+        "Jeremie Perrin",
+        "Christiane Oddou",
+        "Olivier Destaing",
+        "Christine Brun"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.24.776624",
+      "commentary": {
+        "zh": "OBiWalk 在已有蛋白互作网络上将带重启的随机游走表述为线性规划，从磷酸组强度学习边特异的传播概率。光遗传 SRC 激活产生片状伪足或侵袭伪足的实验得到共有核心网络与条件特异互作，提示可用扰动后的定量信号约束网络推断；模型依赖已知互作先验，推断边不等于直接激酶底物或因果证据，外部数据定量评测尚未核实。",
+        "en": "OBiWalk formulates a random walk with restart as a linear program that learns edge-specific propagation probabilities from phosphoproteomic intensities and a known interaction network. Optogenetic SRC activation leading to lamellipodia or invadosomes yielded a shared core and condition-specific interactions, illustrating how quantitative perturbation data can constrain network inference. Inferred edges depend on the interaction prior and do not establish direct kinase substrates or causality; quantitative external validation remains unverified."
+      },
+      "first_online": "2026-12-30",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "官方目录及出版方提交摘要",
+        "en": "Official listing and publisher-deposited abstract"
+      },
+      "doi": "10.64898/2026.12.24.776624"
+    },
+    {
+      "title": "Global quantification of mammalian protein variability",
+      "authors": [
+        "Anna Sophie Welter",
+        "Florian Mutschler",
+        "Mareike Simon",
+        "Chiara Giacomelli",
+        "Ann-Christin Branscheid",
+        "Artür Manukyan",
+        "Luiz Gustavo Teixeira Alves",
+        "Maximilian Gerwien",
+        "Robert Kerridge",
+        "Markus Landthaler",
+        "Jana Wolf",
+        "Matthias Selbach"
+      ],
+      "journal": "Molecular Cell",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.molcel.2026.12.010",
+      "commentary": {
+        "zh": "以稳定同位素标记的共同内参估计单细胞蛋白定量技术变异，再分解跨细胞丰度差异。2026年5月前版预印本报告高丰度蛋白的变异底部约16%，回归细胞周期和大小后约9%；内参技术变异模型依赖同位素通道误差的独立及强度关系等假设，低丰度残余噪声和其他细胞类型的可迁移性仍需检验。这些数值来自预印本，正式版新增贡献尚未核实。",
+        "en": "A shared heavy-isotope spike-in estimates technical variation in single-cell protein quantification and supports decomposition of abundance differences among cells. The May 2026 preprint reported a variability floor of around 16% among abundant proteins, falling to about 9% after adjustment for cell-cycle stage and size; the model relies on assumptions about isotope-channel error independence and intensity dependence, and residual low-abundance noise and transfer to other cell types require evaluation. These numerical results are from the preprint; additions in the journal version remain unverified."
+      },
+      "first_online": "2026-12-31",
+      "publication_status": {
+        "zh": "正式发表；2026年5月已有预印本",
+        "en": "Version of record; May 2026 preprint"
+      },
+      "read_scope": {
+        "zh": "正式版索引摘要及前版预印本方法和结果定向阅读；正式原文受限",
+        "en": "Journal indexed abstract and targeted methods/results reading of the earlier preprint; journal text access limited"
+      },
+      "doi": "10.1016/j.molcel.2026.12.010"
+    },
+    {
+      "title": "ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data",
+      "authors": [
+        "Yujia Zhang",
+        "Luis M A R Carvalho",
+        "J. Mark Skehel"
+      ],
+      "journal": "bioRxiv",
+      "year": "2026",
+      "url": "https://doi.org/10.64898/2026.12.17.771069",
+      "commentary": {
+        "zh": "ProteomeFlow 提供本地交互桌面环境，采用节点树工作流连接多因素蛋白组鉴定后的数据导入、质量控制、统计及可视化探索。其研发价值在于将交互式分析与可描述的流程结构结合，但摘要没有报告对比统计性能或独立评测，尚不能断言分析准确性或复现性优于已有方法。",
+        "en": "ProteomeFlow provides a local desktop environment for node-tree workflows combining data loading, quality control, statistics and interactive visualization of post-search multifactor proteomics data. It connects exploratory analysis with an explicit workflow structure, but the abstract does not quantify comparative statistical performance or independent validation, so improvements in accuracy or reproducibility remain unestablished."
+      },
+      "first_online": "2026-12-27",
+      "publication_status": {
+        "zh": "预印本 v1",
+        "en": "Preprint v1"
+      },
+      "read_scope": {
+        "zh": "官方目录及出版方提交摘要",
+        "en": "Official listing and publisher-deposited abstract"
+      },
+      "doi": "10.64898/2026.12.17.771069"
+    }
+  ]
+}
